@@ -284,15 +284,6 @@
   ]
  },
  {
-  "id": "055546a9-6773-54d4-9467-e2e30a9b7fde",
-  "fullName": "Meng X",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-8568-1583"
- },
- {
   "id": "0556e6fd-a2e3-519f-83b8-db09c61ce157",
   "fullName": "Kitzler HH",
   "orgIds": [],
@@ -409,15 +400,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-4841-9949"
- },
- {
-  "id": "06b61316-2b59-56be-90cf-6e37f4011252",
-  "fullName": "Huang F",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9543-2994"
  },
  {
   "id": "06c79704-587a-570b-adec-fc015ab100a0",
@@ -556,15 +538,6 @@
    "researcher"
   ],
   "orcid": "0000-0003-3483-5009"
- },
- {
-  "id": "08d24de1-b8d0-5fa2-9ee1-3ccc3f9003eb",
-  "fullName": "Abbate-Daga G",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-5826-5664"
  },
  {
   "id": "093f7854-39a8-58df-a27e-7f02476fa979",
@@ -956,15 +929,6 @@
   ]
  },
  {
-  "id": "0ee4ccc7-3865-591e-8b5b-31f3400a0e6b",
-  "fullName": "Ma L",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-4938-4741"
- },
- {
   "id": "0f2515bf-3878-5c40-8ba7-6873c62efd9a",
   "fullName": "Balasubramanian M",
   "orgIds": [],
@@ -1084,15 +1048,6 @@
   ]
  },
  {
-  "id": "1116a8b1-ae28-573f-888d-d4634ea4d0c0",
-  "fullName": "Sakakibara K",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0009-0000-4201-8573"
- },
- {
   "id": "1130bee5-840e-5fab-b949-30a4bfe8ad21",
   "fullName": "Tong J",
   "orgIds": [],
@@ -1116,15 +1071,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "128a9270-a1cc-5874-a39b-e389caa7844d",
-  "fullName": "Kiezebrink K",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9154-426X"
  },
  {
   "id": "12b57861-61b7-5bce-9cc7-684fc01106e9",
@@ -1151,14 +1097,6 @@
   ]
  },
  {
-  "id": "13a0cdb8-ae16-5e38-8436-7d8ea4b12c16",
-  "fullName": "Lu S",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "13a968c0-20eb-5ff7-a59c-14f3e44952e7",
   "fullName": "Helbig I",
   "orgIds": [],
@@ -1166,15 +1104,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-8486-0558"
- },
- {
-  "id": "141f4ff9-461d-53be-b371-3682262a6ad7",
-  "fullName": "Panero M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9385-0332"
  },
  {
   "id": "143bfada-4b79-5104-af57-eb1bfab4b556",
@@ -1211,14 +1140,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-9749-7767"
- },
- {
-  "id": "146bec2a-0452-5e0a-aa98-6c35642c477b",
-  "fullName": "Shi D",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "14901d47-b32f-5657-920b-348ba6dac758",
@@ -1634,14 +1555,6 @@
  {
   "id": "19413e25-1fcb-5987-a0d9-a7e639bba0c1",
   "fullName": "Popielarz M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "19528bbe-e9f3-50ba-832b-d06eb3a057d2",
-  "fullName": "Keller Sarmiento IJ",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -2294,15 +2207,6 @@
   "orcid": "0000-0002-3446-7093"
  },
  {
-  "id": "23245913-9cb5-5f07-92f6-0a0e4a2c1c0a",
-  "fullName": "Ammar A",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-8399-8990"
- },
- {
   "id": "23358967-7799-5200-bcdd-6cbfa91c6086",
   "fullName": "Qian Y",
   "orgIds": [],
@@ -2447,15 +2351,6 @@
   "orcid": "0000-0001-9256-5591"
  },
  {
-  "id": "24978678-1ae8-502b-a927-c5f2c64264eb",
-  "fullName": "Li M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-0634-8396"
- },
- {
   "id": "24c508ae-ae87-5a18-b3d4-11cd47e10a1a",
   "fullName": "Orschmann T",
   "orgIds": [],
@@ -2506,14 +2401,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-1672-8894"
- },
- {
-  "id": "25b1bd8a-2386-5ade-afa3-e4595e893578",
-  "fullName": "Gao W",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "25cf5840-837b-54a9-a511-c001fc834ffc",
@@ -2617,14 +2504,6 @@
   ]
  },
  {
-  "id": "27107686-2506-5712-bcc8-19f0ab134fd9",
-  "fullName": "Yu Q",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "271f63a0-e62c-51c7-b86f-261adcf78d3e",
   "fullName": "Pilaz LJ",
   "orgIds": [],
@@ -2698,14 +2577,6 @@
   ]
  },
  {
-  "id": "286ff129-1d39-5c49-abac-e0294c29c63b",
-  "fullName": "Xing Q",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "2881bd13-ee7d-514c-a5c3-87add738be2d",
   "fullName": "Han Y",
   "orgIds": [],
@@ -2738,23 +2609,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "28c12dca-1330-5ef8-81cd-ef60383dc997",
-  "fullName": "O'Daly O",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "28d634ba-918b-5bba-8a21-dab856c23b4d",
-  "fullName": "Saito Y",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-1643-4797"
  },
  {
   "id": "28e96d95-0cbd-5e62-8c61-223596baa7e2",
@@ -2832,15 +2686,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-1023-7795"
- },
- {
-  "id": "2a1bc216-da93-55c0-9f0f-c33bb059acaf",
-  "fullName": "Guimarães ML",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-8442-3427"
  },
  {
   "id": "2a6a7981-ae93-5756-8703-43339023a6ac",
@@ -2969,14 +2814,6 @@
   "orcid": "0000-0002-3613-548X"
  },
  {
-  "id": "2c1381ed-82cf-5f5b-9393-5d515d7b6744",
-  "fullName": "Boca M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "2c16f5f6-4ca0-50b2-b5b2-1cff7865af25",
   "fullName": "Arai R",
   "orgIds": [],
@@ -3058,14 +2895,6 @@
  {
   "id": "2cf52686-3338-543a-a0eb-065a6b0ffa2d",
   "fullName": "Todorova A",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "2cfa16ce-4114-595e-bbe7-0931e16f9a2c",
-  "fullName": "Geng K",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -3288,15 +3117,6 @@
   ]
  },
  {
-  "id": "2f8b2491-4f60-576a-8165-80a47c84b215",
-  "fullName": "Monje MHG",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-0730-4061"
- },
- {
   "id": "2f8ea145-9576-582e-b3e0-74830a395f7a",
   "fullName": "Khalilian S",
   "orgIds": [],
@@ -3340,14 +3160,6 @@
  {
   "id": "300343ba-73dd-55be-a869-d3d2eabc5f9e",
   "fullName": "Cuno SM",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "30429be6-e06c-58c1-83bf-f8c124dafe83",
-  "fullName": "Mann ET",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -3688,15 +3500,6 @@
   ]
  },
  {
-  "id": "35e943a0-2639-54a7-a0d1-2b128aabe8a2",
-  "fullName": "Fu P",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-2536-7290"
- },
- {
   "id": "35f718fb-7689-5fed-8d63-9ff328569aad",
   "fullName": "Esbit S",
   "orgIds": [],
@@ -3713,29 +3516,12 @@
   ]
  },
  {
-  "id": "36292058-4da3-5a07-930f-e0a34bb0f56b",
-  "fullName": "Brammer M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "3663224f-b479-5c36-8463-351c8fb3b4b8",
   "fullName": "Virdande P",
   "orgIds": [],
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "3663548f-ec77-5692-93f2-e8e1d054c149",
-  "fullName": "Barker GJ",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-5214-7421"
  },
  {
   "id": "3668b31c-9092-5164-85eb-7871ea0de4fd",
@@ -3813,14 +3599,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-0788-2363"
- },
- {
-  "id": "374ac74c-ea51-5dd9-a8a2-db2e11a6309a",
-  "fullName": "Bertorello A",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "375d8996-c0f3-58b2-93e2-5d41f2d23973",
@@ -4010,24 +3788,6 @@
   ]
  },
  {
-  "id": "3a1afb17-e7f0-5d63-a098-77cd74825c23",
-  "fullName": "Sun Y",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0001-6706-5720"
- },
- {
-  "id": "3a98b868-9547-57a6-9c0e-1a0551271fd8",
-  "fullName": "Zhu J",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9322-0322"
- },
- {
   "id": "3a9c22f1-d36a-5a27-b622-134b3a17b974",
   "fullName": "Pyle A",
   "orgIds": [],
@@ -4119,15 +3879,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-9790-9808"
- },
- {
-  "id": "3c7a2261-2515-5e2c-a9a8-69234a3b9387",
-  "fullName": "Longo P",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-1347-7054"
  },
  {
   "id": "3caa1b54-2bc7-5c31-a52a-cc4986c133a6",
@@ -4253,14 +4004,6 @@
   "orcid": "0000-0002-4841-9412"
  },
  {
-  "id": "3eb7ea14-bd41-57eb-b2cc-0fd7379c34e2",
-  "fullName": "Shamoun J",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "3ebed16c-b55c-55a2-9774-0b3f534cdeb3",
   "fullName": "Saiyarsarai P",
   "orgIds": [],
@@ -4292,15 +4035,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "3f345c0d-4dca-5b9e-a1b9-93c02361f202",
-  "fullName": "Williams SC",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-4299-1941"
  },
  {
   "id": "3f510604-446d-5623-8143-37fc891231c3",
@@ -4488,14 +4222,6 @@
   "orcid": "0000-0002-2334-5664"
  },
  {
-  "id": "422c8e26-df89-5e30-bf7c-ae95fbcbd43f",
-  "fullName": "Beauchamp N",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "4272404a-b956-5be1-bceb-67af3971e02f",
   "fullName": "Dönmez Çolakoğlu B",
   "orgIds": [],
@@ -4628,14 +4354,6 @@
    "researcher"
   ],
   "orcid": "0009-0005-6181-0669"
- },
- {
-  "id": "444ff30e-45e9-5296-9700-4cba5964a081",
-  "fullName": "Lei S",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "448391c0-2249-5ed3-834f-4378ae21bd82",
@@ -4833,25 +4551,8 @@
   ]
  },
  {
-  "id": "475fc1ae-ac72-59dc-9643-71ee214f0f21",
-  "fullName": "Zeng Z",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9906-4762"
- },
- {
   "id": "4774a7e8-373a-5f6e-a344-e32fbabc5a2d",
   "fullName": "Zavan B",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "478e1900-d2b1-5c60-9b3b-9e9cdea2862f",
-  "fullName": "Toba R",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -5092,14 +4793,6 @@
  {
   "id": "4b71546b-6a26-5956-9a16-772af870eecb",
   "fullName": "Kolarova H",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "4b7a4d54-2fce-5e5d-ad8d-e600cc1568ac",
-  "fullName": "Feng G",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -5830,14 +5523,6 @@
   "orcid": "0000-0003-4757-2033"
  },
  {
-  "id": "56c1d0c2-39dd-5c51-94dc-dfa621c8e815",
-  "fullName": "Stubbins MJ",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "56cfb0d1-90cb-5593-a4b0-167dd4ee9460",
   "fullName": "Cwyl M",
   "orgIds": [],
@@ -6049,14 +5734,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-9846-6500"
- },
- {
-  "id": "5b19b095-96bd-5927-a739-da5f0b4dcf45",
-  "fullName": "Breen C",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "5b293281-633b-5b43-83a0-8b0ffa0cde0e",
@@ -6473,14 +6150,6 @@
  {
   "id": "627c5934-8889-524a-a1fb-f13c91797bb8",
   "fullName": "Beaumont A",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "628faa91-e57f-5b5f-a4b1-26419c2ac436",
-  "fullName": "Giuliano C",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -7183,30 +6852,12 @@
   ]
  },
  {
-  "id": "6c8f836a-4d9a-5956-8dc7-a6ec487c4733",
-  "fullName": "Iida A",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0001-7538-1651"
- },
- {
   "id": "6c9343df-2b96-5740-a7c1-a18010367ba0",
   "fullName": "Marchese R",
   "orgIds": [],
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "6c9f041d-bd3e-5885-8a63-7ac7508ce9e5",
-  "fullName": "He H",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-7349-6268"
  },
  {
   "id": "6ca0ca5c-b349-5c8d-ab4c-837104408592",
@@ -7325,15 +6976,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "6e14069a-3ed6-5c4e-bfc1-a6478578f37d",
-  "fullName": "She Q",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-4448-6669"
  },
  {
   "id": "6e14258d-6134-535b-8a32-cb5b5239ad4f",
@@ -7470,14 +7112,6 @@
   "orcid": "0000-0002-1985-6840"
  },
  {
-  "id": "6fed819e-cf63-5bb2-8527-333d174abffb",
-  "fullName": "Campbell IC",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "6ffb1664-e2f9-50a6-b2ee-af8d0e676546",
   "fullName": "Yosovich K",
   "orgIds": [],
@@ -7563,14 +7197,6 @@
  {
   "id": "7134c5d4-fa4a-5a3a-8fdf-954f379d25a6",
   "fullName": "Holvoet M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "713525c4-385e-5580-b0a1-df91bf436231",
-  "fullName": "Wei Y",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -7961,14 +7587,6 @@
   ]
  },
  {
-  "id": "7638aeb9-9444-5b3c-9a1c-f72cfece7f89",
-  "fullName": "Jeong YS",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "76485e57-5141-5950-95cb-fc30ac8d558b",
   "fullName": "Pierzynowska K",
   "orgIds": [],
@@ -8061,15 +7679,6 @@
    "researcher"
   ],
   "orcid": "0000-0003-4647-2962"
- },
- {
-  "id": "77591b4a-5270-5650-8367-9dcc7c28ec55",
-  "fullName": "Brooks SJ",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9146-6257"
  },
  {
   "id": "777ba4d7-26d5-5b33-9af5-637fe45f7cb2",
@@ -8376,22 +7985,6 @@
   "orcid": "0000-0001-9565-2519"
  },
  {
-  "id": "7bd79909-667f-568c-8542-59f745ae7de0",
-  "fullName": "Hartner C",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "7bf52cd1-45f8-5ffc-b51e-69ee03cf8785",
-  "fullName": "Schiöth HB",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "7bf9dcd5-3118-56f2-83c1-da4274185c4c",
   "fullName": "Kotes E",
   "orgIds": [],
@@ -8461,15 +8054,6 @@
   "orcid": "0000-0002-4335-3864"
  },
  {
-  "id": "7d0ba00b-eb2a-55af-9b06-102289caa45d",
-  "fullName": "Silverdale M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-3295-6897"
- },
- {
   "id": "7d5428d3-fcb3-5fd9-ba3a-0e932e42af9c",
   "fullName": "Xiong Q",
   "orgIds": [],
@@ -8511,23 +8095,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "7dde0dd9-8702-55a0-97d5-e6dd89a8649b",
-  "fullName": "Liang F",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "7dea6ce8-128e-5267-922c-a914f16dee72",
-  "fullName": "Sun CK",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-3812-3164"
  },
  {
   "id": "7defb04f-e56d-56a1-abb1-f3991f4f3c28",
@@ -8769,15 +8336,6 @@
    "researcher"
   ],
   "orcid": "0000-0003-3761-4236"
- },
- {
-  "id": "81b07039-e34e-55ee-9d2a-0eae11b0b3b7",
-  "fullName": "Andrade P",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-2540-2471"
  },
  {
   "id": "81bfeeaf-6ca3-542b-8565-4e0b33a9437d",
@@ -9434,14 +8992,6 @@
   ]
  },
  {
-  "id": "8ab42c87-c417-5bb2-b86b-67d3ed8fed09",
-  "fullName": "Marshall M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "8acfd1e0-799b-580a-ae86-b1e9bb25bf20",
   "fullName": "Mariko TI",
   "orgIds": [],
@@ -9798,14 +9348,6 @@
  {
   "id": "8fb54cec-07a9-5507-b9ea-017779a3a14a",
   "fullName": "Piñero-Pérez R",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "901f3dd9-79f2-5e00-8d15-3a597a47d052",
-  "fullName": "Bello G",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -10689,32 +10231,6 @@
   ]
  },
  {
-  "id": "9cbaa382-587c-5d44-b83e-8eaf4b7cc608",
-  "fullName": "Marzola E",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-1328-9678"
- },
- {
-  "id": "9ccee3c1-3c4d-5b6f-bb04-bda5529572e7",
-  "fullName": "Oh WK",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "9cea60c7-b60c-527d-8cf0-d68f5e7b1c19",
-  "fullName": "Okada M",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9025-2548"
- },
- {
   "id": "9cf0fcef-dbb9-5273-b873-de7fb841d2c0",
   "fullName": "Fukushima Y",
   "orgIds": [],
@@ -10826,15 +10342,6 @@
   ]
  },
  {
-  "id": "9e0b7b68-9766-5e47-97fa-ebaf62542844",
-  "fullName": "Gräf T",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-4921-7975"
- },
- {
   "id": "9e39ea16-e8d2-56d2-8752-f6a07a7df6e2",
   "fullName": "Becker L",
   "orgIds": [],
@@ -10842,14 +10349,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-6890-4984"
- },
- {
-  "id": "9e4188e8-36ec-50cc-a9d8-cc0d9717fa8f",
-  "fullName": "Johnson L",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "9e7a9913-a6ba-5a64-898c-9a7f2e3ef6a5",
@@ -10882,15 +10381,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "9f12d62d-7f57-5452-a73e-de240ab1c211",
-  "fullName": "Gao J",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-3524-4457"
  },
  {
   "id": "9f29817c-1108-5f74-be15-2705c9184a52",
@@ -11365,15 +10855,6 @@
   ]
  },
  {
-  "id": "a69a275a-685f-579b-996b-db2d90b067ba",
-  "fullName": "Han W",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9636-6415"
- },
- {
   "id": "a6b78ced-1750-5a30-9341-9465ad76e4c8",
   "fullName": "Dutra LA",
   "orgIds": [],
@@ -11590,15 +11071,6 @@
   ]
  },
  {
-  "id": "a976996b-e71c-5590-8e7e-6d815c620f7f",
-  "fullName": "Liang Y",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-5802-1045"
- },
- {
   "id": "a9a4b41f-8286-5e26-80e5-1a4aed531561",
   "fullName": "Rezende Filho FM",
   "orgIds": [],
@@ -11622,14 +11094,6 @@
    "researcher"
   ],
   "orcid": "0000-0003-4899-6276"
- },
- {
-  "id": "a9fe9a1f-b000-5031-a964-6665e795ca2d",
-  "fullName": "Oliveira Chaves Y",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
  },
  {
   "id": "aa0390f6-46b9-599b-b087-f002a693ea5e",
@@ -11672,15 +11136,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-0355-4055"
- },
- {
-  "id": "aae4997b-4fa0-5aa1-aac1-fbe7bbb7858e",
-  "fullName": "Shao Z",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-3168-1016"
  },
  {
   "id": "aafc978c-de1b-5f2f-b213-ed7160caaa55",
@@ -12911,14 +12366,6 @@
   "orcid": "0000-0002-1313-1494"
  },
  {
-  "id": "bdfe5dec-b03a-5e98-a216-a5178d32238f",
-  "fullName": "Friederich HC",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "bdffa315-daf3-5006-aa45-4890c84384ac",
   "fullName": "Ikeda T",
   "orgIds": [],
@@ -13064,15 +12511,6 @@
    "researcher"
   ],
   "orcid": "0000-0002-1903-6180"
- },
- {
-  "id": "bff04709-f783-5bed-9554-cd9d05336bf0",
-  "fullName": "Yang K",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0009-0004-6892-5189"
  },
  {
   "id": "c02c0508-2212-5826-b500-d86aca6a57ea",
@@ -13728,15 +13166,6 @@
   ]
  },
  {
-  "id": "ca1af471-9430-5673-908a-9781af613b8e",
-  "fullName": "Giampietro V",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-9381-8201"
- },
- {
   "id": "ca527d04-60bd-5480-874c-8d4d5b7329ed",
   "fullName": "Wang W",
   "orgIds": [],
@@ -13771,15 +13200,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-5428-6743"
- },
- {
-  "id": "ca9715a7-47c5-5226-bfaf-e1d3b4ce8618",
-  "fullName": "Benedict C",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-8911-4068"
  },
  {
   "id": "caaff127-e6f6-58fc-813d-1bd03a58fe3a",
@@ -13961,14 +13381,6 @@
   ]
  },
  {
-  "id": "cdf897d1-7d11-5747-8eea-544a8e37573f",
-  "fullName": "Campbell DJ",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "ce085311-5169-5cf2-92fa-7a635e314b60",
   "fullName": "Amarie OV",
   "orgIds": [],
@@ -14039,24 +13451,8 @@
   ]
  },
  {
-  "id": "cf5d7ff5-c24a-57e6-bcba-6ca4cd31d267",
-  "fullName": "Vittal P",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
   "id": "cf7d586c-1adb-5b41-b221-28314234f99b",
   "fullName": "Ryu SW",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "cf8783df-16bc-58a3-a501-af19dce333fc",
-  "fullName": "Bujac SR",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -14218,15 +13614,6 @@
   "orcid": "0000-0002-6881-7151"
  },
  {
-  "id": "d153d8f1-77d7-5284-b1e7-4494ddd9155e",
-  "fullName": "Blundell JE",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-7085-9596"
- },
- {
   "id": "d16f4509-57f2-5971-a998-394b3e445d07",
   "fullName": "Zharkinbekova N",
   "orgIds": [],
@@ -14246,14 +13633,6 @@
  {
   "id": "d198a1de-ed8a-577b-b5ea-9c026a474cf2",
   "fullName": "Schwarzmayr T",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "d199720f-2ad1-51b5-a7df-59a9e9382ad1",
-  "fullName": "Herwadkar A",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -14468,15 +13847,6 @@
   "orcid": "0000-0002-2991-7096"
  },
  {
-  "id": "d38dc648-10e6-55d5-9e29-d2a538bf2538",
-  "fullName": "Kobylecki C",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-7797-0756"
- },
- {
   "id": "d39b9a29-a90c-5229-ad08-6c446f48761b",
   "fullName": "Thumm M",
   "orgIds": [],
@@ -14527,15 +13897,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-9689-3111"
- },
- {
-  "id": "d3f56c46-b049-5fcc-8876-8b86cb85f637",
-  "fullName": "Arantes I",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-4131-5338"
  },
  {
   "id": "d4237439-4c72-56dc-bdb9-5b0940aa53b9",
@@ -14811,25 +14172,8 @@
   ]
  },
  {
-  "id": "d8f9695d-1761-5d05-9433-ccb65c7ba2e4",
-  "fullName": "Hou H",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-4762-0920"
- },
- {
   "id": "d90ea789-c6db-5259-9c79-92867abde70e",
   "fullName": "Xu S",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ]
- },
- {
-  "id": "d915c67e-f14e-560e-b80d-b09964aad1e1",
-  "fullName": "Kinsley L",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -15060,15 +14404,6 @@
   "roles": [
    "researcher"
   ]
- },
- {
-  "id": "dc524a91-9db0-5d48-892b-9d8707a5940d",
-  "fullName": "Garrard K",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0001-9338-125X"
  },
  {
   "id": "dc6a4dcb-278f-5374-b19b-94f9eab4fd67",
@@ -15618,15 +14953,6 @@
   ]
  },
  {
-  "id": "e4982812-b8d7-51e2-9e76-78044b4feda7",
-  "fullName": "Shu L",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0009-0000-8995-7973"
- },
- {
   "id": "e4a444d9-d7af-53f1-9897-5d62b7680d86",
   "fullName": "Shao Y",
   "orgIds": [],
@@ -16010,15 +15336,6 @@
   "orcid": "0000-0002-7028-5457"
  },
  {
-  "id": "ea65638c-6634-542f-a006-e632ddf257c7",
-  "fullName": "Gotoh H",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-1920-6020"
- },
- {
   "id": "ea6961b1-4a08-5d3c-abbb-baf292e80075",
   "fullName": "Gao ZJ",
   "orgIds": [],
@@ -16085,15 +15402,6 @@
    "researcher"
   ],
   "orcid": "0000-0001-5136-1883"
- },
- {
-  "id": "eb9e40d5-28e8-5c54-81dd-616919f8f0e3",
-  "fullName": "Yang S",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-2099-3295"
  },
  {
   "id": "ebb28aa1-e4c9-59c2-895b-36ca8bceb419",
@@ -16630,15 +15938,6 @@
   "orcid": "0000-0002-4150-7938"
  },
  {
-  "id": "f5763d57-1d3c-5543-afae-2c69d5258d35",
-  "fullName": "Liu B",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-3060-3120"
- },
- {
   "id": "f59f9a10-b159-53c0-a312-d60e82ec17a0",
   "fullName": "Demchenko N",
   "orgIds": [],
@@ -16964,15 +16263,6 @@
   "orcid": "0000-0002-5740-3690"
  },
  {
-  "id": "f940b603-c5e7-508f-8a86-58240cff0861",
-  "fullName": "Uher R",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0002-2998-0546"
- },
- {
   "id": "f961270d-427e-5980-a925-16058f63aad0",
   "fullName": "Carvill GL",
   "orgIds": [],
@@ -17233,15 +16523,6 @@
    "researcher"
   ],
   "orcid": "0000-0003-3398-597X"
- },
- {
-  "id": "fcdfee29-379e-5d8d-94f5-d0d276df3bd8",
-  "fullName": "Treasure J",
-  "orgIds": [],
-  "roles": [
-   "researcher"
-  ],
-  "orcid": "0000-0003-0871-4596"
  },
  {
   "id": "fce3273d-96a8-5199-a5a4-117826d30164",

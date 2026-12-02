@@ -152,3 +152,13 @@ test('passing mentions are dropped, and old ones pruned with their orphan people
   classifyAll(profile, ds); prune(ds);
   assert.equal(ds.works[stale.id], undefined);
 });
+
+test('ambiguous acronyms need context; encoded HTML in titles is cleaned', async () => {
+  const { makeRelevance } = await import('../src/classify.ts');
+  const rel = makeRelevance(profile);
+  assert.equal(rel('Antibiotic stewardship: BPAN prescribing in outpatients'), 'mention');
+  assert.equal(rel('Seizures in BPAN: a cohort'), 'core');
+  const { parseEuropePmc } = await import('../src/sources/europepmc.ts');
+  const [w] = parseEuropePmc({ resultList: { result: [{ id: '1', source: 'MED', title: 'Tau in &lt;i&gt;WDR45&lt;/i&gt;-related disease.' }] } }) as any;
+  assert.equal(w.data.title, 'Tau in WDR45-related disease');
+});

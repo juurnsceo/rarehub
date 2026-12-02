@@ -68,6 +68,7 @@ diseases/*.json ──► engine (GitHub Actions, daily) ──► data/<disease
 - 2026-12-02 · Repo made public (free Actions; no patient data ever lives in the repo).
 - 2026-12-02 · Preview site on GitHub Pages (free) for reviewing work on phone and desktop: https://juurnsceo.github.io/rarehub/
 - 2026-12-02 · Only items that name the disease (core) or its family are kept; Europe PMC searched on title/abstract/keywords only. "SENDA" dropped as a relevance term (also a Chilean agency acronym).
+- 2026-12-02 · Ambiguous acronyms ("BPAN" also used in antibiotic research) count only with a context word nearby (relevance.ambiguous/context in the disease profile).
 - 2026-12-02 · Family-level items (e.g. NBIA trials) are kept and marked `family` — they're often the
   trials a BPAN child can actually join.
 

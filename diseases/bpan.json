@@ -50,6 +50,21 @@
       "NBIA5",
       "NBIA 5",
       "static encephalopathy of childhood with neurodegeneration in adulthood"
+    ],
+    "ambiguous": [
+      "BPAN"
+    ],
+    "context": [
+      "neurodegenerat",
+      "WDR45",
+      "iron",
+      "autophag",
+      "NBIA",
+      "encephalopathy",
+      "epilep",
+      "seizure",
+      "dystonia",
+      "parkinsonism"
     ]
   }
 }

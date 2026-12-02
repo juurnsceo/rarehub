@@ -16,9 +16,16 @@ function matcher(terms: string[]): (text: string) => boolean {
 }
 
 export function makeRelevance(p: DiseaseProfile): (text: string) => Relevance {
-  const core = matcher(p.relevance.mustMention);
+  const amb = new Set(p.relevance.ambiguous ?? []);
+  const strong = matcher(p.relevance.mustMention.filter((t) => !amb.has(t)));
+  const weak = matcher([...amb]);
+  const ctx = (p.relevance.context ?? []).map((c) => c.toLowerCase());
   const family = matcher(p.family);
-  return (text) => (core(text) ? 'core' : family(text) ? 'family' : 'mention');
+  return (text) => {
+    if (strong(text)) return 'core';
+    if (weak(text) && ctx.some((c) => text.toLowerCase().includes(c))) return 'core';
+    return family(text) ? 'family' : 'mention';
+  };
 }
 
 const APPROACHES: [Approach, RegExp][] = [

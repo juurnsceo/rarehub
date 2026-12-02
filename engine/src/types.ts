@@ -10,7 +10,12 @@ export interface DiseaseProfile {
   orphanetId?: string;
   family: string[];                      // broader groups, e.g. NBIA
   search: { core: string[]; exclude?: string[]; startYear?: number };
-  relevance: { mustMention: string[] };
+  relevance: {
+    mustMention: string[];
+    /** Acronyms that also mean other things; they only count when a context word is present too. */
+    ambiguous?: string[];
+    context?: string[];
+  };
 }
 
 export type SourceName = 'europepmc' | 'openalex' | 'clinicaltrials' | 'nihreporter';

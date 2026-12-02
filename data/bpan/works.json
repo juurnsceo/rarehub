@@ -277,7 +277,7 @@
  {
   "id": "0fccfc2a-94bf-51a3-b75e-a62141ded65e",
   "kind": "article",
-  "title": "Postmortem Demonstration of Tau Pathology in a Korean Patient With &lt;i&gt;WDR45&lt;/i&gt;-Related β-Propeller Protein-Associated Neurodegeneration",
+  "title": "Postmortem Demonstration of Tau Pathology in a Korean Patient With WDR45-Related β-Propeller Protein-Associated Neurodegeneration",
   "doi": "10.3988/jcn.2026.0094",
   "pmid": "42683803",
   "pmcid": "PMC13553163",
@@ -312,59 +312,6 @@
   ],
   "relevance": "core",
   "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "cdb8bdc4-dbda-545d-a109-fcc76fe75e98",
-  "kind": "article",
-  "title": "Impact of electronic stewardship interventions on antibiotic prescribing for asymptomatic bacteriuria: A multicenter observational study",
-  "abstract": "BackgroundInappropriate antibiotic treatment of asymptomatic bacteriuria (ASB) remains common in hospitalized patients. This study evaluated the impact of 2 electronic stewardship interventions across 5 hospitals.MethodsThis multicenter, retrospective study included adult patients (≥ 18 years old) admitted between January 2020 and January 2026 with confirmed ASB. Patients were excluded for death within 48 hours, neutropenia, receipt of antibiotics for an active infection, or urologic procedure with mucosal involvement. Two electronic interventions were implemented 1 year apart: a best practice advisory (BPA) prompting appropriate urine culture ordering, followed by a microbiology nudge at the time of urine culture results to encourage reassessment of therapy. Patients were categorized into pre-BPA, BPA, and BPA plus nudge (BPAN) cohorts. The primary outcome was antibiotic treatment for more than 24 hours.ResultsA total of 903 patients were included (pre-BPA n = 572, BPA n = 112, BPAN n = 219). Antibiotic treatment beyond 24 hours occurred in 53.7% of patients in the pre-BPA cohort, compared to 34.8% in the BPA cohort and 45.7% in the BPAN group (P ConclusionsElectronic stewardship interventions reduced unnecessary antibiotic treatment of ASB. Active alerts at the time of urine culture ordering were more effective than passive reminders introduced later in care. Interventions that require immediate action appeared to be more effective than passive reminders.",
-  "doi": "10.1016/j.ajic.2026.08.001",
-  "pmid": "42570725",
-  "journal": "American journal of infection control",
-  "publishedOn": "2026-08-22",
-  "url": "https://doi.org/10.1016/j.ajic.2026.08.001",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "23245913-9cb5-5f07-92f6-0a0e4a2c1c0a",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "7bd79909-667f-568c-8542-59f745ae7de0",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "8ab42c87-c417-5bb2-b86b-67d3ed8fed09",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "3eb7ea14-bd41-57eb-b2cc-0fd7379c34e2",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "9e4188e8-36ec-50cc-a9d8-cc0d9717fa8f",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "628faa91-e57f-5b5f-a4b1-26419c2ac436",
-    "position": 6,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [
-   "natural_history"
-  ],
   "tags": [],
   "firstSeenAt": "2026-12-02"
  },
@@ -479,7 +426,7 @@
  {
   "id": "9d593d97-1479-51ac-b269-39b689461691",
   "kind": "article",
-  "title": "Functional Homology of WIPI4 and Atg18 Enables &lt;i&gt;WDR45&lt;/i&gt; Variant Interpretation for BPAN Diagnosis",
+  "title": "Functional Homology of WIPI4 and Atg18 Enables WDR45 Variant Interpretation for BPAN Diagnosis",
   "abstract": "β-propeller protein-associated neurodegeneration (BPAN) is the most prevalent subtype of neurodegeneration with brain iron accumulation (NBIA) and is caused by mutations in the WDR45 gene encoding the autophagy-related protein WIPI4. However, many WDR45 missense variants remain classified as variants of uncertain significance (VUS), highlighting the need for reliable functional assays to support their clinical interpretation. In this study, we identified the yeast ortholog of WDR45 and established a Saccharomyces cerevisiae-based functional complementation assay to assess the pathogenicity of WDR45 variants. We first showed that deletion of the β-propellers that bind polyphosphoinositides (PROPPIN)-encoding genes ATG18 or HSV2 causes mitochondrial dysfunction and impaired respiratory growth. Human WDR45/WIPI4 specifically rescued the respiratory defect of the atg18Δ strain, whereas WDR45B/WIPI3 complemented the hsv2Δ phenotype, establishing yeast Atg18 as the closest functional counterpart of WIPI4, thus clarifying PROPPIN orthology. We then evaluated a panel of WDR45 variants and found that benign variants restored normal growth, whereas truncating and pathogenic missense variants failed to complement the atg18Δ phenotype, validating the assay for functional variant classification. Finally, we analyzed several VUS identified in patients with clinically compatible BPAN and obtained functional evidence supporting their pathogenicity. Overall, our study establishes a simple, robust, and scalable yeast model that enables functional interpretation of WDR45 variants and improves molecular diagnosis of BPAN.",
   "doi": "10.3390/ijms27157054",
   "pmid": "42589706",
@@ -1262,7 +1209,7 @@
  {
   "id": "808da668-928f-5192-a13b-6739bbd52008",
   "kind": "article",
-  "title": "The autophagic and non-autophagic functions of the &lt;i&gt;S. cerevisiae&lt;/i&gt; PROPPIN Hsv2",
+  "title": "The autophagic and non-autophagic functions of the S. cerevisiae PROPPIN Hsv2",
   "abstract": "Autophagosome formation depends on PtdIns3P, its presence is deciphered by PROPPINs, a family of β-propellers, which in yeast consists of Atg18, Atg21 and Hsv2 and in mammals of WIPI1, WIPI2, WDR45B/WIPI3 and WDR45/WIPI4. While Atg18 is required for scaffolding the Atg2-Atg9 complex, which mediates non-vesicular membrane transport to the phagophore, Atg21 organizes the Atg8 lipidation machinery. Atg18 further acts as part of a retromer complex in vacuole fragmentation. So far, the function of Hsv2 remained elusive. Here we show that Hsv2 is required for autophagy of large cargos such as the fatty acid synthase complex (FAS) and ribosomes. We further found that Hsv2 interacts with the key retromer component Vps35 and mediates vacuole fission cooperatively with Atg18. Interestingly, the residues for interaction of Hsv2 with Atg2 and Vps35 are distinct from those of Atg18. Hsv2 is known to affect the biogenesis of the spore wall, which prompted us to include diploid cells in our analyses. We found that Hsv2 interacts with the SNARE Pep12, and that Pep12 mislocalized to the vacuole in diploid but not haploid hsv2∆ cells. This suggests a role of Hsv2 in protein sorting in diploid cells. The loop 6C/D of PROPPINs partially inserts into membranes causing their bending. We found that the membrane bending activity of Hsv2 is required for vacuole fragmentation and sorting in diploids but not for its autophagic function. Mutations in WDR45/WIPI4, the presumed mammalian homolog of Hsv2 cause the neurodegenerative disease BPAN, our study thus also helps to understand its underlying principles.Abbreviations: CSC: cargo specific complex, FAS: fatty acid synthase, PAS: phagophore assembly site; PROPPIN: beta-propeller that binds phosphoinositides.",
   "doi": "10.1080/15548627.2026.2671338",
   "pmid": "42135946",
@@ -1313,7 +1260,7 @@
  {
   "id": "bddf93a6-42b5-5f12-8f49-37bdbf75f295",
   "kind": "article",
-  "title": "Formation and function of a novel Atg21-retromer complex in &lt;i&gt;S. cerevisiae&lt;/i&gt;",
+  "title": "Formation and function of a novel Atg21-retromer complex in S. cerevisiae",
   "abstract": "Atg18, Atg21 and Hsv2 are homologous proteins that fulfill macroautophagic/autophagic and non-autophagic functions. We now found that Atg21 interacts with Pep8/Vps26, Vps29 and Vps35, the components of the cargo selective complex of the retromer. We identified Atg21 residues required for retromer binding and focused on two of them. The first, T106, is part of an STS-motif, which also mediates Atg18-binding to the retromer, while in Hsv2 this motif is not conserved. As a second retromer binding residue, we identified D28 of Atg21. Interestingly, the corresponding D45 of Hsv2 also confers retromer binding, but the analogous E34 of Atg18 does not. Together, Atg18 uses binding residue 1, while Atg21 uses 1 and 2 and Hsv2 only 2. During autophagy, Atg21 organizes the Atg8-lipidation machinery by interacting with Atg16 via the bottom side of its β-propeller. Partial overlap between the Atg16 binding residues and the retromer binding residues indicates mutually exclusive interaction. Indeed, lack of Atg16 enhances Atg21 binding to the retromer. The Atg21-retromer shows vacuole fission activity, which requires both retromer binding residues and the membrane-bending activity of its loop 6 C/D. Additionally, overexpression of Atg21 led to mislocalization of the Prc1/carboxypeptidase Y cargo receptor Pep1/Vps10 from the Golgi to Vps17-positive endosomes and to Prc1 secretion. We detected a cross-talk among the different retromer complexes. In the absence of the canonical retromer component Vps5, more Atg21-retromer complexes were formed. Furthermore, the vacuole hyper-fragmentation of vps17Δ cells cooperatively required Atg18 and Atg21. Along this line, we found that Atg21 interacts with Atg18 and Hsv2.Abbreviation: Atg: autophagy related, CSC: cargo specific complex (of the retromer), PAS: phagophore assembly site, Prc1/CPY/carboxypeptidase Y: proteinase C, PROPPIN: beta-propeller that binds phosphoinositides.",
   "doi": "10.1080/15548627.2026.2671342",
   "pmid": "42135947",
@@ -2188,61 +2135,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "4d17104b-1345-5b46-a582-9e1484fc9bb5",
-  "kind": "preprint",
-  "title": "Distinct mechanism of the long-B prokaryotic Argonaute-mediated nuclease activation in bacterial immunity",
-  "abstract": "Abstract Prokaryotic Argonautes (pAgos) are widely distributed and provide immunity against invading DNA. Based on their domain architecture, pAgos are classified into three major groups: long-A, long-B, and short pAgos. Among them, long-B pAgos remain the least understood subgroup. Here, we show that a long-B pAgo-nuclease system ( Ec BPAN) from Escherichia coli provides the first clear evidence of anti-phage activity in long-B pAgo systems. By combining structural determination, biochemical analyses, and in vivo phage-resistance assays, we elucidated the activation mechanism of Ec BPAN. We found that RNA-guided Ec Ago recognizes target DNA and subsequently recruits the autoinhibited dimer of its associated nuclease ( Ec bAgaN) to form an unprecedented 8:8 pAgo-nuclease complex with robust nonspecific DNase activity. The cryo-EM structure of the activated complex revealed a distinctive bowl-shaped architecture in which the C-terminal nuclease domains of Ec bAgaN form an active octamer, while the N-terminal domains engage four Ec Ago-guide RNA-target DNA ternary dimers in an interleaved manner, thereby relieving autoinhibition. Together, these findings provide the first mechanistic insights into a long-B pAgo defense system and reveal a mode of immune activation fundamentally distinct from those of long-A and short pAgo systems.",
-  "doi": "10.21203/rs.3.rs-8163682/v1",
-  "journal": "Research Square",
-  "publishedOn": "2025-11-21",
-  "url": "https://doi.org/10.21203/rs.3.rs-8163682/v1",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "99111d5b-3eda-5ec7-8324-12075e3ab3e0",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "27107686-2506-5712-bcc8-19f0ab134fd9",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "a2985045-8c80-5654-9e52-41e669642d7f",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "146bec2a-0452-5e0a-aa98-6c35642c477b",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "286ff129-1d39-5c49-abac-e0294c29c63b",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "06b61316-2b59-56be-90cf-6e37f4011252",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "0ee4ccc7-3865-591e-8b5b-31f3400a0e6b",
-    "position": 7,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "849f9019-8cb5-556b-b18f-0d6ffeda792d",
   "kind": "review",
   "title": "Pathophysiology, biological models and new therapeutic approaches in β-Propeller Associated Neurodegeneration",
@@ -2522,7 +2414,7 @@
  {
   "id": "c1ba2368-9a35-5bed-b0ee-180d5ad6270d",
   "kind": "article",
-  "title": "Generation of two induced pluripotent stem cell lines (FDCHi011-A and FDCHi016-A) from different patients with NBIA5 syndrome carrying WDR45 m.700C &gt; T and m.888G &gt; A mutation",
+  "title": "Generation of two induced pluripotent stem cell lines (FDCHi011-A and FDCHi016-A) from different patients with NBIA5 syndrome carrying WDR45 m.700C > T and m.888G > A mutation",
   "abstract": "Neurodegeneration with brain iron accumulation-5 (NBIA5) is caused by de novo heterozygous or hemizygous mutation in the WDR45 gene on chromosome Xp11. Peripheral mononuclear blood cells from these patients carrying WDR45 variants (c.888G > A and c.700C > T) were obtained to generate two human induced pluripotent stem cell (iPSC) lines. The two iPSC lines presented typical pluripotent cell morphology and displayed normal karyotypes, were characterized for markers for the identification of undifferentiated hPSCs, and differentiated into three germ layers.",
   "doi": "10.1016/j.scr.2025.103860",
   "pmid": "41429710",
@@ -2972,7 +2864,7 @@
  {
   "id": "0301928f-15c6-583d-b96f-fedefa64a433",
   "kind": "article",
-  "title": "RNA m&lt;sup&gt;5&lt;/sup&gt;C Modifications in the Development and Prognosis of Muscle-Invasive Bladder Cancer",
+  "title": "RNA m5C Modifications in the Development and Prognosis of Muscle-Invasive Bladder Cancer",
   "abstract": "The m5C RNA modifications have been implicated in the pathogenesis of urothelial carcinoma and hold potential as prognostic biomarkers for muscle-invasive bladder cancer (MIBC) patients. In this study, we developed an MIBC-risk model by integrating m5C modification-related genes and differentially expressed genes using Nanopore sequencing and a machine learning approach. Compared to our previous research, we observed that m5C modifications are more functional, with the most enriched regions being the 3'UTR and exons. Our analysis revealed differential m5C methylation sites in several well-characterized cancer-related genes, including BMI1, PTEN, MALAT1, FADD, STAT5A, BIRC6, FOXO3, CCNG1, PAK2, UBE2L3, SMARCB1, and TUG1. Functional enrichment analysis demonstrated significant involvement of these genes in key oncogenic pathways, particularly DNA damage response, double-strand break repair, p53 signaling, MAPK cascade, NF-κB signaling, and cell proliferation/migration pathways. Unlike models based on single factors, the combination of m5C modification-related genes and differentially expressed genes resulted in a more effective classification model. This approach yielded an optimized 11-gene prognostic signature comprising GGA1, NUMBL, ECHDC2, NLRC5, EIF2D, GJA1, XPC, DAZAP2, C6orf120, WDR45, and CES1, which demonstrated superior predictive performance in TCGA MIBC patients. These findings establish m5C RNA modification patterns as promising molecular signatures for MIBC prognosis and potential therapeutic targets.",
   "doi": "10.1002/mc.70042",
   "pmid": "40994220",
@@ -3115,57 +3007,6 @@
    "iron",
    "autophagy"
   ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "ac98ad89-70d6-5976-a238-a50f8873fbf8",
-  "kind": "case_report",
-  "title": "Adult-Onset BPAN: An Atypical Presentation Mimicking Early-Onset Parkinson's Disease",
-  "doi": "10.1002/mdc3.70313",
-  "pmid": "40847686",
-  "pmcid": "PMC12998996",
-  "journal": "Movement disorders clinical practice",
-  "publishedOn": "2025-08-23",
-  "url": "https://doi.org/10.1002/mdc3.70313",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "2f8b2491-4f60-576a-8165-80a47c84b215",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "cf5d7ff5-c24a-57e6-bcba-6ca4cd31d267",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "19528bbe-e9f3-50ba-832b-d06eb3a057d2",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "d915c67e-f14e-560e-b80d-b09964aad1e1",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "c5353403-ed59-541e-8ae0-264ecffac0e8",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "9823e203-5d95-5a12-bfec-224dd8dd171a",
-    "position": 6,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
   "firstSeenAt": "2026-12-02"
  },
  {
@@ -3721,7 +3562,7 @@
  {
   "id": "3c4f6d32-fe2d-57d0-b30c-546979a98712",
   "kind": "case_report",
-  "title": "Significant relief of parkinsonism and dystonia with levodopa in beta-propeller protein-associated neurodegeneration: a video case report and insights into the &lt;i&gt;WDR45&lt;/i&gt; c.400C&gt;T mutation",
+  "title": "Significant relief of parkinsonism and dystonia with levodopa in beta-propeller protein-associated neurodegeneration: a video case report and insights into the WDR45 c.400C>T mutation",
   "abstract": "We describe a young woman with BPAN carrying c.400 C>T mutation in WDR45. Her motor symptoms improved with low-dose levodopa. Notably, the absence of seizures in adulthood and Rett-like features in our patient, consistent with previous reports, may be distinct features of this variant compared to broader WDR45-related neurodevelopmental disorders population.",
   "doi": "10.1016/j.prdoa.2025.100345",
   "pmid": "40470481",
@@ -3903,60 +3744,9 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "334cdd69-c87d-53a0-9e4e-907515879e88",
-  "kind": "article",
-  "title": "Modulation of Third-Order Nonlinear Optical Properties by Interfacial Interactions of Defected Bimetallic-MOF@CeO&lt;sub&gt;2&lt;/sub&gt;",
-  "abstract": "MOF@CeO2 composites with good interfacial compatibility have garnered significant attention in the field of third-order nonlinear optics (NLO). However, the interfacial interaction between the MOFs and CeO2 is commonly weak, which severely weakens the third-order NLO properties of the composites. In this study, we chose the parent Zn-MOF ({[Zn(BPAN)0.5(ndcpa)]·DMA·H2O}n) (BPAN = 9,10-bis(4-pyridyl)anthracene and H2ndcpa = naphthalene-2,6-dicarboxylicacid) and synthesized bimetallic-MOFs (ZnNi-MOF and ZnCo-MOF) by solvent-assisted metal-ion exchange. The defect sites originating from the exchange make the interface interaction of bimetallic-MOF@CeO2 composites (ZnNi-MOF@CeO2 and ZnCo-MOF@CeO2) stronger. The third-order NLO results indicate bimetallic-MOF@CeO2 composites display enhanced reverse saturable absorption and self-defocusing refraction properties compared to Zn-MOF@CeO2, which can be attributed to efficient charge transfer at interfaces. Transient absorption spectra and theoretical calculation revealed that good interfacial compatibility significantly reduced interfacial energy loss, enhanced electron transfer efficiency, and positively modulated the third-order NLO properties. This study provides new insights and methodologies for the design and development of novel third-order NLO composites.",
-  "doi": "10.1021/acs.inorgchem.5c00413",
-  "pmid": "40054005",
-  "journal": "Inorganic chemistry",
-  "publishedOn": "2025-03-07",
-  "url": "https://doi.org/10.1021/acs.inorgchem.5c00413",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "50e69dce-3728-5bb9-97b7-e05ef4043def",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "53be5739-6faf-5c93-891f-1d8a824a0478",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "2cfa16ce-4114-595e-bbe7-0931e16f9a2c",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "3a1afb17-e7f0-5d63-a098-77cd74825c23",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "713525c4-385e-5580-b0a1-df91bf436231",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "d8f9695d-1761-5d05-9433-ccb65c7ba2e4",
-    "position": 6,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "6af99054-2141-54c9-b3f2-2ff592bf68ef",
   "kind": "article",
-  "title": "Mutation in &lt;i&gt;Wdr45&lt;/i&gt; leads to early motor dysfunction and widespread aberrant axon terminals in a beta-propeller protein associated neurodegeneration (BPAN) patient-inspired mouse model",
+  "title": "Mutation in Wdr45 leads to early motor dysfunction and widespread aberrant axon terminals in a beta-propeller protein associated neurodegeneration (BPAN) patient-inspired mouse model",
   "abstract": "Beta-propeller Protein Associated Neurodegeneration (BPAN) is a devastating neurodevelopmental and neurodegenerative disease linked to variants in WDR45. Currently, there is no cure or disease altering treatment for this disease. This is, in part, due to a lack of insight into early phenotypes of BPAN progression and WDR45's role in establishing and maintaining neurological function. Here we generated and characterized a mouse model bearing a c52C > T BPAN patient variant in Wdr45. We show this mutation ablates WDR45 protein expression and alters autophagy in the brain. Behavioral analysis of these mice revealed characteristic signs of BPAN including cognitive impairment, hyperactivity, and motor decline. We show these behaviors coincide with widespread glial activation and early development of axonal spheroids in multiple neuron subclasses throughout the brain. Several lines of evidence suggest these spheroids arise from axon terminals. Transcriptomic analysis uncovered multiple disrupted pathways in the cortex including genes associated with synapses, neurites, endosomes, endoplasmic reticulum, and ferroptosis. This is supported by accumulation of the iron regulating transferrin receptor 1 (TFRC) and the endoplasmic reticulum resident calreticulin (CALR) in the cortex as these animals age. CALR forms spheroid structures similar to the axonal spheroids seen in these animals. Taken together, our data suggest that WDR45 is necessary for healthy brain function and maintenance of axon terminals. This model opens the door to therapeutics targeting BPAN and further exploration of the role of WDR45 in neuronal function.",
   "doi": "10.3389/fnins.2025.1545004",
   "pmid": "40092065",
@@ -4104,7 +3894,7 @@
  {
   "id": "17afc8d4-46af-5178-9c1c-ffb520ee48de",
   "kind": "case_report",
-  "title": "Generation and characterization of a pluripotent stem cell line CIPi005-A derived from a female patient carrying non-canonical splice site c.827 + 1G &gt; A in WDR45",
+  "title": "Generation and characterization of a pluripotent stem cell line CIPi005-A derived from a female patient carrying non-canonical splice site c.827 + 1G > A in WDR45",
   "abstract": "β-propeller protein-associated neurodegeneration (BPAN) is a rare neurodegenerative disease with developmental retardation, epilepsy and extrapyramidal symptoms, associated with mutations in WDR45. In this article, we generated an iPSC line from peripheral blood mononuclear cells (PBMCs) of a 3-year-old girl who carries a splice site mutation c.827 + 1G > A in WDR45. The generated iPSC exhibited high expression of pluripotency genes, a normal karyotype, good ability of embryoid bodies differentiation.",
   "doi": "10.1016/j.scr.2025.103686",
   "pmid": "39970510",
@@ -4342,7 +4132,7 @@
  {
   "id": "b5fc0563-65af-5ae6-87ef-d27bba48e886",
   "kind": "article",
-  "title": "Deciphering the δ-Lactam Formation and lron-Reducing Activity of Spinactins from &lt;i&gt;Saccharopolyspora spinosa&lt;/i&gt;",
+  "title": "Deciphering the δ-Lactam Formation and lron-Reducing Activity of Spinactins from Saccharopolyspora spinosa",
   "abstract": "The cyclic structure of non-ribosomal peptides (NRPs) is critical for enhancing their stability and bioactivity, which highlights the importance of exploring NRP cyclization enzymes for natural product discovery. Thioesterases (TEs) are crucial enzymes that catalyze the formation of various lactams, including macrolactams, β-lactams, and γ-lactams; however, their potential to produce other lactam types remains largely unexplored. In this study, we identified spinactin A (1) and novel derivatives, spinactin B-E (2-5), from Saccharopolyspora spinosa NRRL 18395 and characterized the biosynthetic enzymes involved, particularly a unique TE SncF, responsible for δ-lactam formation. Remarkably, compound 1 exhibited lower cytotoxicity and superior iron-reducing activity than United States Food and Drug Administration (FDA)-approved iron chelators deferiprone (DFP) and deferoxamine (DFO), indicating its potential for treating iron overload disorders, especially in beta-propeller protein-associated neurodegeneration (BPAN) cells. These findings highlight TEs' roles in expanding the repertoire of δ-lactam-containing NRPs with therapeutic potential.",
   "doi": "10.1021/acs.orglett.4c04109",
   "pmid": "39780528",
@@ -4574,7 +4364,7 @@
  {
   "id": "1ac31bbd-a3cd-5cfc-9c83-7ccc9c35870c",
   "kind": "article",
-  "title": "&lt;i&gt;WDR45&lt;/i&gt; variants as a major cause for a clinically variable intellectual disability syndrome from early infancy in females",
+  "title": "WDR45 variants as a major cause for a clinically variable intellectual disability syndrome from early infancy in females",
   "abstract": "Pathogenic variants of WD repeat domain 45 (WDR45) cause neurodegeneration with brain iron accumulation 5 (NBIA5), which is characterised by progressive neurological regression and brain iron accumulation in adulthood. Early diagnosis of NBIA5 patients is difficult because they often show only a non-specific developmental delay in childhood, but it is essential for lifelong medical management. We investigated 32 females with developmental delays for coding variants of WDR45 using Sanger sequencing. Whole-genome sequencing (WGS) and X chromosome inactivation (XCI) analysis were also performed. We identified two disease-causing variants, one of which was a novel stop-loss variant, c.1051delG p.(Val351CysfsTer60), in a female with severe developmental delay from early infancy with epileptic spasms. The XCI analysis (which we originally developed) suggested a random pattern in white blood cells. WGS did not reveal any other pathogenic variants, including those in two iron transporter genes. Together with our previous findings in the WGS study, WDR45 variants accounted for 12% (6/51) of the females with developmental delay, suggesting that WDR45 is a major gene in females with developmental delay. Pathogenic variants of WDR45 result in various phenotypes that do not necessarily correlate with variant types or XCI skewing patterns.",
   "doi": "10.1136/jmg-2024-110068",
   "pmid": "39467646",
@@ -6810,83 +6600,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "5757da38-5446-519b-9887-0578cdba2846",
-  "kind": "article",
-  "title": "Catalytically inactive long prokaryotic Argonaute systems employ distinct effectors to confer immunity via abortive infection",
-  "abstract": "Argonaute proteins (Agos) bind short nucleic acids as guides and are directed by them to recognize target complementary nucleic acids. Diverse prokaryotic Agos (pAgos) play potential functions in microbial defense. The functions and mechanisms of a group of full-length yet catalytically inactive pAgos, long-B pAgos, remain unclear. Here, we show that most long-B pAgos are functionally connected with distinct associated proteins, including nucleases, Sir2-domain-containing proteins and trans-membrane proteins, respectively. The long-B pAgo-nuclease system (BPAN) is activated by guide RNA-directed target DNA recognition and performs collateral DNA degradation in vitro. In vivo, the system mediates genomic DNA degradation after sensing invading plasmid, which kills the infected cells and results in the depletion of the invader from the cell population. Together, the BPAN system provides immunoprotection via abortive infection. Our data also suggest that the defense strategy is employed by other long-B pAgos equipped with distinct associated proteins.",
-  "doi": "10.1038/s41467-023-42793-3",
-  "pmid": "37914725",
-  "pmcid": "PMC10620215",
-  "journal": "Nature communications",
-  "publishedOn": "2023-11-01",
-  "url": "https://doi.org/10.1038/s41467-023-42793-3",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "40a9217e-4dd0-51cc-a182-e9cbc0bc5d24",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "444ff30e-45e9-5296-9700-4cba5964a081",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "1b528681-f3cc-5518-8cc7-239e8542b966",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "6bc21438-5381-589b-a097-d962fe341d45",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "35e943a0-2639-54a7-a0d1-2b128aabe8a2",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "475fc1ae-ac72-59dc-9643-71ee214f0f21",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "bff04709-f783-5bed-9554-cd9d05336bf0",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "3e9bee7e-9318-5a53-b801-3fb7b4543e42",
-    "position": 8,
-    "orgIds": []
-   },
-   {
-    "personId": "24978678-1ae8-502b-a927-c5f2c64264eb",
-    "position": 9,
-    "orgIds": []
-   },
-   {
-    "personId": "6e14069a-3ed6-5c4e-bfc1-a6478578f37d",
-    "position": 10,
-    "orgIds": []
-   },
-   {
-    "personId": "a69a275a-685f-579b-996b-db2d90b067ba",
-    "position": 11,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "3cf7df59-94a9-5b75-8149-886a8f49d82a",
   "kind": "article",
   "title": "Variants in the WDR45 Gene Within the OPA-2 Locus Associate With Isolated X-Linked Optic Atrophy",
@@ -8251,62 +7964,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "12a5faeb-6dc3-5d7b-9e70-c5210c096c92",
-  "kind": "article",
-  "title": "Guest-Induced Multilevel Charge Transport Strategy for Developing Metal-Organic Frameworks to Boost Photocatalytic CO2 Reduction",
-  "abstract": "Encapsulating photogenerated charge-hopping nodes and space transport bridges within metal-organic frameworks (MOFs) is a promising method of boosting the photocatalytic performance. Herein, this work embeds electron transfer media (9,10-bis(4-pyridyl)anthracene (BPAN)) in MOF cavities to build multi-level electron transfer paths. The MOF cavities are accurately regulated to investigate the significance of the multi-level electron transfer paths in the process of CO2 photoreduction by evaluating the difference in the number of guest media. The prepared MOFs, {[Co(BPAN)(1,4-dicarboxybenzene)(H2 O)2 ]·BPAN·2H2 O} and {[Co(BPAN)2 (4,4'-biphenyldicarboxylic acid)2 (H2 O)2 ]·2BPAN·2H2 O} (denoted as BPAN-Co-1 and BPAN-Co-2), exhibit efficient visible-light-driven CO2 conversion properties. The CO photoreduction efficacy of BPAN-Co-2 (5598 µmol g-1 h-1 ) is superior to that of most reported MOF-based catalysts. In addition, the enhanced CO2 photoreduction ability is supported by density functional theory (DFT). This work illustrates the feasibility of realizing charge separation characteristics in MOF catalysts at the molecular level, and provides new insight for designing high-performance MOFs for artificial photosynthesis.",
-  "doi": "10.1002/smll.202300398",
-  "pmid": "37093463",
-  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
-  "publishedOn": "2023-04-24",
-  "url": "https://doi.org/10.1002/smll.202300398",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "53be5739-6faf-5c93-891f-1d8a824a0478",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "aae4997b-4fa0-5aa1-aac1-fbe7bbb7858e",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "94788525-f76d-5c5b-bc22-a444832e4fb4",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "2cfa16ce-4114-595e-bbe7-0931e16f9a2c",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "055546a9-6773-54d4-9467-e2e30a9b7fde",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "6404823d-fac9-5996-ada3-d098d283b695",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "d8f9695d-1761-5d05-9433-ccb65c7ba2e4",
-    "position": 7,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "636320d8-5bf6-5c46-8647-a08fc9a81c2c",
   "kind": "article",
   "title": "Exploring the genetic and genomic connection underlying neurodegeneration with brain iron accumulation and the risk for Parkinson's disease",
@@ -8692,46 +8349,6 @@
    "iron",
    "movement"
   ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "36a2f63b-6fdd-5743-adb6-3d302e0a3e24",
-  "kind": "preprint",
-  "title": "VT-BPAN: Vision Transformer-based bilinear pooling and attention network fusion of RGB and skeleton features for human action recognition",
-  "abstract": "Recent generation Microsoft Kinect Camera captures a series of multimodal signals that provide RGB video, depth sequences, and skeleton information, thus it becomes an option to achieve enhanced human action recognition performance by fusing different data modalities. However, most existing fusion methods simply fuse different features, which ignores the underlying semantics between different models, leading to a lack of accuracy. In addition, there exists a large amount of background noise. In this work, we propose a Vision Transformer-based Bilinear Pooling and Attention Network (VT-BPAN) fusion mechanism for human action recognition. This work improves the recognition accuracy in the following ways: 1) An effective two-stream feature pooling and fusion mechanism is proposed. The RGB frames and skeleton are fused to enhance the spatio-temporal feature representation. 2) A spatial lightweight vision Transformer is proposed, which can reduce the cost of computing. The framework is evaluated based on three widely used video action datasets, and the proposed approach performs a more comparable performance with the state-of-the-art methods.",
-  "doi": "10.21203/rs.3.rs-2627627/v1",
-  "journal": "Research Square",
-  "publishedOn": "2023-03-06",
-  "url": "https://doi.org/10.21203/rs.3.rs-2627627/v1",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "3a1afb17-e7f0-5d63-a098-77cd74825c23",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "f88ecd52-7a99-5c45-a227-3d288dcd378f",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "6fd833bb-ac3f-574a-9cd0-2518d36cd4f2",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "9f12d62d-7f57-5452-a73e-de240ab1c211",
-    "position": 4,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
   "firstSeenAt": "2026-12-02"
  },
  {
@@ -10441,58 +10058,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "3a76886c-ae2e-5c63-a9ee-0f887a118ce1",
-  "kind": "article",
-  "title": "Dissemination Dynamics of HIV-1 Subtype B Pandemic and Non-pandemic Lineages Circulating in Amazonas, Brazil",
-  "abstract": "The HIV-1 epidemic in the Amazonas state, as in most of Brazil, is dominated by subtype B. The state, nonetheless, is singular for its significant co-circulation of the variants BCAR, which can mostly be found in the Caribbean region, and BPAN, a clade that emerged in the United States and aggregates almost the totality of subtype B infections world-wide. The Amazonian HIV-1 epidemic provides a unique scenario to compare the epidemic potential of BPAN and BCAR clades spreading in the same population. To reconstruct the spatiotemporal dynamic and demographic history of both subtype B lineages circulating in Amazonas, we analyzed 1,272 HIV-1 pol sequences sampled in that state between 2009 and 2018. Our phylogeographic analyses revealed that while most BCAR infections resulted from a single successful founder event that took place in the Amazonas state around the late 1970s, most BPAN infections resulted from the expansion of multiple clusters seeded in the state since the late 1980s. Our data support the existence of at least four large clusters of the pandemic form in Amazonas, two of them nested in Brazil's largest known subtype B cluster (BBR-I), and two others resulting from new introductions detected here. The reconstruction of the demographic history of the most prevalent BPAN (n = 4) and BCAR (n = 1) clades identified in Amazonas revealed that all clades displayed a continuous expansion [effective reproductive number (R e) > 1] until most recent times. During the period of co-circulation from the late 1990s onward, the Re of Amazonian BPAN and BCAR clusters behaved quite alike, fluctuating between 2.0 and 3.0. These findings support that the BCAR and BPAN variants circulating in the Brazilian state of Amazonas displayed different evolutionary histories, but similar epidemic trajectories and transmissibility over the last two decades, which is consistent with the notion that both subtype B variants display comparable epidemic potential. Our findings also revealed that despite significant advances in the treatment of HIV infections in the Amazonas state, BCAR and BPAN variants continue to expand and show no signs of the epidemic stabilization observed in other parts of the country.",
-  "doi": "10.3389/fmicb.2022.835443",
-  "pmid": "35330760",
-  "pmcid": "PMC8940292",
-  "journal": "Frontiers in microbiology",
-  "publishedOn": "2022-03-07",
-  "url": "https://doi.org/10.3389/fmicb.2022.835443",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "d3f56c46-b049-5fcc-8876-8b86cb85f637",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "9e0b7b68-9766-5e47-97fa-ebaf62542844",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "81b07039-e34e-55ee-9d2a-0eae11b0b3b7",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "a9fe9a1f-b000-5031-a964-6665e795ca2d",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "2a1bc216-da93-55c0-9f0f-c33bb059acaf",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "901f3dd9-79f2-5e00-8d15-3a597a47d052",
-    "position": 6,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "aaa51dfc-e8c5-517e-a637-30c50392b693",
   "kind": "article",
   "title": "Lifetime risk of autosomal recessive neurodegeneration with brain iron accumulation (NBIA) disorders calculated from genetic databases",
@@ -11227,7 +10792,7 @@
  {
   "id": "a9676e9c-d30d-5632-8504-675dc2ad51f7",
   "kind": "article",
-  "title": "Homozygous missense &lt;i&gt;WIPI2&lt;/i&gt; variants cause a congenital disorder of autophagy with neurodevelopmental impairments of variable clinical severity and disease course",
+  "title": "Homozygous missense WIPI2 variants cause a congenital disorder of autophagy with neurodevelopmental impairments of variable clinical severity and disease course",
   "abstract": "WIPI2 is a member of the human WIPI protein family (seven-bladed b-propeller proteins binding phosphatidylinositols, PROPPINs), which play a pivotal role in autophagy and has been implicated in the pathogenesis of several neurological conditions. The homozygous WIPI2 variant c.745G>A; p.(Val249Met) (NM_015610.4) has recently been associated with a neurodevelopmental disorder in a single family. Using exome sequencing and Sanger segregation analysis, here, two novel homozygous WIPI2 variants [c.551T>G; p.(Val184Gly) and c.724C>T; p.(Arg242Trp) (NM_015610.4)] were identified in four individuals of two consanguineous families. Additionally, follow-up clinical data were sought from the previously reported family. Three non-ambulant affected siblings of the first family harbouring the p.(Val184Gly) missense variant presented with microcephaly, profound global developmental delay/intellectual disability, refractory infantile/childhood-onset epilepsy, progressive tetraplegia with joint contractures and dyskinesia. In contrast, the proband of the second family carrying the p.(Arg242Trp) missense variant, similar to the initially reported WIPI2 cases, presented with a milder phenotype, encompassing moderate intellectual disability, speech and visual impairment, autistic features, and an ataxic gait. Brain MR imaging in five patients showed prominent white matter involvement with a global reduction in volume, posterior corpus callosum hypoplasia, abnormal dentate nuclei and hypoplasia of the inferior cerebellar vermis. To investigate the functional impact of these novel WIPI2 variants, we overexpressed both in WIPI2-knockout HEK293A cells. In comparison to wildtype, expression of the Val166Gly WIPI2b mutant resulted in a deficient rescue of LC3 lipidation whereas Arg224Trp mutant increased LC3 lipidation, in line with the previously reported Val231Met variant. These findings support a dysregulation of the early steps of the autophagy pathway. Collectively, our findings provide evidence that biallelic WIPI2 variants cause a neurodevelopmental disorder of variable severity and disease course. Our report expands the clinical spectrum and establishes WIPI2-related disorder as a congenital disorders of autophagy.",
   "doi": "10.1093/braincomms/fcab183",
   "pmid": "34557665",
@@ -14941,53 +14506,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "dc230663-1625-5e29-b746-6ea3cadca20b",
-  "kind": "article",
-  "title": "Traumatic events and post-traumatic symptoms in anorexia nervosa",
-  "abstract": "Background: Traumatic Events (TEs) are often seen as risk factors not only for the development of eating disorders (EDs) but also for their impact on the severity of clinical presentation and psychiatric comorbidities. Objective: This study aimed to assess the prevalence and time of occurrence of TEs in the two subtypes of anorexia nervosa (AN; restricting [RAN] and binge-purging [BPAN]) and to investigate differences in TEs (number, type, frequency) as well as clusters of post-traumatic symptoms and emotional dysregulation between the two groups. Method: Seventy-seven hospitalized women were recruited and divided into two subgroups according to their AN subtype. Participants completed the following self-reported measures: Eating Disorder Inventory-2 (EDI-2), Life Events Checklist (LEC), Impact of Events Scale-Revised (IES-R) and the Difficulties in Emotion Regulation Scale (DERS). Results: A higher occurrence of TEs was found in patients with BPAN than in those with RAN. In particular, there were significantly more women in the BPAN group than in the RAN group who had been sexually assaulted. Exposure to TEs happened before the onset of illness in most patients, regardless of the AN subtype. Finally, the BPAN group had significantly higher scores in terms of post-traumatic symptoms and emotional dysregulation than RAN patients. Conclusions: Patients with BPAN showed a higher occurrence of TEs, post-traumatic symptom clusters, and emotional dysregulation than those with RAN. These findings are of interest as treatments could benefit from trauma-informed interventions for those affected by AN, and particularly for those with the binge-purging subtype.",
-  "doi": "10.1080/20008198.2019.1682930",
-  "pmid": "31723378",
-  "pmcid": "PMC6830292",
-  "journal": "European journal of psychotraumatology",
-  "publishedOn": "2019-11-01",
-  "url": "https://doi.org/10.1080/20008198.2019.1682930",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "3c7a2261-2515-5e2c-a9a8-69234a3b9387",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "374ac74c-ea51-5dd9-a8a2-db2e11a6309a",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "141f4ff9-461d-53be-b371-3682262a6ad7",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "08d24de1-b8d0-5fa2-9ee1-3ccc3f9003eb",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "9cbaa382-587c-5d44-b83e-8eaf4b7cc608",
-    "position": 5,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "f24e2eda-d94b-56d5-877c-9c78e14450c0",
   "kind": "article",
   "title": "Lysyl oxidase promotes liver metastasis of gastric cancer via facilitating the reciprocal interactions between tumor cells and cancer associated fibroblasts",
@@ -16700,61 +16218,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "3d92f943-b2c2-5458-98cd-687c621ec2ad",
-  "kind": "case_report",
-  "title": "Atypical late presentation of BPAN in a male: A case report",
-  "doi": "10.1016/j.parkreldis.2018.09.010",
-  "pmid": "30220557",
-  "journal": "Parkinsonism & related disorders",
-  "publishedOn": "2018-09-08",
-  "url": "https://doi.org/10.1016/j.parkreldis.2018.09.010",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "2c1381ed-82cf-5f5b-9393-5d515d7b6744",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "d199720f-2ad1-51b5-a7df-59a9e9382ad1",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "dc524a91-9db0-5d48-892b-9d8707a5940d",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "422c8e26-df89-5e30-bf7c-ae95fbcbd43f",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "5b19b095-96bd-5927-a739-da5f0b4dcf45",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "7d0ba00b-eb2a-55af-9b06-102289caa45d",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "d38dc648-10e6-55d5-9e29-d2a538bf2538",
-    "position": 7,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "1f870ea3-6dd5-5564-8561-184c6107b1bd",
   "kind": "article",
   "title": "Insights into autophagosome biogenesis from structural and biochemical analyses of the ATG2A-WIPI4 complex",
@@ -17144,74 +16607,9 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "0d7c824f-bac6-5a83-91cc-7feb332ca0ac",
-  "kind": "case_report",
-  "title": "Transient swelling in the globus pallidus and substantia nigra in childhood suggests SENDA/BPAN",
-  "doi": "10.1212/wnl.0000000000005564",
-  "pmid": "29695595",
-  "journal": "Neurology",
-  "publishedOn": "2018-04-25",
-  "url": "https://doi.org/10.1212/wnl.0000000000005564",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "2838530b-c1c0-5be5-bf21-daeaedf7bb88",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "6f061987-cd16-5eb3-bb83-9feb34e55ace",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "6c8f836a-4d9a-5956-8dc7-a6ec487c4733",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "28d634ba-918b-5bba-8a21-dab856c23b4d",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "3943144c-8369-5ca9-8294-0310a4308b9b",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "9cea60c7-b60c-527d-8cf0-d68f5e7b1c19",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "a81061ff-5f5d-525f-86af-f49915db7d41",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "7f46a364-3d55-5f32-88b0-49bbc82de3c8",
-    "position": 8,
-    "orgIds": []
-   },
-   {
-    "personId": "b8bba5ba-657b-5c94-9a56-2fb2a864af41",
-    "position": 9,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "4f511f18-c275-5d77-a9d0-2c41dec66a9f",
   "kind": "article",
-  "title": "When Rett syndrome is due to genes other than &lt;i&gt;MECP2&lt;/i&gt;",
+  "title": "When Rett syndrome is due to genes other than MECP2",
   "abstract": "Two individuals meeting diagnostic criteria for Rett syndrome (RTT) but lacking a mutation in MECP2, the gene predominantly associated with this disorder, were provided additional genetic testing. This testing revealed pathogenic mutations in a gene not previously associated with RTT, CTNNB1, mutations in which lead to an autosomal dominant neurodevelopmental disorder affecting cell signaling and transcription factors as well as a likely pathogenic mutation in the WDR45 gene, which is associated with developmental delay in early childhood and progressive neurodegeneration in adolescence or adulthood related to iron accumulation in the globus pallidus and substantia nigra. These two individuals are described in relation to previous reports linking multiple other genes with RTT failing to show an MECP2 mutation. These individuals underscore the need to pursue additional molecular testing in RTT when a mutation in MECP2 is not detected.",
   "doi": "10.3233/trd-180021",
   "pmid": "29682453",
@@ -19278,67 +18676,6 @@
    "iron",
    "movement"
   ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "38a089e3-0d30-5830-9829-82c453815fb6",
-  "kind": "article",
-  "title": "Lessons from a pair of siblings with BPAN",
-  "doi": "10.1038/ejhg.2015.274",
-  "pmid": "27307113",
-  "pmcid": "PMC5070908",
-  "journal": "European journal of human genetics : EJHG",
-  "publishedOn": "2016-07-01",
-  "url": "https://doi.org/10.1038/ejhg.2015.274",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "5107b571-9d69-5b34-bde2-c2c438bdeb96",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "6b80d0dd-dc9c-5ee7-bd1d-998f0e729e99",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "77547a1d-3ab9-5745-80d9-fa2289d178af",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "e0e06f67-e911-5d84-83ee-4f42bf0e3dd4",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "b1e0b566-2981-5c6e-8393-89be3540b027",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "b9140016-3c78-5cf0-9a02-822f9ac64f64",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "7431064d-141a-5897-a862-b8862ee0a694",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "51eb72af-fb85-5f58-b8d6-bce9e697e527",
-    "position": 8,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
   "firstSeenAt": "2026-12-02"
  },
  {
@@ -21849,42 +21186,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "6b49ead3-ffb2-5b5e-8ad3-203046bf7a05",
-  "kind": "article",
-  "title": "Scavenging and characterization of short-lived radicals using a novel stable nitroxide radical with a characteristic UV-vis absorption spectrum",
-  "abstract": "A stable tert-butyl(10-phenyl-9-anthryl)nitroxide (BPAN) radical was newly synthesized and used for the capture/characterization of reactive radicals. Adducts obtained from the reactions of BPAN with in situ generated reactive radicals showed excellent stability, assuring complete isolation and purification. The structures of the adducts were established by LC-MS and NMR analyses.",
-  "doi": "10.1021/ol501328k",
-  "pmid": "25019641",
-  "journal": "Organic letters",
-  "publishedOn": "2014-07-14",
-  "url": "https://doi.org/10.1021/ol501328k",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "478e1900-d2b1-5c60-9b3b-9e9cdea2862f",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "ea65638c-6634-542f-a006-e632ddf257c7",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "1116a8b1-ae28-573f-888d-d4634ea4d0c0",
-    "position": 3,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "c591eff7-a6e1-5c8a-981d-93861e276360",
   "kind": "case_report",
   "title": "A novel WDR45 mutation in a patient with static encephalopathy of childhood with neurodegeneration in adulthood (SENDA)",
@@ -23665,47 +22966,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "29768af0-8e62-5253-81bc-1f7ffd491c2f",
-  "kind": "article",
-  "title": "Fluorescent polymer nanoparticle for selective sensing of intracellular hydrogen peroxide",
-  "abstract": "Fluorescent boronate-modified polyacrylonitrile (BPAN) nanoparticles of 50 nm diameter were fabricated for use as a selective H(2)O(2) sensor. The fluorescence intensity changed and an emission peak shifted when BPAN nanoparticles selectively interacted with H(2)O(2), relative to other reactive oxygen species (ROS). The BPAN nanoparticles undergo photoinduced electron transfer (PET) between a Schiff base moiety and boronate, which enhances the fluorescence and makes the nanoparticles suitable for selective ROS recognition. We demonstrate the use of these nanoparticles as a detector of endogenous H(2)O(2) produced in living cells. The representative features of the fluorescent BPAN nanoparticles that make them particularly attractive for H(2)O(2) and ROS detection are the following: they are easily synthesized as PET sensors; they exhibit a characteristic emission peak and peak shift that distinguishes reaction with H(2)O(2) from other ROS; and compared to organic compounds, the sensing moiety on BPAN polymer nanoparticles is more thermally stable and has superior mechanical properties, enabling their use in various biomedical applications.",
-  "doi": "10.1021/nn204899m",
-  "pmid": "22971112",
-  "journal": "ACS nano",
-  "publishedOn": "2012-09-12",
-  "url": "https://doi.org/10.1021/nn204899m",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "9ccee3c1-3c4d-5b6f-bb04-bda5529572e7",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "7638aeb9-9444-5b3c-9a1c-f72cfece7f89",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "3e5883c4-9af7-55eb-a688-fa00655aeabc",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "4f6b71bc-c1fe-53d3-9a64-47a2485192b0",
-    "position": 4,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "bb381d06-194c-567a-9aaa-28e1fc292738",
   "kind": "case_report",
   "title": "MRI, MR spectroscopy, and diffusion tensor imaging findings in patient with static encephalopathy of childhood with neurodegeneration in adulthood (SENDA)",
@@ -23848,211 +23108,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "f3cb5c11-09db-5650-be5d-04777829ec55",
-  "kind": "article",
-  "title": "Radiation dose to the brachial plexus in nasopharyngeal carcinoma treated with intensity-modulated radiation therapy: An increased risk of an excessive dose to the brachial plexus adjacent to gross nodal disease",
-  "abstract": "This retrospective study aimed to evaluate the dose to the brachial plexus in patients with nasopharyngeal carcinoma (NPC) treated with intensity-modulated radiation therapy (IMRT). Twenty-eight patients were selected and the brachial plexus was delineated retrospectively. Brachial plexus adjacent/not adjacent to nodes were defined and abbreviated as BPAN and BPNAN, respectively. Dose distribution was recalculated and a dose-volume histogram was generated based on the original treatment plan. The maximum dose to the left brachial plexus was 59.12-78.47 Gy, and the percentage of patients receiving the maximum dose exceeding 60, 66 and 70 Gy was 96.4, 57.1 and 25.0%, respectively; the maximum dose to the right brachial plexus was 59.74-80.31 Gy, and the percentage of patients exposed to a maximum dose exceeding 60, 66 and 70 Gy was 96.4, 64.3 and 39.3%, respectively. For the left brachial plexus, the maximum doses to the BPANs and the BPNANs were 72.84±3.91 and 64.81±3.47 Gy, respectively (p<0.001). For the right brachial plexus, the maximum doses to the BPANs and the BPNANs were 72.91±4.74 and 64.91±3.52 Gy, respectively (p<0.001). The difference between the left BPANs and the left BPNANs was statistically significant not only for V60 (3.60 vs. 1.01 cm(3), p=0.028) but also for V66 (1.26 vs. 0.11 cm(3), p=0.046). There were significant differences in V60 (3.68 vs. 1.16 cm(3), p<0.001) and V66 (1.83 vs. 1.23 cm(3), p=0.012) between the right BPANs and the right BPNANs. In conclusion, a large proportion of patients were exposed to the maximum dose to the brachial plexus exceeding the Radiation Therapy Oncology Group-recommended restraints when the brachial plexus was not outlined. The BPANs are at a significantly higher risk of receiving an excessive radiation dose when compared to the BPNANs. A further study is underway to test whether brachial plexus contouring assists in the dose reduction to the brachial plexus for IMRT optimization.",
-  "doi": "10.3892/etm.2012.592",
-  "pmid": "22970028",
-  "pmcid": "PMC3439114",
-  "journal": "Experimental and therapeutic medicine",
-  "publishedOn": "2012-05-28",
-  "url": "https://doi.org/10.3892/etm.2012.592",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "4b7a4d54-2fce-5e5d-ad8d-e600cc1568ac",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "a810a943-2aea-5677-bbf2-bece82b987b8",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "a976996b-e71c-5590-8e7e-6d815c620f7f",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "07c48748-6849-57ff-ae2a-21342d471d89",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "e4982812-b8d7-51e2-9e76-78044b4feda7",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "13a0cdb8-ae16-5e38-8436-7d8ea4b12c16",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "3a98b868-9547-57a6-9c0e-1a0551271fd8",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "25b1bd8a-2386-5ade-afa3-e4595e893578",
-    "position": 8,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "c545ae92-b672-582f-a95a-8416b32ec835",
-  "kind": "article",
-  "title": "Thinking about eating food activates visual cortex with reduced bilateral cerebellar activation in females with anorexia nervosa: an fMRI study",
-  "abstract": "BackgroundWomen with anorexia nervosa (AN) have aberrant cognitions about food and altered activity in prefrontal cortical and somatosensory regions to food images. However, differential effects on the brain when thinking about eating food between healthy women and those with AN is unknown.MethodsFunctional magnetic resonance imaging (fMRI) examined neural activation when 42 women thought about eating the food shown in images: 18 with AN (11 RAN, 7 BPAN) and 24 age-matched controls (HC).ResultsGroup contrasts between HC and AN revealed reduced activation in AN in the bilateral cerebellar vermis, and increased activation in the right visual cortex. Preliminary comparisons between AN subtypes and healthy controls suggest differences in cortical and limbic regions.ConclusionsThese preliminary data suggest that thinking about eating food shown in images increases visual and prefrontal cortical neural responses in females with AN, which may underlie cognitive biases towards food stimuli and ruminations about controlling food intake. Future studies are needed to explicitly test how thinking about eating activates restraint cognitions, specifically in those with restricting vs. binge-purging AN subtypes.",
-  "doi": "10.1371/journal.pone.0034000",
-  "pmid": "22479499",
-  "pmcid": "PMC3313953",
-  "journal": "PloS one",
-  "publishedOn": "2012-03-27",
-  "url": "https://doi.org/10.1371/journal.pone.0034000",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "77591b4a-5270-5650-8367-9dcc7c28ec55",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "28c12dca-1330-5ef8-81cd-ef60383dc997",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "f940b603-c5e7-508f-8a86-58240cff0861",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "bdfe5dec-b03a-5e98-a216-a5178d32238f",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "ca1af471-9430-5673-908a-9781af613b8e",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "36292058-4da3-5a07-930f-e0a34bb0f56b",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "3f345c0d-4dca-5b9e-a1b9-93c02361f202",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "7bf52cd1-45f8-5ffc-b51e-69ee03cf8785",
-    "position": 8,
-    "orgIds": []
-   },
-   {
-    "personId": "fcdfee29-379e-5d8d-94f5-d0d276df3bd8",
-    "position": 9,
-    "orgIds": []
-   },
-   {
-    "personId": "6fed819e-cf63-5bb2-8527-333d174abffb",
-    "position": 10,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [
-   "mri"
-  ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "698eaa29-edfa-588f-902b-8f69deb93db6",
-  "kind": "article",
-  "title": "Restraint of appetite and reduced regional brain volumes in anorexia nervosa: a voxel-based morphometric study",
-  "abstract": "BackgroundPrevious Magnetic Resonance Imaging (MRI) studies of people with anorexia nervosa (AN) have shown differences in brain structure. This study aimed to provide preliminary extensions of this data by examining how different levels of appetitive restraint impact on brain volume.MethodsVoxel based morphometry (VBM), corrected for total intracranial volume, age, BMI, years of education in 14 women with AN (8 RAN and 6 BPAN) and 21 women (HC) was performed. Correlations between brain volume and dietary restraint were done using Statistical Package for the Social Sciences (SPSS).ResultsIncreased right dorsolateral prefrontal cortex (DLPFC) and reduced right anterior insular cortex, bilateral parahippocampal gyrus, left fusiform gyrus, left cerebellum and right posterior cingulate volumes in AN compared to HC. RAN compared to BPAN had reduced left orbitofrontal cortex, right anterior insular cortex, bilateral parahippocampal gyrus and left cerebellum. Age negatively correlated with right DLPFC volume in HC but not in AN; dietary restraint and BMI predicted 57% of variance in right DLPFC volume in AN.ConclusionsIn AN, brain volume differences were found in appetitive, somatosensory and top-down control brain regions. Differences in regional GMV may be linked to levels of appetitive restraint, but whether they are state or trait is unclear. Nevertheless, these discrete brain volume differences provide candidate brain regions for further structural and functional study in people with eating disorders.",
-  "doi": "10.1186/1471-244x-11-179",
-  "pmid": "22093442",
-  "pmcid": "PMC3278387",
-  "journal": "BMC psychiatry",
-  "publishedOn": "2011-11-17",
-  "url": "https://doi.org/10.1186/1471-244x-11-179",
-  "openAccess": true,
-  "authors": [
-   {
-    "personId": "77591b4a-5270-5650-8367-9dcc7c28ec55",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "3663548f-ec77-5692-93f2-e8e1d054c149",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "28c12dca-1330-5ef8-81cd-ef60383dc997",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "36292058-4da3-5a07-930f-e0a34bb0f56b",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "3f345c0d-4dca-5b9e-a1b9-93c02361f202",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "ca9715a7-47c5-5226-bfaf-e1d3b4ce8618",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "7bf52cd1-45f8-5ffc-b51e-69ee03cf8785",
-    "position": 7,
-    "orgIds": []
-   },
-   {
-    "personId": "fcdfee29-379e-5d8d-94f5-d0d276df3bd8",
-    "position": 8,
-    "orgIds": []
-   },
-   {
-    "personId": "6fed819e-cf63-5bb2-8527-333d174abffb",
-    "position": 9,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [
-   "mri"
-  ],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "76aa8248-5f34-5bb7-9d1d-e96b38f118e6",
   "kind": "review",
   "title": "Neuroimaging features of neurodegeneration with brain iron accumulation",
@@ -24128,62 +23183,6 @@
   "firstSeenAt": "2026-12-02"
  },
  {
-  "id": "b78a7d4b-fdc6-5118-be90-e4286820cf33",
-  "kind": "article",
-  "title": "Nano-structured polyaniline-ionic liquid composite film coated steel wire for headspace solid-phase microextraction of organochlorine pesticides in water",
-  "abstract": "A novel nano-structured polyaniline-ionic liquid (i.e. 1-butyl-3-methylimidazolium hexafluorophosphate, BMIPF(6)) composite (BPAN) film coated steel wire was prepared by electrochemical deposition. Scanning electron microscopy images showed that the obtained porous BPAN coating consisted of nanofibers, whose diameter ranged from 50 to 80 nm. Furthermore, the novel nano-structured composite coating was very stable at relatively high temperatures (up to 350 °C) and it could be used for more 250 times without obvious decrease of the extraction efficiency. The novel BPAN coating was used for the headspace solid-phase microextraction (HS-SPME) of organochlorine pesticides (i.e. hexachlorocyolohexane, dichlorodiphenyldichloroethylene, dichlorodiphenyldichloroethane, dichlorodiphenyltrichloroethane), coupled with gas chromatography-electron capture detection (GC-ECD). The BPAN coating showed better analytical capability on the whole compared with common polyaniline (PANI) and polydimethylsiloxane (PDMS) coatings. The key parameters influencing extraction efficiency were investigated and optimized, including desorption time, stirring speed, extraction temperature, extraction time and ionic strength. The relative standard deviations (RSDs) for single fiber repeatability ranged from 2.3 to 8.7% (n=6) and the RSDs for fiber-to-fiber reproducibility (n=6) were 4.2-12.1%, respectively. The linear ranges exceeded three magnitudes with correlation coefficients above 0.99. The detection limits were 0.12-0.31 ng L(-1). The proposed method was successfully applied for the determination of organochlorine pesticides in lake water, waste water and sewage treatment plant effluent with good recoveries from 88.9 to 112.9%.",
-  "doi": "10.1016/j.chroma.2011.07.041",
-  "pmid": "21821255",
-  "journal": "Journal of chromatography. A",
-  "publishedOn": "2011-07-22",
-  "url": "https://doi.org/10.1016/j.chroma.2011.07.041",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "ea6961b1-4a08-5d3c-abbb-baf292e80075",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "915d3c90-f8f4-5644-9513-ef6a1c38c405",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "f5763d57-1d3c-5543-afae-2c69d5258d35",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "7dde0dd9-8702-55a0-97d5-e6dd89a8649b",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "6c9f041d-bd3e-5885-8a63-7ac7508ce9e5",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "eb9e40d5-28e8-5c54-81dd-616919f8f0e3",
-    "position": 6,
-    "orgIds": []
-   },
-   {
-    "personId": "7dea6ce8-128e-5267-922c-a914f16dee72",
-    "position": 7,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-02"
- },
- {
   "id": "ce5ff9d7-f45f-5be3-adef-3aad9efb685d",
   "kind": "review",
   "title": "Genetics of neurodegeneration with brain iron accumulation",
@@ -24250,57 +23249,6 @@
    "iron",
    "movement"
   ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "6549eec8-88e1-5497-84f2-0246fbc744e0",
-  "kind": "article",
-  "title": "Evidence of complex involvement of serotonergic genes with restrictive and binge purge subtypes of anorexia nervosa",
-  "abstract": "ObjectivesThere is mixed evidence of association of serotoninergic genes with anorexia nervosa (AN), but substantial evidence for the involvement of serotonergic mechanisms in appetite control. This study was designed to investigate possible associations between the two subtypes of AN (Restricting-RAN, and Binge-purging-BPAN) and polymorphisms within five genes encoding for proteins involved in the serotoninergic system.MethodsIn order to carry out this investigation we have conducted a case-control association study on 226 females meeting the criteria for AN, and 678 matched healthy females.ResultsOur data show a significant association between polymorphisms with the gene encoding HTR2A with both AN subtypes, an association between polymorphisms within the genes encoding HTR1D and HTR1B with RAN, and an association between polymorphisms within the gene encoding HTR2C with BPAN. No associations were found for any polymorphisms of the serotonin transporter gene. This outcome indicates a substantial and complex inter-relationship between serotoninergic genes and AN.ConclusionsGiven these data we hypothesis that the expression or control of expression of several genes of the serotoninergic system, and interactions between these genes, could exert considerable influence over the specific symptomatology of the subtypes of AN.",
-  "doi": "10.3109/15622975.2010.484550",
-  "pmid": "20545463",
-  "journal": "The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry",
-  "publishedOn": "2010-09-01",
-  "url": "https://doi.org/10.3109/15622975.2010.484550",
-  "openAccess": false,
-  "authors": [
-   {
-    "personId": "128a9270-a1cc-5874-a39b-e389caa7844d",
-    "position": 1,
-    "orgIds": []
-   },
-   {
-    "personId": "30429be6-e06c-58c1-83bf-f8c124dafe83",
-    "position": 2,
-    "orgIds": []
-   },
-   {
-    "personId": "cf8783df-16bc-58a3-a501-af19dce333fc",
-    "position": 3,
-    "orgIds": []
-   },
-   {
-    "personId": "56c1d0c2-39dd-5c51-94dc-dfa621c8e815",
-    "position": 4,
-    "orgIds": []
-   },
-   {
-    "personId": "cdf897d1-7d11-5747-8eea-544a8e37573f",
-    "position": 5,
-    "orgIds": []
-   },
-   {
-    "personId": "d153d8f1-77d7-5284-b1e7-4494ddd9155e",
-    "position": 6,
-    "orgIds": []
-   }
-  ],
-  "sources": [
-   "europepmc"
-  ],
-  "relevance": "core",
-  "approaches": [],
-  "tags": [],
   "firstSeenAt": "2026-12-02"
  }
 ]

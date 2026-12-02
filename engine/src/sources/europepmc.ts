@@ -62,5 +62,6 @@ export function parseEuropePmc(json: any): Incoming[] {
   });
 }
 
-const stripTags = (s?: string) => (s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : undefined);
+const decode = (s: string) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&');
+const stripTags = (s?: string) => (s ? decode(decode(s)).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : undefined);
 const cleanTitle = (s?: string) => (stripTags(s) ?? '(untitled)').replace(/\.$/, '');
