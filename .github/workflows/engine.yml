@@ -1,0 +1,54 @@
+name: Engine run
+
+# Manual for now: Actions → "Engine run" → Run workflow.
+# To make it self-updating, uncomment the schedule (daily, 06:17 UTC).
+on:
+  workflow_dispatch:
+    inputs:
+      disease:
+        description: Disease profile (file name in diseases/) or "all"
+        default: bpan
+      sources:
+        description: Optional subset, e.g. "europepmc,clinicaltrials"
+        default: ''
+  # schedule:
+  #   - cron: '17 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engine
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Collect
+        env:
+          RAREHUB_CONTACT: ${{ secrets.RAREHUB_CONTACT }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DISEASE: ${{ inputs.disease || 'bpan' }}
+          SOURCES: ${{ inputs.sources }}
+        run: |
+          ARGS="--disease $DISEASE"
+          [ -n "$SOURCES" ] && ARGS="$ARGS --sources $SOURCES"
+          [ -n "$DATABASE_URL" ] && ARGS="$ARGS --publish"
+          npm run engine -- $ARGS
+      - name: Save results to the repo
+        run: |
+          git config user.name "rarehub-engine"
+          git config user.email "engine@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && echo "nothing new" && exit 0
+          git commit -m "engine: ${{ inputs.disease || 'bpan' }} run $(date -u +%F)"
+          git push
+      - name: Summary
+        if: always()
+        run: cat data/${{ inputs.disease || 'bpan' }}/LATEST.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true

@@ -1,0 +1,24 @@
+{
+  "name": "rarehub",
+  "private": true,
+  "type": "module",
+  "description": "Self-updating research engine and hub for rare genetic diseases. BPAN first.",
+  "scripts": {
+    "engine": "tsx engine/src/cli.ts",
+    "test": "tsx --test engine/test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "test:schema": "bash scripts/test-schema.sh",
+    "design:build": "tsx design/build.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "postgres": "^4.2.0"
+  }
+}

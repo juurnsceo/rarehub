@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RareHub · Style page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--space-2); }
+  .sw { background: var(--color-surface); border-radius: var(--radius-sm); overflow: hidden; font-size: var(--size-xs); }
+  .sw div { height: 48px; }
+  .sw p { margin: 0; padding: var(--space-2); }
+  section { display: grid; gap: var(--space-3); }
+</style>
+</head>
+<body>
+<main class="screen">
+  <header><p class="label">RareHub</p><h1 class="title">Style page</h1>
+    <p class="muted">Every style used in the product, from one place. Colors and sizes come from design/tokens.json.</p></header>
+
+  <section><p class="label">Colors and what they mean</p>
+    <div class="swatches" id="sw"></div></section>
+
+  <section><p class="label">Type</p>
+    <h2 class="title">Who's working on BPAN</h2>
+    <h3 class="heading">Gene therapy programs</h3>
+    <p>Body text in Inter. Short, plain sentences.</p>
+    <p class="muted">Muted text for meta lines.</p>
+    <div class="figure">142</div></section>
+
+  <section><p class="label">Buttons · one primary per screen</p>
+    <div style="display:flex;gap:var(--space-2);flex-wrap:wrap">
+      <button class="btn btn-primary">Log seizure</button>
+      <button class="btn btn-secondary">Add note</button>
+      <button class="btn btn-ghost">Follow</button>
+      <button class="btn btn-plain">Cancel</button></div></section>
+
+  <section><p class="label">Status marks</p>
+    <div style="display:flex;gap:var(--space-2);flex-wrap:wrap">
+      <span class="mark mark-attention">● Dose due</span>
+      <span class="mark mark-done">Recruiting</span>
+      <span class="mark mark-suggestion">✦ Suggested</span>
+      <span class="mark">Preprint</span></div></section>
+
+  <section><p class="label">Rows · details in rows, the value is what you tap</p>
+    <div class="rows">
+      <div class="row"><span class="muted">Started</span><span class="value tap">Today 3:42 PM</span></div>
+      <div class="row"><span class="muted">Type</span><span class="value tap">Absence</span></div>
+      <div class="row"><span class="muted">Length</span><span class="value tap">0:45</span></div></div></section>
+
+  <section><p class="label">List items · actions on hover (always on touch)</p>
+    <div class="rows" style="overflow:hidden">
+      <div class="item"><div><div class="heading">Dr. Ana Rivera</div><div class="meta">Boston Children's Hospital · 6 papers · Gene therapy</div></div>
+        <div class="actions"><button class="btn btn-ghost">Follow</button></div></div>
+      <div class="item"><div><div class="heading">Oral trehalose in BPAN</div><div class="meta">Phase 1/2 · Portland, OR</div></div>
+        <div class="actions"><span class="mark mark-done">Recruiting</span></div></div></div></section>
+</main>
+<script>
+  const meaning = { action: 'The one main action', attention: 'Needs you — and nothing else', done: 'Done / active / good', danger: 'Destructive only' };
+  const css = getComputedStyle(document.documentElement);
+  const names = ['paper','surface','ink','muted','faint','line','action','action-tint','attention','attention-tint','done','done-tint','danger'];
+  document.getElementById('sw').innerHTML = names.map(n => {
+    const v = css.getPropertyValue('--color-' + n).trim();
+    return `<div class="sw"><div style="background:${v}"></div><p><b>${n}</b> ${v}<br><span class="muted">${meaning[n] ?? ''}</span></p></div>`;
+  }).join('');
+</script>
+</body>
+</html>
