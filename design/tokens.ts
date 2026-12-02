@@ -15,10 +15,11 @@ export const tokens = {
     "attentionTint": "#FBEADF",
     "done": "#1F8A5B",
     "doneTint": "#E2F3EA",
-    "danger": "#C23B3B"
+    "danger": "#C23B3B",
+    "tile": "#F1EFEA"
   },
   "font": {
-    "title": "'Fraunces', Georgia, serif",
+    "title": "'Inter Tight', 'Inter', -apple-system, system-ui, sans-serif",
     "text": "'Inter', -apple-system, system-ui, sans-serif",
     "mono": "'JetBrains Mono', ui-monospace, monospace"
   },
@@ -29,7 +30,8 @@ export const tokens = {
     "lg": 18,
     "xl": 22,
     "xxl": 28,
-    "display": 36
+    "display": 36,
+    "hero": 44
   },
   "weight": {
     "regular": 400,

@@ -15,7 +15,8 @@
   --color-done: #1F8A5B;
   --color-done-tint: #E2F3EA;
   --color-danger: #C23B3B;
-  --font-title: 'Fraunces', Georgia, serif;
+  --color-tile: #F1EFEA;
+  --font-title: 'Inter Tight', 'Inter', -apple-system, system-ui, sans-serif;
   --font-text: 'Inter', -apple-system, system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --size-xs: 12px;
@@ -25,6 +26,7 @@
   --size-xl: 22px;
   --size-xxl: 28px;
   --size-display: 36px;
+  --size-hero: 44px;
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;

@@ -54,6 +54,7 @@ interface Tagged {
   tags: string[];
   sources: SourceName[];
   firstSeenAt: string;                    // ISO date the engine first saw it
+  lastChangedAt?: string;                 // last time a watched field changed (status, amount ...)
 }
 
 export type WorkKind = 'article' | 'preprint' | 'review' | 'case_report' | 'abstract' | 'other';
@@ -135,5 +136,15 @@ export interface RunResult {
   finishedAt: string;
   stats: Partial<Record<SourceName, SourceStats>>;
   added: { works: string[]; trials: string[]; grants: string[] };
+  changed: Change[];
   totals: Record<keyof Dataset, number>;
+}
+
+/** One line in the "what's new" feed (data/<disease>/changes.json). */
+export interface Change {
+  date: string;
+  kind: 'work' | 'trial' | 'grant' | 'sweep';
+  id?: string;
+  change: 'new' | 'updated' | 'sweep';
+  detail?: string[];
 }

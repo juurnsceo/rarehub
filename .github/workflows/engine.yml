@@ -1,7 +1,7 @@
 name: Engine run
 
 # Manual for now: Actions → "Engine run" → Run workflow.
-# To make it self-updating, uncomment the schedule (daily, 06:17 UTC).
+# Runs every day at 06:17 UTC (1:17 AM New York). Manual: Actions → "Engine run" → Run workflow.
 on:
   workflow_dispatch:
     inputs:
@@ -11,8 +11,8 @@ on:
       sources:
         description: Optional subset, e.g. "europepmc,clinicaltrials"
         default: ''
-  # schedule:
-  #   - cron: '17 6 * * *'
+  schedule:
+    - cron: '17 6 * * *'
 
 permissions:
   contents: write

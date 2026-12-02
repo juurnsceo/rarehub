@@ -30,7 +30,7 @@ export async function runEngine(opts: {
   const relevance = makeRelevance(profile);
   const run: RunResult = {
     disease: profile.id, startedAt: now.toISOString(), finishedAt: '', stats: {},
-    added: { works: [], trials: [], grants: [] }, totals: {} as RunResult['totals'],
+    added: { works: [], trials: [], grants: [] }, changed: [], totals: {} as RunResult['totals'],
   };
 
   for (const source of opts.sources ?? (Object.keys(COLLECTORS) as SourceName[])) {
@@ -52,6 +52,7 @@ export async function runEngine(opts: {
       const r = merger.add(item);
       if (r.added) { st.added++; run.added[`${item.type}s` as 'works' | 'trials' | 'grants'].push(r.id); }
       else if (r.updated) st.updated++;
+      if (r.detail && item.type !== 'work') run.changed.push({ date: today, kind: item.type, id: r.id, change: 'updated', detail: r.detail });
     }
     run.stats[source] = st;
     log(`  ✓ ${source}: ${st.found} found, ${st.kept} relevant, ${st.added} new, ${st.updated} updated`);

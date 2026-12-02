@@ -115,7 +115,7 @@ test('json store round-trips and writes a digest', async () => {
   const ds = empty();
   const run = await runEngine({ profile, dataset: ds, http: fakeHttp() });
   saveDataset('bpan', ds, root);
-  saveRun('bpan', run, buildDigest(profile, ds, run, true), root);
+  saveRun('bpan', run, buildDigest(profile, ds, run, true), true, root);
   const again = loadDataset('bpan', root);
   assert.deepEqual(again, clone(ds));
   assert.ok(existsSync(join(root, 'data/bpan/LATEST.md')));
@@ -161,4 +161,19 @@ test('ambiguous acronyms need context; encoded HTML in titles is cleaned', async
   const { parseEuropePmc } = await import('../src/sources/europepmc.ts');
   const [w] = parseEuropePmc({ resultList: { result: [{ id: '1', source: 'MED', title: 'Tau in &lt;i&gt;WDR45&lt;/i&gt;-related disease.' }] } }) as any;
   assert.equal(w.data.title, 'Tau in WDR45-related disease');
+});
+
+test('trial status changes are reported as updates in the feed', async () => {
+  const ds = empty();
+  await runEngine({ profile, dataset: ds, http: fakeHttp(), now: new Date('2026-12-01T12:00:00Z') });
+  const ct = clone(trialsPage);
+  ct.studies[0].protocolSection.statusModule.overallStatus = 'ACTIVE_NOT_RECRUITING';
+  const run = await runEngine({ profile, dataset: ds, http: fakeHttp({ epmc: europePmcPage, oa: openAlexPage, ct, rep: reporterPage }), now: new Date('2026-12-02T12:00:00Z') });
+  assert.equal(run.changed.length, 1);
+  assert.deepEqual(run.changed[0].detail, ['Status: recruiting → active not recruiting']);
+  assert.equal(ds.trials[run.changed[0].id!].lastChangedAt, '2026-12-02');
+  const { changesFor } = await import('../src/store/json.ts');
+  const feed = changesFor(run, false);
+  assert.equal(feed[0].change, 'updated');
+  assert.equal(changesFor(run, true)[0].kind, 'sweep');
 });

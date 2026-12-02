@@ -32,7 +32,7 @@ for (const id of diseases) {
   const run = await runEngine({ profile, dataset, http, sources, log: console.log });
   const digest = buildDigest(profile, dataset, run, firstRun);
   saveDataset(id, dataset);
-  saveRun(id, run, digest);
+  saveRun(id, run, digest, firstRun);
   console.log(`  totals: ${JSON.stringify(run.totals)}`);
   if (Object.values(run.stats).every((s) => s?.error)) failed = true;
 

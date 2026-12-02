@@ -17,7 +17,15 @@ export function buildDigest(p: DiseaseProfile, ds: Dataset, run: RunResult, firs
     L.push(...overview(ds));
     return L.join('\n') + '\n';
   }
-  if (!works.length && !trials.length && !grants.length) {
+  if (run.changed.length) {
+    L.push(`## Updated (${run.changed.length})`, '');
+    for (const c of run.changed) {
+      const x = c.kind === 'trial' ? ds.trials[c.id!] : ds.grants[c.id!];
+      if (x) L.push(`- **${x.title}** — ${c.detail!.join('; ')}`);
+    }
+    L.push('');
+  }
+  if (!works.length && !trials.length && !grants.length && !run.changed.length) {
     L.push('Nothing new since the last run.', '');
   }
   if (trials.length) {

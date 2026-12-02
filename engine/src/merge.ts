@@ -6,7 +6,14 @@ import { normText, personNameKey, uuidFor } from './ids.ts';
 import { kindFromPubTypes } from './classify.ts';
 
 type Coll = keyof Dataset;
-export interface MergeOutcome { id: string; added: boolean; updated: boolean }
+export interface MergeOutcome { id: string; added: boolean; updated: boolean; detail?: string[] }
+
+/** Fields people care about when they change. */
+const WATCH: Record<string, [string, string][]> = {
+  trials: [['status', 'Status'], ['phases', 'Phase'], ['completionDate', 'Completion date']],
+  grants: [['fiscalYear', 'Funded through FY'], ['amount', 'Amount'], ['endDate', 'End date']],
+};
+const show = (v: unknown) => (Array.isArray(v) ? v.join(', ') : v === undefined || v === null || v === '' ? '—' : String(v)).replace(/_/g, ' ').toLowerCase();
 
 export class Merger {
   private index: Record<Coll, Map<string, string>> = {
@@ -99,6 +106,7 @@ export class Merger {
     }
     const rec = coll[id];
     const before = JSON.stringify(rec);
+    const watched = (WATCH[c] ?? []).map(([k]) => JSON.stringify(rec[k]));
     fill(rec, data);
     if (keepKind && data.kind) rec.kind = data.kind;
     if (data.authors) rec.authors = data.authors;
@@ -106,7 +114,10 @@ export class Merger {
     if (c !== 'works') for (const [k, v] of Object.entries(data)) if (v !== undefined && !(Array.isArray(v) && v.length === 0)) rec[k] = v;
     rec.sources = union(rec.sources, [source]);
     this.reg(c, id, c === 'works' ? [...workKeys(rec), ...keys] : keys);
-    return { id, added: false, updated: JSON.stringify(rec) !== before };
+    const detail = (WATCH[c] ?? []).flatMap(([k, label], i) =>
+      JSON.stringify(rec[k]) !== watched[i] && watched[i] !== undefined ? [`${label}: ${show(JSON.parse(watched[i]))} → ${show(rec[k])}`] : []);
+    if (detail.length) rec.lastChangedAt = this.today;
+    return { id, added: false, updated: JSON.stringify(rec) !== before, detail: detail.length ? detail : undefined };
   }
 }
 
