@@ -75,6 +75,7 @@ diseases/*.json ──► engine (GitHub Actions, daily) ──► data/<disease
   **First live run not done yet** (run "Engine run" in GitHub Actions).
 
 ## Open items
+0. GitHub Actions won't start on this private repo: the account has a failed payment or spending limit (Billing & plans). Fix billing, or make the repo public (Actions are free on public repos; no patient data ever lives here).
 1. Run the first live sweep and review the BPAN digest for misses and noise.
 2. Create the Supabase project; add `DATABASE_URL` as a GitHub secret; apply migrations.
 3. Add `RAREHUB_CONTACT` secret (email for API politeness pools).
