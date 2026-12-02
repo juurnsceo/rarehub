@@ -1,0 +1,45 @@
+name: Preview site
+
+# Publishes the review site to GitHub Pages:
+#   https://juurnsceo.github.io/rarehub/          (findings)
+#   https://juurnsceo.github.io/rarehub/design/   (style page)
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'design/**', 'data/**', 'diseases/**', '.github/workflows/pages.yml']
+  workflow_run:
+    workflows: ['Engine run']   # engine commits don't trigger push workflows, so listen for the run
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r site/* _site/
+          cp -r design diseases _site/
+          [ -d data ] && cp -r data _site/ || mkdir -p _site/data
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+        with: { enablement: true }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

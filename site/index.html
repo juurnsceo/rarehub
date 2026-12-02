@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RareHub · preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design/tokens.css">
+<link rel="stylesheet" href="design/kit.css">
+<style>
+  /* Screen-specific layout only; colors and sizes come from tokens. */
+  .screen { padding-bottom: calc(var(--space-12) * 2); }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); }
+  .chips { display: flex; gap: var(--space-2); overflow-x: auto; padding-bottom: var(--space-1); scrollbar-width: none; }
+  .chip { flex: none; min-height: 36px; padding: 0 var(--space-3); border-radius: var(--radius-pill); border: 1px solid var(--color-line);
+          background: var(--color-surface); color: var(--color-muted); font: var(--weight-medium) var(--size-sm) var(--font-text); cursor: pointer; }
+  .chip[aria-pressed="true"] { border-color: var(--color-action); color: var(--color-action); background: var(--color-action-tint); }
+  .list { border-radius: var(--radius-md); overflow: hidden; }
+  .item { display: block; text-decoration: none; color: inherit; }
+  .item .heading { font-size: var(--size-md); }
+  .item .meta { margin-top: var(--space-1); }
+  .marks { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-2); }
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); }
+  .stat { background: var(--color-surface); border-radius: var(--radius-md); padding: var(--space-4); text-decoration: none; color: inherit; }
+  .stat .figure { font-size: var(--size-xxl); }
+  .search { width: 100%; min-height: var(--touch); border: 1px solid var(--color-line); border-radius: var(--radius-pill);
+            padding: 0 var(--space-4); font: var(--size-md) var(--font-text); background: var(--color-surface); color: var(--color-ink); }
+  .abstract { background: var(--color-surface); border-radius: var(--radius-md); padding: var(--space-4); white-space: pre-wrap; }
+  .back { color: var(--color-action); text-decoration: none; font-weight: var(--weight-medium); font-size: var(--size-sm); }
+  .empty { padding: var(--space-8) var(--space-4); text-align: center; color: var(--color-muted); background: var(--color-surface); border-radius: var(--radius-md); }
+  .more { width: 100%; justify-content: center; }
+  .tabbar a { display: grid; gap: 2px; justify-items: center; padding: var(--space-1) 0; }
+  .tabbar svg { width: 22px; height: 22px; }
+  @media (min-width: 768px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+</style>
+</head>
+<body>
+<main class="screen" id="app"><p class="muted">Loading…</p></main>
+<nav class="tabbar" id="tabs"></nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>

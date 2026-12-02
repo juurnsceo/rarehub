@@ -33,6 +33,7 @@ jobs:
       - name: Collect
         env:
           RAREHUB_CONTACT: ${{ secrets.RAREHUB_CONTACT }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DISEASE: ${{ inputs.disease || 'bpan' }}
           SOURCES: ${{ inputs.sources }}

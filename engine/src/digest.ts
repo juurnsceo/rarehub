@@ -36,7 +36,7 @@ export function buildDigest(p: DiseaseProfile, ds: Dataset, run: RunResult, firs
     L.push('');
   }
   L.push('## Sources', '');
-  for (const [s, st] of Object.entries(run.stats)) L.push(`- ${s}: ${st!.error ? `error: ${st!.error}` : `${st!.found} found, ${st!.added} new, ${st!.updated} updated`}`);
+  for (const [s, st] of Object.entries(run.stats)) L.push(`- ${s}: ${st!.error ? `error: ${st!.error}` : `${st!.found} found, ${st!.kept ?? st!.found} relevant, ${st!.added} new, ${st!.updated} updated`}`);
   return L.join('\n') + '\n';
 }
 

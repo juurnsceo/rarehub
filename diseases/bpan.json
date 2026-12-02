@@ -2,7 +2,9 @@
   "id": "bpan",
   "name": "Beta-propeller protein-associated neurodegeneration",
   "shortName": "BPAN",
-  "genes": ["WDR45"],
+  "genes": [
+    "WDR45"
+  ],
   "aliases": [
     "beta-propeller protein-associated neurodegeneration",
     "beta propeller protein associated neurodegeneration",
@@ -16,13 +18,38 @@
   ],
   "omimId": "300894",
   "orphanetId": "329284",
-  "family": ["neurodegeneration with brain iron accumulation", "NBIA", "congenital disorders of autophagy"],
+  "family": [
+    "neurodegeneration with brain iron accumulation",
+    "NBIA",
+    "congenital disorders of autophagy"
+  ],
   "search": {
-    "core": ["WDR45", "WIPI4", "BPAN", "beta-propeller protein-associated neurodegeneration", "SENDA", "NBIA5"],
-    "exclude": ["WDR45B", "WDR45L", "WIPI3"],
+    "core": [
+      "WDR45",
+      "WIPI4",
+      "BPAN",
+      "beta-propeller protein-associated neurodegeneration",
+      "SENDA",
+      "NBIA5"
+    ],
+    "exclude": [
+      "WDR45B",
+      "WDR45L",
+      "WIPI3"
+    ],
     "startYear": 2010
   },
   "relevance": {
-    "mustMention": ["WDR45", "WIPI4", "WIPI-4", "BPAN", "beta-propeller", "beta propeller", "SENDA", "NBIA5", "NBIA 5"]
+    "mustMention": [
+      "WDR45",
+      "WIPI4",
+      "WIPI-4",
+      "BPAN",
+      "beta-propeller",
+      "beta propeller",
+      "NBIA5",
+      "NBIA 5",
+      "static encephalopathy of childhood with neurodegeneration in adulthood"
+    ]
   }
 }

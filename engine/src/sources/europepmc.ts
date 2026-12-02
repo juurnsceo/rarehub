@@ -2,13 +2,15 @@
 // Docs: https://europepmc.org/RestfulWebService
 import type { Collector, DiseaseProfile, Incoming, PersonDraft } from '../types.ts';
 import { normDoi, normOrcid } from '../ids.ts';
-import { orQuery } from '../profile.ts';
+
 
 const BASE = 'https://www.ebi.ac.uk/europepmc/webservices/rest/search';
 const MAX = 5000;
 
+/** Title, abstract and keywords only — full-text matches are mostly passing mentions. */
 export function europePmcQuery(p: DiseaseProfile): string {
-  return `(${orQuery(p.search.core)}) AND PUB_YEAR:[${p.search.startYear ?? 1990} TO 3000]`;
+  const fields = p.search.core.flatMap((t) => [`TITLE:"${t}"`, `ABSTRACT:"${t}"`, `KW:"${t}"`]).join(' OR ');
+  return `(${fields}) AND PUB_YEAR:[${p.search.startYear ?? 1990} TO 3000]`;
 }
 
 export const collectEuropePmc: Collector = async (profile, http) => {

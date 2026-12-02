@@ -14,7 +14,8 @@ export function openAlexSearch(p: DiseaseProfile): string {
 export const collectOpenAlex: Collector = async (profile, http) => {
   const out: Incoming[] = [];
   let cursor = '*';
-  const mailto = process.env.RAREHUB_CONTACT ? `&mailto=${encodeURIComponent(process.env.RAREHUB_CONTACT)}` : '';
+  const mailto = (process.env.RAREHUB_CONTACT ? `&mailto=${encodeURIComponent(process.env.RAREHUB_CONTACT)}` : '')
+    + (process.env.OPENALEX_API_KEY ? `&api_key=${encodeURIComponent(process.env.OPENALEX_API_KEY)}` : '');
   const from = `from_publication_date:${profile.search.startYear ?? 1990}-01-01`;
   while (out.length < MAX && cursor) {
     const url = `${BASE}?search=${encodeURIComponent(openAlexSearch(profile))}&filter=${from}&select=${SELECT}&per-page=200&cursor=${encodeURIComponent(cursor)}${mailto}`;

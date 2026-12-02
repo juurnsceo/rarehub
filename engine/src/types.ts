@@ -123,7 +123,7 @@ export interface Dataset {
   organizations: Record<string, Org>;
 }
 
-export interface SourceStats { found: number; added: number; updated: number; error?: string }
+export interface SourceStats { found: number; kept?: number; added: number; updated: number; error?: string }
 export interface RunResult {
   disease: string;
   startedAt: string;

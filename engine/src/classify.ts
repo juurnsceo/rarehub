@@ -22,7 +22,7 @@ export function makeRelevance(p: DiseaseProfile): (text: string) => Relevance {
 }
 
 const APPROACHES: [Approach, RegExp][] = [
-  ['gene_replacement', /\b(gene (replacement|therapy|therapies|transfer|supplementation)|AAV\d*|adeno-associated|lentivir\w*|viral vector)/i],
+  ['gene_replacement', /\b(gene (replacement|therapy|therapies|transfer|supplementation)|AAV-?\d*[- ](mediated|delivery|vector)|adeno-associated virus vector)/i],
   ['gene_editing', /\b(CRISPR|base edit\w*|prime edit\w*|gene edit\w*)/i],
   ['aso', /\b(antisense|ASOs?\b|oligonucleotide|splice-switching)/i],
   ['small_molecule', /\b(small[- ]molecule|drug repurpos\w*|compound screen\w*|drug screen\w*|deferiprone|chelat\w*|trehalose|rapamycin|spermidine|autophagy (inducer|activator|enhancer)s?)/i],

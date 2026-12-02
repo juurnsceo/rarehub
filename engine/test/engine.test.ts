@@ -129,3 +129,26 @@ test('name keys bridge source formats', () => {
   assert.equal(personNameKey('Hayflick, Susan'), 'hayflick|s');
   assert.equal(fromInvertedIndex({ b: [1], a: [0] }), 'a b');
 });
+
+test('passing mentions are dropped, and old ones pruned with their orphan people', async () => {
+  const ds = empty();
+  const epmc = clone(europePmcPage);
+  epmc.resultList.result.push({
+    id: '30000077', source: 'MED', pmid: '30000077', doi: '10.1000/als', title: 'ALS biomarkers in a large cohort',
+    abstractText: 'Unrelated to iron disorders.', authorList: { author: [{ fullName: 'Nobody N', firstName: 'N', lastName: 'Nobody' }] },
+    firstPublicationDate: '2025-01-01', pubTypeList: { pubType: ['Journal Article'] },
+  } as any);
+  const run = await runEngine({ profile, dataset: ds, http: fakeHttp({ epmc, oa: openAlexPage, ct: trialsPage, rep: reporterPage }) });
+  assert.equal(run.stats.europepmc!.found, 4);
+  assert.equal(run.stats.europepmc!.kept, 3);
+  assert.ok(!Object.values(ds.works).some((w) => w.pmid === '30000077'));
+  assert.ok(!Object.values(ds.people).some((p) => p.fullName.startsWith('Nobody')));
+
+  // An old "mention" record already in the dataset is pruned on the next run
+  const stale = Object.values(ds.works)[0];
+  stale.title = 'Something else'; stale.abstract = 'no match'; stale.doi = '10.9/x'; stale.pmid = undefined; stale.openalexId = undefined; stale.pmcid = undefined;
+  ds.works[stale.id] = stale;
+  const { classifyAll, prune } = await import('../src/run.ts');
+  classifyAll(profile, ds); prune(ds);
+  assert.equal(ds.works[stale.id], undefined);
+});

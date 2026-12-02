@@ -27,6 +27,7 @@ export async function runEngine(opts: {
   const now = opts.now ?? new Date();
   const today = now.toISOString().slice(0, 10);
   const merger = new Merger(dataset, today);
+  const relevance = makeRelevance(profile);
   const run: RunResult = {
     disease: profile.id, startedAt: now.toISOString(), finishedAt: '', stats: {},
     added: { works: [], trials: [], grants: [] }, totals: {} as RunResult['totals'],
@@ -43,23 +44,48 @@ export async function runEngine(opts: {
       log(`  ✗ ${source}: ${run.stats[source]!.error}`);
       continue;
     }
-    const st = { found: items.length, added: 0, updated: 0 };
+    const st = { found: items.length, kept: 0, added: 0, updated: 0 };
     for (const item of items) {
+      // Keep only items that actually name the disease (core) or its family. Passing mentions are noise.
+      if (relevance(incomingText(item)) === 'mention') continue;
+      st.kept++;
       const r = merger.add(item);
       if (r.added) { st.added++; run.added[`${item.type}s` as 'works' | 'trials' | 'grants'].push(r.id); }
       else if (r.updated) st.updated++;
     }
     run.stats[source] = st;
-    log(`  ✓ ${source}: ${st.found} found, ${st.added} new, ${st.updated} updated`);
+    log(`  ✓ ${source}: ${st.found} found, ${st.kept} relevant, ${st.added} new, ${st.updated} updated`);
   }
 
   classifyAll(profile, dataset);
+  prune(dataset);
   run.finishedAt = new Date().toISOString();
   run.totals = {
     works: Object.keys(dataset.works).length, trials: Object.keys(dataset.trials).length, grants: Object.keys(dataset.grants).length,
     people: Object.keys(dataset.people).length, organizations: Object.keys(dataset.organizations).length,
   };
   return run;
+}
+
+function incomingText(item: Incoming): string {
+  if (item.type === 'work') return `${item.data.title}\n${item.data.abstract ?? ''}`;
+  if (item.type === 'trial') return `${item.data.title}\n${item.data.summary ?? ''}\n${item.data.conditions.join('; ')}`;
+  return `${item.data.title}\n${item.data.abstract ?? ''}`;
+}
+
+/** Drop items that no longer qualify (e.g. after tightening rules), then people and orgs nothing points to. */
+export function prune(ds: Dataset) {
+  for (const c of ['works', 'trials', 'grants'] as const) {
+    for (const [id, x] of Object.entries(ds[c])) if (x.relevance === 'mention') delete ds[c][id];
+  }
+  const people = new Set<string>();
+  const orgs = new Set<string>();
+  for (const w of Object.values(ds.works)) for (const a of w.authors) { people.add(a.personId); a.orgIds.forEach((o) => orgs.add(o)); }
+  for (const t of Object.values(ds.trials)) { t.people.forEach((p) => people.add(p.personId)); if (t.sponsorOrgId) orgs.add(t.sponsorOrgId); }
+  for (const g of Object.values(ds.grants)) { g.people.forEach((p) => people.add(p.personId)); if (g.orgId) orgs.add(g.orgId); }
+  for (const id of Object.keys(ds.people)) if (!people.has(id)) delete ds.people[id];
+  for (const p of Object.values(ds.people)) p.orgIds.forEach((o) => orgs.add(o));
+  for (const id of Object.keys(ds.organizations)) if (!orgs.has(id)) delete ds.organizations[id];
 }
 
 /** Re-tag everything each run, so improved rules apply to old records too. */

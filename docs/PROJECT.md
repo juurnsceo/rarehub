@@ -65,6 +65,9 @@ diseases/*.json ──► engine (GitHub Actions, daily) ──► data/<disease
   country/state only; media in a private bucket. Ultra-rare + birth year + region can still identify
   a child, so research access will only ever be consented and de-identified. Legal review before launch.
 - 2026-12-02 · Claude API key comes later; engine runs on rules until then. Runs are manual for now.
+- 2026-12-02 · Repo made public (free Actions; no patient data ever lives in the repo).
+- 2026-12-02 · Preview site on GitHub Pages (free) for reviewing work on phone and desktop: https://juurnsceo.github.io/rarehub/
+- 2026-12-02 · Only items that name the disease (core) or its family are kept; Europe PMC searched on title/abstract/keywords only. "SENDA" dropped as a relevance term (also a Chilean agency acronym).
 - 2026-12-02 · Family-level items (e.g. NBIA trials) are kept and marked `family` — they're often the
   trials a BPAN child can actually join.
 
@@ -72,11 +75,13 @@ diseases/*.json ──► engine (GitHub Actions, daily) ──► data/<disease
 - 2026-12-02 · Repo set up. Schema (research graph, accounts/claims, patient logs) applied and tested
   with RLS checks. Engine: 4 collectors, identity resolution, tagging, digest, JSON + Postgres stores,
   tests passing on fixtures. Manual GitHub Action ready. Design tokens + kit + style page.
-  **First live run not done yet** (run "Engine run" in GitHub Actions).
+- 2026-12-02 · First live run: 304 BPAN papers, 75 NBIA-family papers, 13 trials (5 open), 1 NIH grant,
+  ~2,000 people, 19 organizations. OpenAlex returned 503 (retries next run). Preview site live.
 
 ## Open items
-0. GitHub Actions won't start on this private repo: the account has a failed payment or spending limit (Billing & plans). Fix billing, or make the repo public (Actions are free on public repos; no patient data ever lives here).
-1. Run the first live sweep and review the BPAN digest for misses and noise.
+1. Review the preview site for misses and noise. OpenAlex 503 on first run — check next run; consider a free OPENALEX_API_KEY secret.
+1b. NIH RePORTER returned only 1 grant — verify the search against reporter.nih.gov by hand.
+1c. Approach tags are keyword rules and over-tag (e.g. "gene therapy" on mechanism papers) until Claude extraction lands.
 2. Create the Supabase project; add `DATABASE_URL` as a GitHub secret; apply migrations.
 3. Add `RAREHUB_CONTACT` secret (email for API politeness pools).
 4. Anthropic API key → Claude extraction step (phase 2).
