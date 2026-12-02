@@ -22,11 +22,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
@@ -38,8 +35,17 @@ jobs:
           [ -d data ] && cp -r data _site/ || mkdir -p _site/data
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
-        with: { enablement: true }
       - uses: actions/upload-pages-artifact@v4
         with: { path: _site }
+
+  # Separate job (GitHub's standard setup): deploying in the same job as the upload
+  # sometimes ran before the artifact was registered.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
