@@ -1,0 +1,2508 @@
+[
+ {
+  "id": "9ff03fb0-cd94-578e-b7e3-da0ea03a1be1",
+  "nctId": "NCT04182763",
+  "title": "A Phase 2 Study of a Vitamin Metabolite for PKAN",
+  "summary": "The purpose of this study is to learn more about how people with the condition pantothenate kinase-associated neurodegeneration (PKAN) respond to a specialized study product. We are hoping to find out if the study product is safe, what effects-good and bad-the study product causes, and whether the study product changes certain measures of disease in PKAN.",
+  "status": "COMPLETED",
+  "phases": [
+   "NA"
+  ],
+  "conditions": [
+   "Pantothenate Kinase-Associated Neurodegeneration"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "CoA-Z"
+   },
+   {
+    "type": "OTHER",
+    "name": "Placebo"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Oregon Health & Science University",
+    "city": "Portland",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2019-12-04",
+  "completionDate": "2025-01-01",
+  "lastUpdate": "2026-12-02",
+  "url": "https://clinicaltrials.gov/study/NCT04182763",
+  "sponsorOrgId": "5f1b9d7e-8988-5e2f-8128-43b753c393ab",
+  "people": [
+   {
+    "personId": "94f49017-5641-55f8-ac3c-b6632a00e16c",
+    "role": "principal_investigator"
+   },
+   {
+    "personId": "4a9b889a-bc44-5acd-8011-8c18e9a9aff1",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "a50c43ee-6547-50a0-baad-dbf18d0aa408",
+  "nctId": "NCT06596746",
+  "title": "Neurodegenerative Diseases Progression Markers (MARKERS-NDD): a Real-world Data Longitudinal Prospective Study",
+  "summary": "MARKERS-NDD is a prospective, observational, longitudinal study, which aims to collect data from patients affected by neurodegenerative diseases (NDD) followed longitudinally for routine examinations performed as part of normal clinical practice. Data collected from clinical evaluations, movement analysis, brain imaging, neuropsychological and electroencephalographic assessments, blood chemistry tests will be analysed to carry out statistical investigations and predictive analyses, also using artificial intelligence systems, which allow the identification of new early markers of diagnosis and prognosis of neurodegenerative diseases.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Neurodegenerative Diseases",
+   "Parkinson Disease",
+   "Synucleinopathies",
+   "Lewy Body Disease",
+   "Multiple System Atrophy",
+   "Tauopathies",
+   "Alzheimer Disease",
+   "Corticobasal Degeneration",
+   "Supranuclear Palsy, Progressive",
+   "Atypical Parkinsonism",
+   "TDP-43 Proteinopathies",
+   "Amyotrophic Lateral Sclerosis",
+   "Frontotemporal Lobar Degeneration",
+   "Movement Disorders",
+   "Cognitive Impairment",
+   "Dementia",
+   "Iron Overload",
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "Observation"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "San Raffaele Cassino",
+    "city": "Cassino",
+    "country": "Italy"
+   },
+   {
+    "facility": "Clinical Trial Center (CTC)- Centro Ricerca Parkinson e Disordini del Movimento",
+    "city": "Roma",
+    "country": "Italy"
+   }
+  ],
+  "startDate": "2024-09-09",
+  "completionDate": "2034-09-09",
+  "lastUpdate": "2026-12-01",
+  "url": "https://clinicaltrials.gov/study/NCT06596746",
+  "sponsorOrgId": "70bfe2ca-b6cd-5f4f-8842-ae2fdb9ae7c3",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [
+   "iron",
+   "movement"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "a1671aaa-5c68-5c66-8078-feadd60aceaf",
+  "nctId": "NCT07883590",
+  "title": "A Phase 1b, Randomized, Placebo-Controlled, Participant and Investigator-Blinded, Multiple-Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Cytochrome P450 Interaction of Orally Administered LY3873862 in Participants With Sporadic or Familial Amyotrophic Lateral Sclerosis",
+  "summary": "The main purpose of this study in participants with Sporadic or Familial Amyotrophic Lateral Sclerosis (ALS) is to test the safety of different doses and to determine the amount of LY3873862 that gets into the bloodstream and how long it takes the body to get rid of it. For each participant, the study will last up to approximately 13 weeks and will include 6 clinic visits.",
+  "status": "NOT_YET_RECRUITING",
+  "phases": [
+   "PHASE1"
+  ],
+  "conditions": [
+   "Amyotrophic Lateral Sclerosis",
+   "Cytochrome P-450 Enzyme System"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "LY3873862"
+   },
+   {
+    "type": "DRUG",
+    "name": "CYP450 Drug Cocktail"
+   },
+   {
+    "type": "DRUG",
+    "name": "Placebo"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Sutter Health Research Institute- California Pacific Medical Center, Van Ness Campus",
+    "city": "San Francisco",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Colorado Anschutz",
+    "city": "Aurora",
+    "country": "United States"
+   },
+   {
+    "facility": "Georgetown University Medical Center",
+    "city": "Washington D.C.",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern University",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Healey and AMG Center for ALS at Mass General Hospital",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "Montreal Neurological Institute and Hospital",
+    "city": "Montreal",
+    "country": "Canada"
+   },
+   {
+    "facility": "Sunnybrook Health Sciences Centre",
+    "city": "Toronto",
+    "country": "Canada"
+   }
+  ],
+  "startDate": "2026-11-01",
+  "completionDate": "2027-11-01",
+  "lastUpdate": "2026-11-13",
+  "url": "https://clinicaltrials.gov/study/NCT07883590",
+  "sponsorOrgId": "1d81f431-508e-5a9d-a8ac-621e52ac59f8",
+  "people": [
+   {
+    "personId": "ddf30353-ea41-5bce-ab4d-b4bd333be56c",
+    "role": "study_director"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "57c33138-c4a7-5370-8124-a90c690dc1d7",
+  "nctId": "NCT03047369",
+  "title": "The Myelin Disorders Biorepository Project and Global Leukodystrophy Initiative Clinical Trials Network",
+  "summary": "The Myelin Disorders Biorepository Project (MDBP) seeks to collect and analyze clinical data and biological samples from leukodystrophy patients worldwide to support ongoing and future research projects. The MDBP is one of the world's largest leukodystrophy biorepositories, having enrolled nearly 2,000 affected individuals since it was launched over a decade ago.\n\nResearchers working in the biorepository hope to use these materials to uncover new genetic etiologies for various leukodystrophies, develop biomarkers for use in future clinical trials, and better understand the natural history of these disorders. The knowledge gained from these efforts may help improve the diagnostic tools and treatment options available to patients in the future.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Leukodystrophy",
+   "White Matter Disease",
+   "Leukoencephalopathies",
+   "4H Syndrome",
+   "Adrenoleukodystrophy",
+   "AMN",
+   "ALD",
+   "ALD Gene Mutation",
+   "ALD (Adrenoleukodystrophy)",
+   "X-linked Adrenoleukodystrophy",
+   "X-ALD",
+   "Adrenomyeloneuropathy",
+   "Aicardi Goutieres Syndrome",
+   "AGS",
+   "Alexander Disease",
+   "Alexanders Leukodystrophy",
+   "AxD",
+   "ADLD",
+   "Canavan Disease",
+   "CTX",
+   "Cerebrotendinous Xanthomatoses",
+   "Krabbe Disease",
+   "GALC Deficiency",
+   "Globoid Leukodystrophy",
+   "TUBB4A-Related Leukodystrophy",
+   "H-ABC - Hypomyelination, Atrophy of Basal Ganglia and Cerebellum",
+   "HBSL",
+   "HBSL - Hypomyelination, Brain Stem, Spinal Cord, Leg Spasticity",
+   "LBSL",
+   "Leukoencephalopathy With Brain Stem and Spinal Cord Involvement and High Lactate Syndrome (Disorder)",
+   "Leukoencephalopathy With Brainstem and Spinal Cord Involvement and Lactate Elevation",
+   "ALSP",
+   "CSF1R Gene Mutation",
+   "HCC - Hypomyelination and Congenital Cataract",
+   "MLC1",
+   "Megalencephalic Leukoencephalopathy With Subcortical Cysts",
+   "MLD",
+   "Metachromatic Leukodystrophy",
+   "PMD",
+   "Pelizaeus-Merzbacher Disease",
+   "PLP1 Null Syndrome",
+   "PLP1 Gene Duplication &#X7C; Blood or Tissue &#X7C; Mutations",
+   "Pelizaeus Merzbacher Like Disease",
+   "Peroxisomal Biogenesis Disorder",
+   "Zellweger Syndrome",
+   "Refsum Disease",
+   "Salla Disease",
+   "Sialic Storage Disease",
+   "Sjögren",
+   "Sjogren-Larsson Syndrome",
+   "Van Der Knapp Disease",
+   "Vanishing White Matter Disease",
+   "Charcot-Marie-Tooth",
+   "CMT",
+   "Mct8 (Slc16A2)-Specific Thyroid Hormone Cell Transporter Deficiency",
+   "Allan-Herndon-Dudley Syndrome",
+   "Cadasil",
+   "Cockayne Syndrome",
+   "Multiple Sulfatase Deficiency",
+   "Gangliosidoses",
+   "GM2 Gangliosidosis",
+   "BPAN",
+   "Labrune Syndrome",
+   "LCC",
+   "Mucopolysaccharidoses",
+   "TBCK-Related Intellectual Disability Syndrome"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Children's Hospital of Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States"
+   },
+   {
+    "facility": "Children's Hospital of Orange County",
+    "city": "Orange",
+    "country": "United States"
+   },
+   {
+    "facility": "Stanford University (Lucile Packard Children's Hospital)",
+    "city": "Palo Alto",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California, Davis (UC Davis Health)",
+    "city": "Sacramento",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California, San Diego (Rady Children's Hospital)",
+    "city": "San Diego",
+    "country": "United States"
+   },
+   {
+    "facility": "UCSF Benioff Children's Hospital",
+    "city": "San Francisco",
+    "country": "United States"
+   },
+   {
+    "facility": "Children's National Medical Center",
+    "city": "Washington D.C.",
+    "country": "United States"
+   },
+   {
+    "facility": "Emory University (Children's Healthcare of Atlanta)",
+    "city": "Atlanta",
+    "country": "United States"
+   },
+   {
+    "facility": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Kennedy Krieger Institute",
+    "city": "Baltimore",
+    "country": "United States"
+   },
+   {
+    "facility": "Massachusetts General Hospital (MGH)",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States"
+   },
+   {
+    "facility": "Mayo Clinic",
+    "city": "Rochester",
+    "country": "United States"
+   },
+   {
+    "facility": "Atrium Health Wake Forest Baptist",
+    "city": "Winston-Salem",
+    "country": "United States"
+   },
+   {
+    "facility": "Akron Children's Hospital",
+    "city": "Akron",
+    "country": "United States"
+   },
+   {
+    "facility": "Nationwide Children's Hospital",
+    "city": "Columbus",
+    "country": "United States"
+   },
+   {
+    "facility": "The Children's Hospital of Philadelphia",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Pennsylvania",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Pittsburgh Medical Center",
+    "city": "Pittsburgh",
+    "country": "United States"
+   },
+   {
+    "facility": "Baylor College of Medicine (Texas Children's Hospital)",
+    "city": "Houston",
+    "country": "United States"
+   },
+   {
+    "facility": "UT Health Houston",
+    "city": "Houston",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Utah (Primary Children's Hospital)",
+    "city": "Salt Lake City",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Virginia",
+    "city": "Charlottesville",
+    "country": "United States"
+   },
+   {
+    "facility": "Seattle Children's Hospital",
+    "city": "Seattle",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2016-12-08",
+  "completionDate": "2030-12-08",
+  "lastUpdate": "2026-11-12",
+  "url": "https://clinicaltrials.gov/study/NCT03047369",
+  "sponsorOrgId": "07251e5a-a2a9-5598-9691-ddbc00d8429d",
+  "people": [
+   {
+    "personId": "0aee1ddb-638d-5ca6-8c24-6dc514848776",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [
+   "development"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "ba676d26-e50b-5473-8d95-f5cb7a35755d",
+  "nctId": "NCT06578195",
+  "title": "ASSESS ALL ALS - Longitudinal Biomarker Study for Symptomatic ALS and Control Participants",
+  "summary": "The ALL ALS Clinical Research Consortium is establishing research to collect a wide range of samples, clinical information and measurements from Amyotrophic Lateral Sclerosis (ALS) symptomatic, ALS gene carriers and control cohorts. This consortium is being funded by the National Institutes of Health/National Institute of Neurological Disorders and Stroke (NIH/NINDS) and managed by two clinical coordinating centers (CCC) at Barrow Neurological Institute and Massachusetts General Hospital. The clinical sites are distributed across the country, and led by a group of collaborative principal investigators. Once data and samples are collected and harmonized, it will be made available to research community for future research into ALS and related neurological diseases.\n\nASSESS protocol is specific for symptomatic ALS and control participants. This protocol includes both on-site and off-site(remote) participants. The participants will be followed for 24 months (2 years), and will include collection of medical history, clinical outcomes, and blood samples once in 4 months. Additionally, the participants will complete patient reported outcomes and speech recordings once a month. Participants who are coming into clinic may also provide optional Cerebrospinal Fluid (CSF) samples.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Amyotrophic Lateral Sclerosis"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "University of Alabama Birmingham",
+    "city": "Birmingham",
+    "country": "United States"
+   },
+   {
+    "facility": "Barrow Neurological Institute",
+    "city": "Phoenix",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California, Irvine",
+    "city": "Irvine",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California San Diego",
+    "city": "La Jolla",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California, Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California, San Francisco",
+    "city": "San Francisco",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Colorado Anschutz Medical Campus",
+    "city": "Aurora",
+    "country": "United States"
+   },
+   {
+    "facility": "Hospital For Special Care",
+    "city": "New Britain",
+    "country": "United States"
+   },
+   {
+    "facility": "Georgetown University",
+    "city": "Washington D.C.",
+    "country": "United States"
+   },
+   {
+    "facility": "Nova Southeastern University",
+    "city": "Davie",
+    "country": "United States"
+   },
+   {
+    "facility": "Mayo Clinic",
+    "city": "Jacksonville",
+    "country": "United States"
+   },
+   {
+    "facility": "Saint Alphonsus Regional Medical Center",
+    "city": "Boise",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern University",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Synapticure (Remote Participation Only)",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Indiana University",
+    "city": "Indianapolis",
+    "country": "United States"
+   },
+   {
+    "facility": "John Hopkins University",
+    "city": "Baltimore",
+    "country": "United States"
+   },
+   {
+    "facility": "Nih/Ninds",
+    "city": "Bethseda",
+    "country": "United States"
+   },
+   {
+    "facility": "Massachusetts General Brigham",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Michigan",
+    "city": "Ann Arbor",
+    "country": "United States"
+   },
+   {
+    "facility": "Henry Ford Health",
+    "city": "Detroit",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States"
+   },
+   {
+    "facility": "Washington University",
+    "city": "St Louis",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Nebraska Medical Center",
+    "city": "Omaha",
+    "country": "United States"
+   },
+   {
+    "facility": "Dartmouth Hitchcock Medical Center",
+    "city": "Lebanon",
+    "country": "United States"
+   },
+   {
+    "facility": "Columbia University",
+    "city": "New York",
+    "country": "United States"
+   },
+   {
+    "facility": "Duke University",
+    "city": "Durham",
+    "country": "United States"
+   },
+   {
+    "facility": "Ohio State University",
+    "city": "Colombus",
+    "country": "United States"
+   },
+   {
+    "facility": "Providence ALS Center",
+    "city": "Portland",
+    "country": "United States"
+   },
+   {
+    "facility": "Penn State Health",
+    "city": "Hershey",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Pennsylvania",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "Temple University",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "Vanderbilt University Medical Center",
+    "city": "Nashville",
+    "country": "United States"
+   },
+   {
+    "facility": "Texas Neurology",
+    "city": "Dallas",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Utah",
+    "city": "Salt Lake City",
+    "country": "United States"
+   },
+   {
+    "facility": "Virginia Commonwealth University",
+    "city": "Richmond",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Washington",
+    "city": "Seattle",
+    "country": "United States"
+   },
+   {
+    "facility": "CHALS-CCT, University of Puerto Rico, Medical Sciences Campus",
+    "city": "San Juan",
+    "country": "Puerto Rico"
+   }
+  ],
+  "startDate": "2024-07-25",
+  "completionDate": "2029-07-25",
+  "lastUpdate": "2026-11-05",
+  "url": "https://clinicaltrials.gov/study/NCT06578195",
+  "sponsorOrgId": "2e415db6-82ae-5d12-bc6f-719f4837f28b",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "bbaf8544-b186-5b38-bc4e-aba1e59d96b8",
+  "nctId": "NCT07868120",
+  "title": "QUBIPAN: Quantifying Brain Iron in Beta-Propeller Protein Associated Neurodegeneration (BPAN)",
+  "summary": "This study aims to quantify intracerebral iron load in patients with Beta-Propeller Protein-Associated Neurodegeneration (BPAN) using Quantitative Susceptibility Mapping (QSM) technique. The primary objective is to assess the longitudinal robustness of QSM measurements over an 18-month follow-up. This pilot study also explores the relationship between iron accumulation and clinical severity. Ultimately, it seeks to validate QSM as a non-invasive biomarker for disease monitoring and future therapeutic trials",
+  "status": "NOT_YET_RECRUITING",
+  "phases": [
+   "NA"
+  ],
+  "conditions": [
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)",
+   "Iron Metabolism Disorders",
+   "Brain Disease"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "Standardized brain MRI including specific sequences usable for Quantitative Susceptibility Mapping (QSM)"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "CHU de Bordeaux",
+    "city": "Bordeaux",
+    "country": "France"
+   }
+  ],
+  "startDate": "2026-12-01",
+  "completionDate": "2028-12-01",
+  "lastUpdate": "2026-10-09",
+  "url": "https://clinicaltrials.gov/study/NCT07868120",
+  "sponsorOrgId": "76c56551-e553-5076-abe6-4c9d46fc4865",
+  "people": [
+   {
+    "personId": "728c9dda-c8e0-5818-b78f-d9ee128d373d",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [
+   "iron",
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "8b0819dd-57f7-5789-b982-d5bb80fc92b0",
+  "nctId": "NCT05281484",
+  "title": "Three Intermediate Expanded Access Protocols for Amyotrophic Lateral Sclerosis With CNM-Au8. CNMAu8.EAP01, CNMAu8.EAP02, and CNMAu8.EAP06",
+  "summary": "The primary objective of the intermediate expanded access protocol is to provide access to the investigational product, CNM-Au8, to up to 300 people living with ALS (pALS).\n\nNo formal clinical hypotheses are being evaluated with concurrent controls.\n\nSecondary objectives include assessment of the safety of CNM-Au8 treatment in pALS. Safety will be assessed through the frequency of serious adverse events (SAEs), treatment-emergent adverse events (TEAEs) assessed as 'severe', discontinuations due to TEAEs, and laboratory abnormalities assessed as clinically significant during routine clinical monitoring (as applicable).",
+  "status": "AVAILABLE",
+  "phases": [],
+  "conditions": [
+   "Amyotrophic Lateral Sclerosis"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "CNM-Au8"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Barrow Neurological Institute (Enrollment is full, not recruiting)",
+    "city": "Phoenix",
+    "country": "United States"
+   },
+   {
+    "facility": "UC Irvine (Enrollment is full, not recruiting)",
+    "city": "Orange",
+    "country": "United States"
+   },
+   {
+    "facility": "Sutter Health (Enrollment is full, not recruiting)",
+    "city": "San Francisco",
+    "country": "United States"
+   },
+   {
+    "facility": "Hospital for Special Care (Enrollment is full, not recruiting)",
+    "city": "New Britain",
+    "country": "United States"
+   },
+   {
+    "facility": "Nova Southeastern University (Enrollment is full, not recruiting)",
+    "city": "Davie",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern (Enrollment is full, not recruiting)",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Kansas (Enrollment is full, not recruiting)",
+    "city": "Fairway",
+    "country": "United States"
+   },
+   {
+    "facility": "Massachusetts General Hospital (Enrollment is full, not recruiting)",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "Henry Ford Health Systems (Enrollment is full, not recruiting)",
+    "city": "Detroit",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Nebraska Medical Center (Enrollment is full, not recruiting)",
+    "city": "Omaha",
+    "country": "United States"
+   },
+   {
+    "facility": "DUKE University Medical Center",
+    "city": "Durham",
+    "country": "United States"
+   },
+   {
+    "facility": "Providence Health (Enrollment is full, not recruiting)",
+    "city": "Portland",
+    "country": "United States"
+   },
+   {
+    "facility": "Penn State Health (Enrollment is full, not recruiting)",
+    "city": "Hershey",
+    "country": "United States"
+   },
+   {
+    "facility": "Jefferson Hospital (Enrollment is full, not recruiting)",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "Texas Neurology (Enrollment is full, not recruiting)",
+    "city": "Dallas",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Washington (Enrollment is full, not recruiting)",
+    "city": "Seattle",
+    "country": "United States"
+   }
+  ],
+  "lastUpdate": "2026-08-24",
+  "url": "https://clinicaltrials.gov/study/NCT05281484",
+  "sponsorOrgId": "78e8fd5d-e4b1-5714-b136-55c3466ea486",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "0b302c33-32b3-56c8-8087-f115a4d83319",
+  "nctId": "NCT06735014",
+  "title": "Multicenter Longitudinal Imaging in ALS for Disease Biomarker Development",
+  "summary": "This is a multi-site study of ALS participants and healthy controls who will undergo brain and cervical spine MRIs and NfL blood testing at up-to 4 time points over the course of a year. The primary goal is to identify objective biomarkers of disease progression that are biologically relevant, linearly progressive, and sensitive to change.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Amyotrophic Lateral Sclerosis",
+   "ALS"
+  ],
+  "interventions": [
+   {
+    "type": "DIAGNOSTIC_TEST",
+    "name": "Magnetic Resonance Imaging"
+   },
+   {
+    "type": "DIAGNOSTIC_TEST",
+    "name": "Plasma neurofilament light chain (NfL) quantification"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "University of Florida",
+    "city": "Gainesville",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern University",
+    "city": "Evanston",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2024-09-15",
+  "completionDate": "2028-08-31",
+  "lastUpdate": "2026-07-31",
+  "url": "https://clinicaltrials.gov/study/NCT06735014",
+  "sponsorOrgId": "4dbb4685-b09e-57b1-9478-5d22d4754087",
+  "people": [
+   {
+    "personId": "31f7ea94-7ffe-5bae-a5ea-945f2185194f",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "f1881e6a-fbf0-5466-9966-7bfcb1b13520",
+  "nctId": "NCT05966038",
+  "title": "ALS/MND Natural History Study Data Repository",
+  "summary": "This is a data repository for multi-site multi-protocol clinic-based Natural History Study of ALS and Other Motor Neuron Disorders (MND).\n\nAll people living with ALS or other MNDs who attend clinics at the Study hospitals (sites) are offered to participate in the Study.\n\nThe Sites collect so-called Baseline information including demographics, disease history and diagnosis, family history, etc. At each visit, the Sites also collect multiple disease-specific outcome measures and events. The information is captured in NeuroBANK, a patient-centric clinical research platform.\n\nThe Sites have an option to choose to collect data into 20+ additional forms capturing biomarkers and outcome measures. Captured data after its curation are anonymized (all personal identifiers and dates are being removed), and the anonymized dataset is shared with medical researchers via a non-exclusive revocable license.\n\nFunding Source - Biogen, Inc.; Mitsubishi Tanabe Pharma America; FDA OOPD.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "ALS",
+   "PLS",
+   "MND (Motor Neurone DIsease)",
+   "Kennedy Disease",
+   "PMA - Progressive Muscular Atrophy",
+   "PBP - Progressive Bulbar Palsy"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Loma Linda University Health",
+    "city": "Loma Linda",
+    "country": "United States"
+   },
+   {
+    "facility": "Kaiser Permanente",
+    "city": "Los Angeles",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Florida",
+    "city": "Gainesville",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern University",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Lahey Clinic",
+    "city": "Burlington",
+    "country": "United States"
+   },
+   {
+    "facility": "Henry Ford Health System",
+    "city": "Detroit",
+    "country": "United States"
+   },
+   {
+    "facility": "Trinity Health Michigan",
+    "city": "Grand Rapids",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States"
+   },
+   {
+    "facility": "Saint Louis University",
+    "city": "St Louis",
+    "country": "United States"
+   },
+   {
+    "facility": "Providence ALS Clinic",
+    "city": "Portland",
+    "country": "United States"
+   },
+   {
+    "facility": "Thomas Jefferson University",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "Temple University Lewis Katz School of Medicine",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Pittsburgh",
+    "city": "Pittsburgh",
+    "country": "United States"
+   },
+   {
+    "facility": "Virginia Commonwealth University",
+    "city": "Richmond",
+    "country": "United States"
+   },
+   {
+    "facility": "Hadassah Medical Organization",
+    "city": "Jerusalem",
+    "country": "Israel"
+   },
+   {
+    "facility": "Tel Aviv Medical Center",
+    "city": "Tel Aviv",
+    "country": "Israel"
+   },
+   {
+    "facility": "Centro Clinico NEMO Milano",
+    "city": "Milan",
+    "country": "Italy"
+   },
+   {
+    "facility": "Istituti Clinici Scientifici Maugeri SpA",
+    "city": "Milan",
+    "country": "Italy"
+   }
+  ],
+  "startDate": "2015-04-01",
+  "completionDate": "2030-12-31",
+  "lastUpdate": "2026-05-20",
+  "url": "https://clinicaltrials.gov/study/NCT05966038",
+  "sponsorOrgId": "54add2ba-fd21-5514-b871-55de3ff5cb89",
+  "people": [
+   {
+    "personId": "2deaa220-bb51-5a98-ab6f-c107d63cb104",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "25d83a08-1eac-5710-88c2-ae8d44c4be54",
+  "nctId": "NCT00943748",
+  "title": "Efficacy and Safety of the Iron Chelator Deferiprone on Iron Overload in the Brain in Parkinson's Disease",
+  "summary": "Few available drugs can slow the progression of neurodegenerative pathologies such as Parkinson's disease (PD). One of the recent hypotheses concerning the reduction of oxidative stress and neuron death features a harmful effect of iron, which may reach abnormally high levels in the substantia nigra (SN) pars compacta (iron overload has been seen in the substantia nigra in parkinsonian patients and in the 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) mouse model of PD). Iron overload is harmful because it reacts with hydrogen peroxide (H2O2) produced during the oxidative deamination of dopamine, generating hydroxyl radicals which then damage proteins, DNA and phospholipid membranes and may be responsible for neuron death. The use of an iron chelator (clioquinol) produces a reduction in neuron death in the MPTP mouse model. In humans, a special, partially refocused interleaved multiple echo (PRIME) MR sequence has been used to study the relaxation time (T2\\*) and quantify iron overload in the SN of PD patients and the nucleus dentatus of patients with Friedreich's ataxia. T2\\* sequences have revealed a decrease in iron overload following treatment with the chelator deferiprone, in parallel with a clinical improvement in these patients. Furthermore, the very recent open label use of deferiprone in rare serious, systemic, neurological iron overload diseases (Neurodegeneration with Brain Iron Accumulation (NBIA)) has revealed a clinical improvement after 6 months, with 2 case reports from our group and another from an Italian group (Forni et al., 2008). The safety of the low dosages of deferiprone (20 to 30 mg/kg/day) used in neurology appears to be much greater than for the high dosages (75 to 100 mg/kg/day in 3 doses) used in hematology to decrease post-transfusion iron overloads in thalassemia major.\n\nHence, the investigators wish to evaluate the effect of treatment with an oral iron chelator which is capable of crossing the blood-brain barrier (deferiprone) on iron overload in the SN(as assessed by the T2\\* sequence) with respect to the progression of clinical sign in PD. It is expected a 6-month course of deferiprone able to produce a moderate reduction in iron overload of the SN, associated with a drop in the motor handicap score. Depending on the risk/benefit balance determined in this initial pilot study, a larger, multicenter neuroprotection study could be envisaged.",
+  "status": "COMPLETED",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "conditions": [
+   "Parkinson's Disease"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "deferiprone"
+   },
+   {
+    "type": "DRUG",
+    "name": "placebo"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Service de Neurologie, Clinique Neurologique, EA 2683, IFR 114",
+    "city": "Lille",
+    "country": "France"
+   }
+  ],
+  "startDate": "2009-10-01",
+  "completionDate": "2011-10-01",
+  "lastUpdate": "2026-05-14",
+  "url": "https://clinicaltrials.gov/study/NCT00943748",
+  "sponsorOrgId": "fd726d03-aec4-588c-9820-116210f0e743",
+  "people": [
+   {
+    "personId": "64826bd0-7081-51a8-9eaa-8737c9d7738e",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [
+   "small_molecule",
+   "model_system"
+  ],
+  "tags": [
+   "iron"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "b725e715-1136-54ac-8748-9d8f48129438",
+  "nctId": "NCT06938542",
+  "title": "Palliative Care Needs of Children With Rare Diseases and Their Families",
+  "summary": "The palliative care needs of family caregivers of children with rare diseases and their children are largely unmet, including the need for support to prepare for future medical decision making. This trial will test the FACE-Rare intervention to see if investigators can identify and meet those needs; and if FACE-Rare effects family caregivers' quality of life and child healthcare utilization. Finally, investigators will determine if the intersectionality of child-sex, family-race, Federal poverty level, and social connection influences family quality of life and child health care utilization longitudinally.",
+  "status": "ENROLLING_BY_INVITATION",
+  "phases": [
+   "NA"
+  ],
+  "conditions": [
+   "Trisomy 13 Syndrome",
+   "Arthrogryposis Congenita Multiplex With Intestinal Atresia",
+   "Asparagine Synthetase Deficiency",
+   "CHARGE Syndrome",
+   "Early Infantile Epileptic Encephalopathy",
+   "FOXG1 Syndrome",
+   "KBG Syndrome",
+   "Noonan Syndrome",
+   "Severe Hemophilia A",
+   "Short Bowel Syndrome",
+   "Beta-Propeller Protein-Associated Neurodegeneration",
+   "Brain Injury of Prematurity With Periventricular Leukomalacia",
+   "Chromosome 17p13.3 Microdeletion Syndrome",
+   "Chromosome 1q43-1q44 Deletion",
+   "Cockayne Syndrome",
+   "Congenital Diaphragmatic Hernia",
+   "End-Stage Renal Disease With Cloacal Anomaly",
+   "Mitochondrial Depletion Disorder",
+   "Severe Factor VII Deficiency"
+  ],
+  "interventions": [
+   {
+    "type": "BEHAVIORAL",
+    "name": "Family Centered pediatric palliative care for family caregivers of children with rare diseases."
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Children's National Hospital",
+    "city": "Washington D.C.",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2025-10-02",
+  "completionDate": "2029-08-02",
+  "lastUpdate": "2026-01-28",
+  "url": "https://clinicaltrials.gov/study/NCT06938542",
+  "sponsorOrgId": "de3f164e-a9d6-59e6-b631-dd145da3093c",
+  "people": [
+   {
+    "personId": "985fbaf3-76ad-58a1-89cc-b478adebc805",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [
+   "seizures"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "49e334f8-6e54-5685-9746-a58e5286be8e",
+  "nctId": "NCT05954494",
+  "title": "Protection Response to Cellular Stress in BPAN's Patient Study",
+  "summary": "BPAN (beta-propeller associated neurodegeneration) is caused by mutations in the autophagy gene WDR45, also known as WIPI4, located on the X chromosome. Mutations in WDR45 result in neurodevelopmental impairment in girls and early-onset epileptic encephalopathy in boys, followed by neurodegeneration in adults (SENDA). This condition is a subtype of neurodegeneration with brain iron overload (NBIA). BPAN is the most recently identified subtype of NBIA and it is important to understand how mutations in WDR45, present in patients∙e∙s, cause cell death.\n\nAutophagy is a cell survival mechanism responsible for the degradation and recycling of cell contents. It has been proposed that autophagy becomes less efficient during normal aging, which could cause neuronal death and thus lead to neurodegeneration.\n\nReduced autophagic activity has been observed in lymphoblastic cells of BPAN patients and in brains of KO mice for WDR45. The current hypothesis to explain the pathology associated with WDR45 mutations is that a defect in autophagy leads to neurodegeneration. However, we do not know if the autophagy defect is causal or if other deregulations of cellular responses contribute to neurodegeneration. Preliminary results from Pr. Bertrand Mollereau's team suggest that a global deregulation of cellular stress responses may be induced in patient cells. This includes in particular the endoplasmic reticulum response to stress (UPR response) as well as lipid storage mechanisms.\n\nThe investigators hypothesize that cells from patients carrying pathogenic variants of WDR45 will exhibit deregulation of cellular stress response pathways.",
+  "status": "COMPLETED",
+  "phases": [],
+  "conditions": [
+   "Children and Adults With BPAN Carrying Pathogenic Variants of WDR45"
+  ],
+  "interventions": [
+   {
+    "type": "BIOLOGICAL",
+    "name": "BPAN Patients"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Groupement hospitalier est",
+    "city": "Bron",
+    "country": "France"
+   },
+   {
+    "facility": "Service de génétique - Laboratoire de Biologie Médicale Multi-Site (LBMMS) Groupement Hospitalier Est - Hospices Civils de Lyon",
+    "city": "Bron",
+    "country": "France"
+   }
+  ],
+  "startDate": "2023-10-23",
+  "completionDate": "2025-10-23",
+  "lastUpdate": "2025-12-19",
+  "url": "https://clinicaltrials.gov/study/NCT05954494",
+  "sponsorOrgId": "699345a7-6c35-5b25-8384-1591a4f38dce",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "model_system"
+  ],
+  "tags": [
+   "seizures",
+   "iron",
+   "autophagy",
+   "development"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "85cedd0b-5c32-5915-8c6d-4d6499340d04",
+  "nctId": "NCT05137665",
+  "title": "Target ALS Biomarker Study; Longitudinal Biofluids, Clinical Measures, and At - Home Measures",
+  "summary": "The goal of the study is to generate a biorepository of longitudinal biofluids-blood (plasma and serum), cerebral spinal fluid (CSF) and urine linked to genetics and longitudinal clinical information that are made available to the research community. To accomplish these goals, we will enroll 800 Amyotrophic Lateral Sclerosis (ALS) patients and 200 healthy controls from sites globally, over a 5 year time frame. Additionally, speech and motor function and spirometry measures will be collected bi-weekly in a subset of participants. ALS participants will be asked to come to the clinic for 5 study visits approximately every 4 months. Healthy participants will be coming for 2 study visits with a 12-month interval between visits. These samples and clinical information will be stored in a de-identified manner and made available for investigators to use in future research studies.",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Amyotrophic Lateral Sclerosis",
+   "Movement Disorders",
+   "Degenerative Disorder",
+   "Motor Neuron Disease"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Barrow Neurological Institute",
+    "city": "Phoenix",
+    "country": "United States"
+   },
+   {
+    "facility": "University of California San Diego",
+    "city": "San Diego",
+    "country": "United States"
+   },
+   {
+    "facility": "Georgetown University",
+    "city": "Georgetown",
+    "country": "United States"
+   },
+   {
+    "facility": "Mayo Clinic",
+    "city": "Jacksonville",
+    "country": "United States"
+   },
+   {
+    "facility": "Northwestern University",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Massachusetts General Hospital",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "Washington University",
+    "city": "St Louis",
+    "country": "United States"
+   },
+   {
+    "facility": "Columbia University",
+    "city": "New York",
+    "country": "United States"
+   },
+   {
+    "facility": "Baylor College of Medicine",
+    "city": "Houston",
+    "country": "United States"
+   },
+   {
+    "facility": "University of Washington",
+    "city": "Seattle",
+    "country": "United States"
+   },
+   {
+    "facility": "Instituto Roosevelt",
+    "city": "Bogotá",
+    "country": "Colombia"
+   },
+   {
+    "facility": "CHALS-CCT UPR MScience",
+    "city": "San Juan",
+    "country": "Puerto Rico"
+   }
+  ],
+  "startDate": "2021-06-01",
+  "completionDate": "2031-12-31",
+  "lastUpdate": "2025-11-21",
+  "url": "https://clinicaltrials.gov/study/NCT05137665",
+  "sponsorOrgId": "e539d0ac-91d8-5c72-b665-872499e37f88",
+  "people": [
+   {
+    "personId": "b624b6b6-c7fc-5e82-8fe5-fd549ac7a00a",
+    "role": "study_director"
+   },
+   {
+    "personId": "9b71c542-8721-5a52-8283-b813cb64e3bc",
+    "role": "study_director"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [
+   "movement"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "c475ec85-1489-5c89-9dd8-789d0f280256",
+  "nctId": "NCT02699190",
+  "title": "LeukoSEQ: Whole Genome Sequencing as a First-Line Diagnostic Tool for Leukodystrophies",
+  "summary": "Leukodystrophies, and other heritable disorders of the white matter of the brain, were previously resistant to genetic characterization, largely due to the extreme genetic heterogeneity of molecular causes. While recent work has demonstrated that whole genome sequencing (WGS), has the potential to dramatically increase diagnostic efficiency, significant questions remain around the impact on downstream clinical management approaches versus standard diagnostic approaches.",
+  "status": "COMPLETED",
+  "phases": [],
+  "conditions": [
+   "Leukodystrophy",
+   "White Matter Disease",
+   "4H Syndrome",
+   "Adrenoleukodystrophy",
+   "AMN",
+   "ALD",
+   "ALD (Adrenoleukodystrophy)",
+   "X-linked Adrenoleukodystrophy",
+   "X-ALD",
+   "Adrenomyeloneuropathy",
+   "Aicardi Goutieres Syndrome",
+   "AGS",
+   "Alexander Disease",
+   "Alexanders Leukodystrophy",
+   "AxD",
+   "ADLD",
+   "Canavan Disease",
+   "CTX",
+   "Cerebrotendinous Xanthomatoses",
+   "Krabbe Disease",
+   "GALC Deficiency",
+   "Globoid Leukodystrophy",
+   "TUBB4A-Related Leukodystrophy",
+   "H-ABC - Hypomyelination, Atrophy of Basal Ganglia and Cerebellum",
+   "HBSL",
+   "HBSL - Hypomyelination, Brain Stem, Spinal Cord, Leg Spasticity",
+   "LBSL",
+   "Leukoencephalopathy With Brain Stem and Spinal Cord Involvement and High Lactate Syndrome (Disorder)",
+   "Leukoencephalopathy With Brainstem and Spinal Cord Involvement and Lactate Elevation",
+   "ALSP",
+   "CSF1R Gene Mutation",
+   "HCC - Hypomyelination and Congenital Cataract",
+   "MLC1",
+   "Megalencephalic Leukoencephalopathy With Subcortical Cysts 1",
+   "MLD",
+   "Metachromatic Leukodystrophy",
+   "PMD",
+   "Pelizaeus-Merzbacher Disease",
+   "PLP1 Null Syndrome",
+   "PLP1 Gene Duplication &#X7C; Blood or Tissue &#X7C; Mutations",
+   "Pelizaeus-Merzbacher-Like Disease, 1",
+   "Peroxisomal Biogenesis Disorder",
+   "Zellweger Syndrome",
+   "Refsum Disease",
+   "Salla Disease",
+   "Sialic Storage Disease",
+   "Sjögren",
+   "Sjogren-Larsson Syndrome",
+   "Van Der Knapp Disease",
+   "Vanishing White Matter Disease",
+   "Charcot-Marie-Tooth",
+   "CMT",
+   "Mct8 (Slc16A2)-Specific Thyroid Hormone Cell Transporter Deficiency",
+   "Allan-Herndon-Dudley Syndrome",
+   "Cadasil",
+   "Cockayne Syndrome",
+   "Multiple Sulfatase Deficiency",
+   "Gangliosidoses",
+   "GM2 Gangliosidosis",
+   "BPAN",
+   "Labrune Syndrome",
+   "LCC",
+   "Mucopolysaccharidoses",
+   "TBCK-Related Intellectual Disability Syndrome"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "The Children's Hospital of Philadelphia",
+    "city": "Philadelphia",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2017-01-06",
+  "completionDate": "2024-10-31",
+  "lastUpdate": "2025-11-10",
+  "url": "https://clinicaltrials.gov/study/NCT02699190",
+  "sponsorOrgId": "07251e5a-a2a9-5598-9691-ddbc00d8429d",
+  "people": [
+   {
+    "personId": "0aee1ddb-638d-5ca6-8c24-6dc514848776",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "diagnostic"
+  ],
+  "tags": [
+   "development"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "82a76fb4-2de8-5209-af4e-5b249f034604",
+  "nctId": "NCT05522374",
+  "title": "TIRCON International NBIA (Neurodegeneration Associated With Brain Iron Accumulation) Patient Registry and Natural History Study",
+  "summary": "TIRCON-reg aims to\n\n* continue the provision of a global registry and natural history study for NBIA disorders\n* harmonize and cover existing national and single site registries\n* enable participation of countries and single sites that so far have no access to an NBIA registry\n* join forces in order to recruit sufficient numbers of patients\n* define the natural history of NBIA disorders\n* define the most appropriate outcome measures\n* inform the design and facilitate the conduction of clinical trials",
+  "status": "RECRUITING",
+  "phases": [],
+  "conditions": [
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)",
+   "Pantothenate Kinase-associated Neurodegeneration (PKAN)",
+   "Beta-Propeller Protein-Associated Neurodegeneration (BPAN)",
+   "Mitochondrial Membrane Protein Associated Neurodegeneration (MPAN)",
+   "Fatty Acid Hydroxylase-associated Neurodegeneration (FAHN)",
+   "Kufor Rakeb Syndrome",
+   "Neuroferritinopathy",
+   "Aceruloplasminemia",
+   "Woodhouse Sakati Syndrome",
+   "COASY Protein-associated Neurodegeneration (CoPAN)",
+   "PLA2G6-Associated Neurodegeneration (PLAN)"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Children's Hospital of Eastern Ontario, Division of Neurology, Department of Pediatrics",
+    "city": "Ottawa",
+    "country": "Canada"
+   },
+   {
+    "facility": "Charles University, Department of neurology",
+    "city": "Prague",
+    "country": "Czechia"
+   },
+   {
+    "facility": "LMU Klinikum, Friedrich-Baur-Institute",
+    "city": "Munich",
+    "country": "Germany"
+   },
+   {
+    "facility": "The Foundation of the Carlo Besta Neurological Institute, IRCCS",
+    "city": "Milan",
+    "country": "Italy"
+   },
+   {
+    "facility": "University medical Center Groningen (UMCG) Department of Neurology AB 51",
+    "city": "Groningen",
+    "country": "Netherlands"
+   },
+   {
+    "facility": "The Childrens Memorial Health Institute",
+    "city": "Warsaw",
+    "country": "Poland"
+   },
+   {
+    "facility": "University of Belgrade, Department of Movement Disorders and Degenerative Brain Diseases",
+    "city": "Belgrade",
+    "country": "Serbia"
+   },
+   {
+    "facility": "Hospital Vall d'Hebron - Institut de Recerca (VHIR), Pediatric Neurology, Movement Disorders",
+    "city": "Barcelona",
+    "country": "Spain"
+   },
+   {
+    "facility": "Hospital Sant Joan de Déu, Universitat de Barcelona, Servei de Neurología",
+    "city": "Barcelona",
+    "country": "Spain"
+   }
+  ],
+  "startDate": "2012-06-14",
+  "completionDate": "2040-12-01",
+  "lastUpdate": "2025-06-05",
+  "url": "https://clinicaltrials.gov/study/NCT05522374",
+  "sponsorOrgId": "dd348119-3471-5b34-adcf-14d571941d2a",
+  "people": [
+   {
+    "personId": "e875a13b-ef19-55a7-b479-09bacaac61f4",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [
+   "iron"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "9655d2a9-e607-5edc-8ba1-5d983e06dfe2",
+  "nctId": "NCT05696912",
+  "title": "Resolving Unsolved Rare Diseases : Functional Tests and New Diagnosis Strategy to Study Genetic Variants From High-throughput Sequencing (RID)",
+  "summary": "Rares diseases are a heterogeneous group of conditions which need important tools for diagnosis.\n\nThe use of high-throughput sequencing is able to diagnose half of the patients. For the other part it is impossible to conclude due to the presence of variants of unknown significance (VOUS). Functional analysis are needed to bring strong argument to reclassify variants as pathogenic or benign. The main objective is to evaluate the diagnosis yield of this strategy.",
+  "status": "UNKNOWN",
+  "phases": [
+   "NA"
+  ],
+  "conditions": [
+   "Intellectual Disability",
+   "Rubinstein-Taybi Syndrome",
+   "Cystic Fibrosis",
+   "Congenital Heart Defect",
+   "Periventricular Nodular Heterotopia",
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)",
+   "Albinism"
+  ],
+  "interventions": [
+   {
+    "type": "GENETIC",
+    "name": "Ex-vivo approach concerning 25 patients"
+   },
+   {
+    "type": "GENETIC",
+    "name": "In-vitro approach concerning 25 patients"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Hopital Pellegrin",
+    "city": "Bordeaux",
+    "country": "France"
+   }
+  ],
+  "startDate": "2023-01-30",
+  "completionDate": "2025-02-01",
+  "lastUpdate": "2024-02-21",
+  "url": "https://clinicaltrials.gov/study/NCT05696912",
+  "sponsorOrgId": "76c56551-e553-5076-abe6-4c9d46fc4865",
+  "people": [
+   {
+    "personId": "9d077b91-620d-5a49-80d3-460b47a851a0",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [],
+  "tags": [
+   "iron",
+   "development"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "bb7e8af1-7e91-5a1e-b3a7-2a81e69f51c0",
+  "nctId": "NCT04054375",
+  "title": "Open Label Safety and Efficacy of Once Weekly Steroid in Patients With LGMD and Becker Muscular Dystrophy",
+  "summary": "The purpose of this study is to evaluate the safety and efficacy of oral weekly glucocorticoid steroids in patients with Becker Muscular Dystrophy (BMD), an inherited disorder in which patients experience weakness of the legs and pelvis, and Limb Girdle Muscular Dystrophy (LGMD), an inherited disorder in which patients experience progressive muscular weakness predominately in their hip and shoulders. The primary objective is safety which we the investigators will measure using laboratory testing and forced vital capacity (FVC), a breathing test that measures the strength of your lungs. The secondary objective is efficacy which will be measured by a change in MRI muscle mass, improved muscle performance, and quality of life.\n\nThe investigators hypothesize that patients who receive oral weekly glucocorticoid steroids will have improviements in strength and quality of life compared to their baseline. Furthermore, the investigators anticipate that oral weekly glucocorticoid steroids will not have significant adverse impact on patients.",
+  "status": "COMPLETED",
+  "phases": [
+   "PHASE2"
+  ],
+  "conditions": [
+   "Limb-girdle Muscular Dystrophy",
+   "Becker Muscular Dystrophy"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Prednisone"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Northwestern University",
+    "city": "Chicago",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2019-07-01",
+  "completionDate": "2022-03-01",
+  "lastUpdate": "2023-09-21",
+  "url": "https://clinicaltrials.gov/study/NCT04054375",
+  "sponsorOrgId": "a6a5f651-b69c-5c6e-af90-5dbcf6cd7a32",
+  "people": [
+   {
+    "personId": "f26abc25-25f6-5fd0-bf62-820dcefc9c6c",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "2b1f3481-8726-585d-986a-60d26d78cad4",
+  "nctId": "NCT00907283",
+  "title": "Ferrochelating Treatment in Patients Affected by \"Neurodegeneration With Brain Iron Accumulation\" (NBIA)",
+  "summary": "This trial is a multicenter, unblinded, single-arm pilot study, lasting one year (plus one year extension Amendment n.3 25 August 2009, plus two years follow-up Amendment n.7) , to evaluate the efficacy and safety of the chelator therapy with deferiprone on cerebral iron accumulations. The drug will be administered in the dosage of 15 mg/kg twice daily. The safety and tolerability of the drug will be evaluated by measuring hemochrome every seven days with leukocyte formula count.\n\nAt 3, 6 and 12 months from the start of treatment, a neurological evaluation will be performed using several specific evaluation scales (International Cooperative Ataxia Rating Scale (ICARS); Unified Parkinson's Disease Rating Scale (UPDRS); Burke-Fahn-Marsden (BFM)).\n\nEvery 6 months of treatment, a brain magnetic resonance image (MRI) aimed at measuring iron overload quantitatively, if possible.",
+  "status": "UNKNOWN",
+  "phases": [
+   "PHASE2"
+  ],
+  "conditions": [
+   "Neurodegenerative Disease",
+   "Iron Overload"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Deferiprone"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Neurological Pathology Department, Brotzu Hospital",
+    "city": "Cagliari",
+    "country": "Italy"
+   },
+   {
+    "facility": "Centre of Microcitemia and Congenital Anemias, Galliera Hospital",
+    "city": "Genoa",
+    "country": "Italy"
+   },
+   {
+    "facility": "Clinic of Neurology, University of Genoa",
+    "city": "Genoa",
+    "country": "Italy"
+   }
+  ],
+  "startDate": "2008-11-01",
+  "completionDate": "2024-12-01",
+  "lastUpdate": "2023-02-09",
+  "url": "https://clinicaltrials.gov/study/NCT00907283",
+  "sponsorOrgId": "1bbbf90d-a862-5cef-b261-80d8f91025f8",
+  "people": [
+   {
+    "personId": "50d8b627-6cd1-53aa-84ae-32f368d2a7ef",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [
+   "small_molecule"
+  ],
+  "tags": [
+   "iron",
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "11f30625-55e6-599d-a35c-2ef8c4f95a18",
+  "nctId": "NCT05615571",
+  "title": "Testing of NBIA Genes: Analysis of Genetic Heterogeneity and Validation of Mitochondrial Markers for Assessing Causality of Sequence Variants.",
+  "summary": "Neurodegeneration with brain iron accumulation (NBIA) represent a group of rare neurodevelopmental diseases, genetically as well as phenotypically heterogeneous.\n\nThe diagnosis is based on brain MRI. It is also based on genetic testing. However overlaps exist between the different clinical presentations and the molecular diagnosis may be misinterpreted.\n\nTwo main purposes must be addressed to get a better molecular diagnosis: on one hand reaching enough exhaustivity which may be performed with a larger gene panel and next generation sequencing; on the other hand, it is now necessary to validate or infirm the deleterious consequences of variants with the help of functional studies.",
+  "status": "COMPLETED",
+  "phases": [],
+  "conditions": [
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)"
+  ],
+  "interventions": [
+   {
+    "type": "GENETIC",
+    "name": "Establishment of mitochondrial markers"
+   },
+   {
+    "type": "GENETIC",
+    "name": "Sequencing tests"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Centre Hospitalier Universitaire de Bordeaux",
+    "city": "Talence",
+    "country": "France"
+   }
+  ],
+  "startDate": "2018-01-04",
+  "completionDate": "2020-11-30",
+  "lastUpdate": "2022-11-14",
+  "url": "https://clinicaltrials.gov/study/NCT05615571",
+  "sponsorOrgId": "76c56551-e553-5076-abe6-4c9d46fc4865",
+  "people": [
+   {
+    "personId": "d6aeb6c1-bb29-590d-ba35-faa4e28831e0",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [],
+  "tags": [
+   "iron",
+   "mri",
+   "development"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "cdf18a6f-49f5-5398-9ece-391aded0cfc7",
+  "nctId": "NCT02635841",
+  "title": "The Compassionate Use of Deferiprone in Patients With Pantothenate Kinase-Associated Neurodegeneration",
+  "summary": "Patients with pantothenate kinase-associated neurodegeneration (PKAN) who have completed the ApoPharma-sponsored study TIRCON2012V1-EXT and who wish to continue to take deferiprone will be offered the opportunity to receive it on a compassionate basis. Patients will be followed locally by their own neurologist or other appropriate specialist.",
+  "status": "NO_LONGER_AVAILABLE",
+  "phases": [],
+  "conditions": [
+   "Pantothenate Kinase-Associated Neurodegeneration"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Deferiprone"
+   }
+  ],
+  "locations": [],
+  "lastUpdate": "2022-11-14",
+  "url": "https://clinicaltrials.gov/study/NCT02635841",
+  "sponsorOrgId": "9012a1e1-3629-5b0c-88c9-0cbfb1b20049",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "small_molecule"
+  ],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "3e6e3eb7-9959-5808-ac83-0ab942944c5e",
+  "nctId": "NCT04027816",
+  "title": "Protocol RT001-009: A Natural History Study of Infantile Neuroaxonal Dystrophy",
+  "summary": "This study is a longitudinal and prospective study of the natural history of infantile neuroaxonal dystrophy (INAD).",
+  "status": "COMPLETED",
+  "phases": [],
+  "conditions": [
+   "Neuroaxonal Dystrophy, Infantile"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Peking University First Hospital",
+    "city": "Beijing",
+    "country": "China"
+   },
+   {
+    "facility": "National Research Centre",
+    "city": "Cairo",
+    "country": "Egypt"
+   },
+   {
+    "facility": "EN1 Neuro Services Pvt. Ltd",
+    "city": "Mumbai",
+    "country": "India"
+   },
+   {
+    "facility": "King Faisal Specialist Hospital and Research Center",
+    "city": "Riyadh",
+    "country": "Saudi Arabia"
+   },
+   {
+    "facility": "National Institute of Neurology of Tunis",
+    "city": "Tunis",
+    "country": "Tunisia"
+   }
+  ],
+  "startDate": "2019-06-17",
+  "completionDate": "2022-02-28",
+  "lastUpdate": "2022-04-08",
+  "url": "https://clinicaltrials.gov/study/NCT04027816",
+  "sponsorOrgId": "b2a0a635-876e-5488-90be-3a5ccbb267fc",
+  "people": [
+   {
+    "personId": "af11f78e-ee5f-58fd-a9d5-366d663f1962",
+    "role": "study_director"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "6bc198e4-20df-5bf1-af15-36c3a9e29925",
+  "nctId": "NCT04319796",
+  "title": "European Registry on Rare Neurological Diseases",
+  "summary": "The recent implementation of European Reference Networks for Rare Diseases (ERNs) is an unprecedented move to improve the care of patients suffering from rare health disorders by transnational collaboration. ERN-RND, the ERN for Rare Neurological Diseases, oversees more than 35,000 patients in 31 specialist centers in 13 countries. The ERN-RND registry aims to gather information on patient cohorts in the multiple specialist centers and to provide an overview on patient numbers principally accessible for translational studies.",
+  "status": "UNKNOWN",
+  "phases": [],
+  "conditions": [
+   "Rare Diseases"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "Data set as defined by the ERN Research Workgroup of the European Commission"
+   }
+  ],
+  "locations": [],
+  "startDate": "2021-10-01",
+  "completionDate": "2025-12-01",
+  "lastUpdate": "2021-09-29",
+  "url": "https://clinicaltrials.gov/study/NCT04319796",
+  "sponsorOrgId": "7a8fc5c5-8d9e-5dd1-97d0-f79192a5ac39",
+  "people": [
+   {
+    "personId": "33bc1db3-323d-5b3e-83ec-0c9fb8c6c8f2",
+    "role": "study_director"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "0f9c2649-f7c7-50e6-9e49-b6ce51d9bab6",
+  "nctId": "NCT04311242",
+  "title": "Microbiome Composition and Biomarker Discovery in Refractory Pediatric Epilepsy",
+  "summary": "Research study to look for bio markers in epilepsy patients on ketogenic diet",
+  "status": "WITHDRAWN",
+  "phases": [],
+  "conditions": [
+   "Epilepsy"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "Diet"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Boston Children's Hospital",
+    "city": "Boston",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2020-04-15",
+  "completionDate": "2021-02-23",
+  "lastUpdate": "2021-02-26",
+  "url": "https://clinicaltrials.gov/study/NCT04311242",
+  "sponsorOrgId": "3c47e9c9-57de-5da9-9a53-baff5dbac1dc",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "biomarker"
+  ],
+  "tags": [
+   "seizures"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "cac3fbf9-fb38-56f8-adf6-3e58cefd7102",
+  "nctId": "NCT04308252",
+  "title": "Comparison of Microbiome Composition and Biomarkers in Pharmaco Resistant and Pharmaco-Sensitive Epilepsy",
+  "summary": "The purpose of this study is to determine stool microbiome composition and biomarkers that are differentially abundant and those that are associated with response to treatment (eg, anticonvulsant drugs).",
+  "status": "WITHDRAWN",
+  "phases": [],
+  "conditions": [
+   "Epilepsy in Children",
+   "Pharmaco-Resistant Epilepsy"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Boston Children's Hospital",
+    "city": "Boston",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2020-03-15",
+  "completionDate": "2022-03-15",
+  "lastUpdate": "2021-02-26",
+  "url": "https://clinicaltrials.gov/study/NCT04308252",
+  "sponsorOrgId": "3c47e9c9-57de-5da9-9a53-baff5dbac1dc",
+  "people": [],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "biomarker"
+  ],
+  "tags": [
+   "seizures"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "4e6e0202-b583-568e-ab8d-fc7296ef0adb",
+  "nctId": "NCT03041116",
+  "title": "Efficacy, Safety, and Tolerability of Fosmetpantotenate (RE-024), a Phosphopantothenate Replacement Therapy, in Pantothenate Kinase-Associated Neurodegeneration (PKAN) Patients: A Randomized, Double-Blind, Placebo-Controlled Study With an Open-Label Extension",
+  "summary": "This study investigated whether fosmetpantotenate (RE-024), a phosphopantothenate replacement therapy, was safe and effective in treating participants with PKAN.",
+  "status": "TERMINATED",
+  "phases": [
+   "PHASE3"
+  ],
+  "conditions": [
+   "Pantothenate Kinase-Associated Neurodegeneration"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Fosmetpantotenate"
+   },
+   {
+    "type": "DRUG",
+    "name": "Placebo"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Irvine",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Washington D.C.",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Miami",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Decatur",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Chicago",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Boston",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "New York",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Pittsburgh",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Houston",
+    "country": "United States"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Toronto",
+    "country": "Canada"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Toronto",
+    "country": "Canada"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Prague",
+    "country": "Czechia"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Montpellier",
+    "country": "France"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Paris",
+    "country": "France"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "München",
+    "country": "Germany"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Milan",
+    "country": "Italy"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Oslo",
+    "country": "Norway"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Warsaw",
+    "country": "Poland"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Barcelona",
+    "country": "Spain"
+   },
+   {
+    "facility": "Travere Investigational Site",
+    "city": "Barcelona",
+    "country": "Spain"
+   }
+  ],
+  "startDate": "2017-07-17",
+  "completionDate": "2019-12-30",
+  "lastUpdate": "2021-01-26",
+  "url": "https://clinicaltrials.gov/study/NCT03041116",
+  "sponsorOrgId": "bf1d85b4-04c0-59de-bb07-f2672512bade",
+  "people": [
+   {
+    "personId": "e875a13b-ef19-55a7-b479-09bacaac61f4",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "00954ba0-cdb0-53fe-84c5-93e819d7b68f",
+  "nctId": "NCT02587858",
+  "title": "NBIAready: Online Collection of Natural History Patient-reported Outcome Measures",
+  "summary": "The purpose of this study is to learn more about Neurodegeneration with Brain Iron Accumulation (NBIA) Disorders. Data is being collected on three types of NBIA disorders:\n\nPantothenate Kinase-Associated Neurodegeneration (PKAN), PLA2G6-associated Neurodegeneration (PLAN) and Beta-propeller Protein-associated Neurodegeneration (BPAN). The study will (1) collect information about how symptoms and findings in NBIA change over time and (2) identify measures of NBIA that can be used in future clinical trials. Participants will follow links to a secure website every 6 months for a period of 5-10 years to electronically complete a set of rating scales as related to their NBIA disorder.",
+  "status": "UNKNOWN",
+  "phases": [],
+  "conditions": [
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Oregon Health & Science University",
+    "city": "Portland",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2015-04-01",
+  "completionDate": "2025-04-01",
+  "lastUpdate": "2020-10-08",
+  "url": "https://clinicaltrials.gov/study/NCT02587858",
+  "sponsorOrgId": "570c9204-aca1-5e59-a4b6-8bf79d24074b",
+  "people": [
+   {
+    "personId": "4a9b889a-bc44-5acd-8011-8c18e9a9aff1",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history"
+  ],
+  "tags": [
+   "iron"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "e7e58e0c-71c0-5c3d-be91-0d2582892552",
+  "nctId": "NCT02174848",
+  "title": "Long-term Safety and Efficacy Study of Deferiprone in Patients With Pantothenate Kinase-Associated Neurodegeneration (PKAN)",
+  "summary": "Patients with PKAN will be treated with the iron chelator deferiprone for 18 months. Only patients who have completed the earlier study TIRCON2012V1 (NCT01741532), a double-blind placebo-controlled trial in which participants were randomized to receive either deferiprone or placebo for 18 months, are eligible to enroll.",
+  "status": "COMPLETED",
+  "phases": [
+   "PHASE3"
+  ],
+  "conditions": [
+   "Pantothenate Kinase-Associated Neurodegeneration"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Deferiprone oral solution"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "UCSF Benioff Children's Hospital Oakland",
+    "city": "Oakland",
+    "country": "United States"
+   },
+   {
+    "facility": "Klinikum der Universität München",
+    "city": "Munich",
+    "country": "Germany"
+   },
+   {
+    "facility": "Foundation Neurological Institute C. Besta",
+    "city": "Milan",
+    "country": "Italy"
+   },
+   {
+    "facility": "Newcastle University Institute of Human Genetics",
+    "city": "Newcastle upon Tyne",
+    "country": "United Kingdom"
+   }
+  ],
+  "startDate": "2014-06-01",
+  "completionDate": "2018-03-16",
+  "lastUpdate": "2020-08-25",
+  "url": "https://clinicaltrials.gov/study/NCT02174848",
+  "sponsorOrgId": "ae0a965a-6161-5e01-8aae-92027a840ef9",
+  "people": [
+   {
+    "personId": "e7ce5533-36d4-5bc6-a678-c3bff0c5c9d4",
+    "role": "principal_investigator"
+   },
+   {
+    "personId": "e875a13b-ef19-55a7-b479-09bacaac61f4",
+    "role": "principal_investigator"
+   },
+   {
+    "personId": "0e6390aa-ca99-52fd-b8d7-bdcd278265bd",
+    "role": "principal_investigator"
+   },
+   {
+    "personId": "d2d06808-6da4-5b16-bb12-2a5b4d418025",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "small_molecule"
+  ],
+  "tags": [
+   "iron"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "ed758ff4-1cae-5a6c-872e-36adbaf15536",
+  "nctId": "NCT01741532",
+  "title": "A Randomized, Double-blind, Placebo-controlled Trial of Deferiprone in Patients With Pantothenate Kinase-associated Neurodegeneration (PKAN)",
+  "summary": "A multi-center, placebo controlled, double-blind trial comparing the efficacy and safety of 18 months of treatment with deferiprone versus placebo in patients with PKAN.\n\nThis investigator-initiated trial was funded by the European Commission's Seventh Framework Programme (FP7/2007-2013, HEALTH-F2-2011, grant agreement No. 277984) to the TIRCON consortium (Treat Iron-Related Childhood-Onset Neurodegeneration) and by the FDA Office of Orphan Products Development (OOPD) (Dr. Elliott Vichinsky).",
+  "status": "COMPLETED",
+  "phases": [
+   "PHASE3"
+  ],
+  "conditions": [
+   "Pantothenate Kinase-Associated Neurodegeneration"
+  ],
+  "interventions": [
+   {
+    "type": "DRUG",
+    "name": "Deferiprone oral solution"
+   },
+   {
+    "type": "DRUG",
+    "name": "Placebo"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "Children's Hospital & Research Center at Oakland",
+    "city": "Oakland",
+    "country": "United States"
+   },
+   {
+    "facility": "Klinikum der Universität München",
+    "city": "Munich",
+    "country": "Germany"
+   },
+   {
+    "facility": "Foundation Neurological Institute C. Besta",
+    "city": "Milan",
+    "country": "Italy"
+   },
+   {
+    "facility": "Newcastle University Institute of Human Genetics",
+    "city": "Newcastle upon Tyne",
+    "country": "United Kingdom"
+   }
+  ],
+  "startDate": "2012-12-13",
+  "completionDate": "2017-01-11",
+  "lastUpdate": "2019-07-05",
+  "url": "https://clinicaltrials.gov/study/NCT01741532",
+  "sponsorOrgId": "ae0a965a-6161-5e01-8aae-92027a840ef9",
+  "people": [
+   {
+    "personId": "002b1b9c-5bc3-5772-aeaf-cdba301b867d",
+    "role": "study_chair"
+   },
+   {
+    "personId": "e875a13b-ef19-55a7-b479-09bacaac61f4",
+    "role": "principal_investigator"
+   },
+   {
+    "personId": "e7ce5533-36d4-5bc6-a678-c3bff0c5c9d4",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [
+   "small_molecule"
+  ],
+  "tags": [
+   "iron"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "d72f7abe-8f18-5f94-a7d2-1a789483bd4a",
+  "nctId": "NCT03572114",
+  "title": "Imaging Neuromelanin and Iron in Dystonia/Parkinsonism",
+  "summary": "To generate pilot data to investigate the potential to use in vivo iron- and neuromelanin-quantification as imaging tools for the diagnostic evaluation of movement disorders with predominant dystonia / parkinsonism. To this end we are planning to compare the MR imaging neuromelanin and iron-pattern and content in midbrain, striatum and further brain structures in clinically similar entities and respective, sex- and age-matched healthy controls.",
+  "status": "UNKNOWN",
+  "phases": [],
+  "conditions": [
+   "Sporadic Dystonia",
+   "Dystonia, Familial",
+   "Parkinson Disease, Juvenile",
+   "Neurodegeneration With Brain Iron Accumulation 5",
+   "Mitochondrial Diseases"
+  ],
+  "interventions": [
+   {
+    "type": "DIAGNOSTIC_TEST",
+    "name": "3Tesla MRI"
+   },
+   {
+    "type": "BEHAVIORAL",
+    "name": "Burke-Fahn-Marsden Dystonia Rating scale"
+   },
+   {
+    "type": "BEHAVIORAL",
+    "name": "MDS-United Parkinsons Disease Rating Scale, Part III"
+   },
+   {
+    "type": "BEHAVIORAL",
+    "name": "Beck Depression Inventory"
+   },
+   {
+    "type": "BEHAVIORAL",
+    "name": "MoCA: Montreal Cognitive Assessment:"
+   }
+  ],
+  "locations": [],
+  "startDate": "2018-07-01",
+  "completionDate": "2021-07-01",
+  "lastUpdate": "2018-06-28",
+  "url": "https://clinicaltrials.gov/study/NCT03572114",
+  "sponsorOrgId": "94b71983-98d6-5d79-9dd4-bd06762f41f6",
+  "people": [
+   {
+    "personId": "2389ba76-2c56-5731-9b76-e494975f46fe",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "family",
+  "approaches": [],
+  "tags": [
+   "iron",
+   "mri",
+   "movement"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "f5cbf6e6-20af-5c29-be5b-eacd624f63a9",
+  "nctId": "NCT01838018",
+  "title": "Brain Perfusion in Pantothenate Kinase-Associated Neurodegeneration (PKAN)",
+  "summary": "The purpose of this study is to learn whether blood flow in the brain is normal in people with pantothenate kinase-associated neurodegeneration (PKAN). Specifically, preliminary data suggest a region of the brain called the globus pallidus (GP), a key region affected by PKAN, may have reduced blood flow. Standard MRI and perfusion scanning techniques will be used to learn about cerebral blood flow in the globus pallidus and compare it to blood flow in other brain regions as well as to healthy controls.",
+  "status": "COMPLETED",
+  "phases": [],
+  "conditions": [
+   "Pantothenate Kinase-associated Neurodegeneration (PKAN)"
+  ],
+  "interventions": [],
+  "locations": [
+   {
+    "facility": "Oregon Health & Science University",
+    "city": "Portland",
+    "country": "United States"
+   }
+  ],
+  "startDate": "2013-04-01",
+  "completionDate": "2018-01-01",
+  "lastUpdate": "2018-05-29",
+  "url": "https://clinicaltrials.gov/study/NCT01838018",
+  "sponsorOrgId": "570c9204-aca1-5e59-a4b6-8bf79d24074b",
+  "people": [
+   {
+    "personId": "4a9b889a-bc44-5acd-8011-8c18e9a9aff1",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "mention",
+  "approaches": [],
+  "tags": [
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "1ab2f052-3082-5bf2-a6f1-4b6e0561c80c",
+  "nctId": "NCT01573416",
+  "title": "\"Effectiveness of a Brief Intervention for Substances Consumption Linked to the Alcohol, Smoking and Substance Involvement Screening Test (ASSIST): A Randomized Control Trial in Chilean Primary Care.\"",
+  "summary": "Alcohol and drugs consumption are among the highest risk factor for health in Chile and abroad. In Chile, harmful use of alcohol continues to be a major contributor to the burden of disease while lost years of healthy life are higher than many other risk factors such as hypertension, overweight and obesity, and hyperglycemia. It is important to say that the impact of alcohol consumption is greater in younger age groups where fatal injuries occur relatively early in life, as well.\n\nIn Chile, the consumption pattern in 2008 showed that 49.8 % consumed at least once in the last month for alcohol, 3.5 % for marihuana and 1.3 % for cocaine. This prevalence was even greater in young adults and adolescents and is associated with other mental health issues and poorer life quality. Those who have consumed marihuana during the last year, 25% report dependence symptoms. For cocaine derives, dependency rises up to 50% among the consumers. This data reinforce the need to design and implement strategies for reducing alcohol and drugs consumption in our population.\n\nAlso, it is well known that a high number of those who suffers from any addiction problem do not get attention in a specialized center. The are many barriers to do so, such as lack of motivation, lack of resources, social problems, access to care problems, and so on.\n\nChile has a shortage of preventive interventions for those at risk to develop an addiction at an early stage of substance use because front line health services (Primary health care and emergency care) and other social services (police stations, local justice courts) do not have a screening system and a model of brief intervention.\n\nThe Pontificia Universidad Catolica de Chile, through its Addiction Studies Center (CEDA UC) and its Department of Family Medicine, is working in conjunction with SENDA (Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol ) to design, implement and evaluate a communal system for early detection, brief intervention and referral to treatment (SBIRT), in people older than 18 years, with substance consumption in five municipalities in the country.\n\nThe aid of this study is to demonstrate that a model of brief intervention is more effective than the approach currently used in patients with substance use at moderate risk (i.e.follow-up). It is a multicentric randomized controlled trial, single blind, with a group to receive brief intervention and a control group that is kept in control and waiting list being re-evaluated three months later.\n\nThe target population is composed by users whose ASSIST screening scores place them in the moderate risk group, for which there has not been defined a structured intervention yet by our health system. The information will be obtained from the scores obtained after the application of the ASSIST-WHO questionnaire.",
+  "status": "COMPLETED",
+  "phases": [
+   "PHASE3"
+  ],
+  "conditions": [
+   "Alcohol-Related Disorders",
+   "Substance-Related Disorders",
+   "Substance Abuse"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "ASSIST-linked brief intervention for hazardous and harmful substance use."
+   },
+   {
+    "type": "OTHER",
+    "name": "Observation"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "CESFAM Dr. Sergio Aguilar",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM San Juan",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Santa Cecilia",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Tierras Blancas",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU Dr. Sergio Aguilar",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU Tierras Blancas",
+    "city": "Coquimbo",
+    "country": "Chile"
+   },
+   {
+    "facility": "5ta. Comisaría Conchalí",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS Alberto Bachelet",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS José Symon Ojeda",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS Juanita Aguirre",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS Lucas Sierra",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU Lucas Sierra",
+    "city": "Conchalí",
+    "country": "Chile"
+   },
+   {
+    "facility": "43va. Comisaría Peñalolén",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Lo Hermida",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Padre Gerardo Whelan",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS Carol Urzúa Ibañez",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "CS La Faena",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU Lo Hermida",
+    "city": "Peñalolén",
+    "country": "Chile"
+   },
+   {
+    "facility": "26va. Comisaría Pudahuel",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Gustavo Molina",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM RAúl Silva Henríquez",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "CESFAM Violeta Parra",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "Consultorio Estrella",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU La Estrella",
+    "city": "Pudahuel",
+    "country": "Chile"
+   },
+   {
+    "facility": "14va. Comisaría San Bernardo",
+    "city": "San Bernardo",
+    "country": "Chile"
+   },
+   {
+    "facility": "APS Carol Urzúa",
+    "city": "San Bernardo",
+    "country": "Chile"
+   },
+   {
+    "facility": "APS Confraternidad",
+    "city": "San Bernardo",
+    "country": "Chile"
+   },
+   {
+    "facility": "APS El Manzano",
+    "city": "San Bernardo",
+    "country": "Chile"
+   },
+   {
+    "facility": "APS Raúl Cuevas",
+    "city": "San Bernardo",
+    "country": "Chile"
+   },
+   {
+    "facility": "SAPU Raúl Brañes",
+    "city": "San Bernardo",
+    "country": "Chile"
+   }
+  ],
+  "startDate": "2011-12-01",
+  "completionDate": "2013-04-01",
+  "lastUpdate": "2013-10-09",
+  "url": "https://clinicaltrials.gov/study/NCT01573416",
+  "sponsorOrgId": "a33f78fe-1e58-5574-a8d5-8e1692a0728f",
+  "people": [
+   {
+    "personId": "809ecdcb-f53e-5acf-bcd4-f709c8eed18c",
+    "role": "study_director"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-02"
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "id": "07251e5a-a2a9-5598-9691-ddbc00d8429d",
+  "name": "Children's Hospital of Philadelphia",
+  "kind": "hospital"
+ },
+ {
+  "id": "1bbbf90d-a862-5cef-b261-80d8f91025f8",
+  "name": "Ente Ospedaliero Ospedali Galliera",
+  "kind": "other"
+ },
+ {
+  "id": "1d81f431-508e-5a9d-a8ac-621e52ac59f8",
+  "name": "Eli Lilly and Company",
+  "kind": "company"
+ },
+ {
+  "id": "2e415db6-82ae-5d12-bc6f-719f4837f28b",
+  "name": "St. Joseph's Hospital and Medical Center, Phoenix",
+  "kind": "hospital"
+ },
+ {
+  "id": "3c47e9c9-57de-5da9-9a53-baff5dbac1dc",
+  "name": "Senda Biosciences",
+  "kind": "company"
+ },
+ {
+  "id": "3d25b65a-788e-5a7d-af2a-b3a790dfa0fb",
+  "name": "UCSF Benioff Children's Hospital Oakland",
+  "kind": "hospital"
+ },
+ {
+  "id": "43d09e24-2da7-5129-98ea-93de4b1ed92d",
+  "name": "E.O. Ospedali Galliera. Centro della Microcitemia e delle Anemie Congenite -Ematology - Genoa Italy",
+  "kind": "other"
+ },
+ {
+  "id": "44078067-16f0-5aed-9089-12e02ec68e99",
+  "name": "Foundation Neurological Institute C. Besta",
+  "kind": "foundation"
+ },
+ {
+  "id": "45961ae0-ba43-5e89-8ed1-c232b908ace0",
+  "name": "Associate Professor of Neurology (Neuromuscular Disease)",
+  "kind": "other"
+ },
+ {
+  "id": "47020503-1b12-544a-9943-2cd331ab3cd1",
+  "name": "Newcastle University Institute of Human Genetics",
+  "kind": "university"
+ },
+ {
+  "id": "4dbb4685-b09e-57b1-9478-5d22d4754087",
+  "name": "University of Minnesota",
+  "kind": "university"
+ },
+ {
+  "id": "54add2ba-fd21-5514-b871-55de3ff5cb89",
+  "name": "Massachusetts General Hospital",
+  "kind": "hospital"
+ },
+ {
+  "id": "570c9204-aca1-5e59-a4b6-8bf79d24074b",
+  "name": "Susan J. Hayflick",
+  "kind": "other"
+ },
+ {
+  "id": "5f1b9d7e-8988-5e2f-8128-43b753c393ab",
+  "name": "Oregon Health and Science University",
+  "kind": "university"
+ },
+ {
+  "id": "699345a7-6c35-5b25-8384-1591a4f38dce",
+  "name": "Hospices Civils de Lyon",
+  "kind": "other"
+ },
+ {
+  "id": "6c650ea7-54ad-564d-b5e3-15e1fd4ca300",
+  "name": "University of Texas Hlth Sci Ctr Houston",
+  "kind": "university",
+  "country": "United States",
+  "city": "Houston"
+ },
+ {
+  "id": "6f8013e9-6a58-52b4-861b-c857ef09e67a",
+  "name": "Children's Hospital & Research Center at Oakland Hematology/ Oncology, Pediatric Rehabilitation",
+  "kind": "hospital"
+ },
+ {
+  "id": "7018b9f0-39c9-5cb7-9e10-e67ec5c1c4a2",
+  "name": "UCL, Institute of Neurology, Sobell Department",
+  "kind": "other"
+ },
+ {
+  "id": "70bfe2ca-b6cd-5f4f-8842-ae2fdb9ae7c3",
+  "name": "Casa di Cura San Raffaele Cassino",
+  "kind": "other"
+ },
+ {
+  "id": "76c56551-e553-5076-abe6-4c9d46fc4865",
+  "name": "University Hospital, Bordeaux",
+  "kind": "university"
+ },
+ {
+  "id": "78e8fd5d-e4b1-5714-b136-55c3466ea486",
+  "name": "Clene Nanomedicine",
+  "kind": "company"
+ },
+ {
+  "id": "7a8fc5c5-8d9e-5dd1-97d0-f79192a5ac39",
+  "name": "University Hospital Tuebingen",
+  "kind": "university"
+ },
+ {
+  "id": "7b3f088c-ee0e-56f7-86c4-1c8cbf020088",
+  "name": "ApoPharma Inc.",
+  "kind": "company"
+ },
+ {
+  "id": "9012a1e1-3629-5b0c-88c9-0cbfb1b20049",
+  "name": "Chiesi Canada Corp",
+  "kind": "company"
+ },
+ {
+  "id": "94b71983-98d6-5d79-9dd4-bd06762f41f6",
+  "name": "University College, London",
+  "kind": "university"
+ },
+ {
+  "id": "9ecaed3d-789e-504e-ae66-d6c5e2e58bf4",
+  "name": "Friedrich-Baur-Institute, Department of Neurology, University of Munich Ziemssenstr",
+  "kind": "university"
+ },
+ {
+  "id": "a33f78fe-1e58-5574-a8d5-8e1692a0728f",
+  "name": "Pontificia Universidad Catolica de Chile",
+  "kind": "other"
+ },
+ {
+  "id": "a6a5f651-b69c-5c6e-af90-5dbcf6cd7a32",
+  "name": "Northwestern University",
+  "kind": "university"
+ },
+ {
+  "id": "ae0a965a-6161-5e01-8aae-92027a840ef9",
+  "name": "ApoPharma",
+  "kind": "company"
+ },
+ {
+  "id": "b2a0a635-876e-5488-90be-3a5ccbb267fc",
+  "name": "Biojiva LLC",
+  "kind": "company"
+ },
+ {
+  "id": "bf1d85b4-04c0-59de-bb07-f2672512bade",
+  "name": "Travere Therapeutics, Inc.",
+  "kind": "company"
+ },
+ {
+  "id": "dd348119-3471-5b34-adcf-14d571941d2a",
+  "name": "LMU Klinikum",
+  "kind": "other"
+ },
+ {
+  "id": "de3f164e-a9d6-59e6-b631-dd145da3093c",
+  "name": "Children's National Research Institute",
+  "kind": "hospital"
+ },
+ {
+  "id": "e539d0ac-91d8-5c72-b665-872499e37f88",
+  "name": "Target ALS Foundation, Inc.",
+  "kind": "foundation"
+ },
+ {
+  "id": "f435f706-ca7a-57f9-822e-9f60fa3ff41f",
+  "name": "LMU Klinikum, Friedrich-Baur-Institute",
+  "kind": "other"
+ },
+ {
+  "id": "fd726d03-aec4-588c-9820-116210f0e743",
+  "name": "University Hospital, Lille",
+  "kind": "university"
+ },
+ {
+  "id": "fdec6494-deb3-572f-90a9-12706a94f9cd",
+  "name": "Service de Neurologie, Clinique Neurologique, EA 2683, IFR 114, IMPRT",
+  "kind": "other"
+ }
+]
