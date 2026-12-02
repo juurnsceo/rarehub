@@ -24,11 +24,11 @@ const svg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 
 let D; // dataset + indexes
 async function load() {
-  const get = (f) => fetch(`data/${DISEASE}/${f}`).then((r) => (r.ok ? r.json() : []));
+  const get = (f) => fetch(`data/${DISEASE}/${f}`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : []));
   const [profile, works, trials, grants, people, orgs, runs] = await Promise.all([
-    fetch(`diseases/${DISEASE}.json`).then((r) => r.json()),
+    fetch(`diseases/${DISEASE}.json`, { cache: 'no-cache' }).then((r) => r.json()),
     get('works.json'), get('trials.json'), get('grants.json'), get('people.json'), get('organizations.json'),
-    fetch(`data/${DISEASE}/runs.jsonl`).then((r) => (r.ok ? r.text() : '')).then((t) => t.trim().split('\n').filter(Boolean).map(JSON.parse)),
+    fetch(`data/${DISEASE}/runs.jsonl`, { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : '')).then((t) => t.trim().split('\n').filter(Boolean).map(JSON.parse)),
   ]);
   const by = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
   D = { profile, works, trials, grants, people: by(people), orgs: by(orgs), worksById: by(works), trialsById: by(trials), grantsById: by(grants), runs };
