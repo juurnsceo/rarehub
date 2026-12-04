@@ -1,46 +1,19 @@
-# BPAN · 2026-12-02
+# BPAN · 2026-12-04
 
-First full sweep. 312 BPAN papers, 31 trials (incl. neurodegeneration with brain iron accumulation trials), 1 grants, 24407 people, 37 organizations.
+## Updated (2)
 
-## Papers by approach
+- **Tissue-Specific Regulation of Autophagy by PROPPINs** — Funded through FY: 2025 → 2026
+- **Tissue-Specific Regulation of Autophagy by PROPPINs** — Funded through FY: 2026 → 2025
 
-- Disease models: 65
-- Diagnosis: 36
-- Natural history: 29
-- Small molecule: 22
-- Biomarkers: 9
-- Gene editing: 8
-- Gene therapy: 8
-- Antisense (ASO): 1
+## Papers & preprints (3 new)
 
-## Active trials
+- **Investigation of disease mechanisms and screening for treatments in Betapropeller Protein-Associated Neurodegeneration (BPAN)** — Papandreou A, *University College London (University of London)* · Gene editing, Small molecule, Disease models · [link](https://europepmc.org/article/ETH/815979)
+- **The genetic basis and pathogenesis of Parkinson's disease and complex parkinsonisms** — Kara E, *University College London (University of London)* · Natural history · [link](https://europepmc.org/article/ETH/634632)
+- **The Function of Autophagy in Neurodegenerative Diseases** — Kiriyama Y et al., *International journal of molecular sciences* · review · [link](https://doi.org/10.3390/ijms161125990)
 
-- **ASSESS ALL ALS - Longitudinal Biomarker Study for Symptomatic ALS and Control Participants** — RECRUITING · [NCT06578195](https://clinicaltrials.gov/study/NCT06578195)
-- **QUBIPAN: Quantifying Brain Iron in Beta-Propeller Protein Associated Neurodegeneration (BPAN)** — NOT_YET_RECRUITING · [NCT07868120](https://clinicaltrials.gov/study/NCT07868120)
-- **TIRCON International NBIA (Neurodegeneration Associated With Brain Iron Accumulation) Patient Registry and Natural History Study** — RECRUITING · [NCT05522374](https://clinicaltrials.gov/study/NCT05522374)
-- **A Phase 1b, Randomized, Placebo-Controlled, Participant and Investigator-Blinded, Multiple-Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Cytochrome P450 Interaction of Orally Administered LY3873862 in Participants With Sporadic or Familial Amyotrophic Lateral Sclerosis** — NOT_YET_RECRUITING · [NCT07883590](https://clinicaltrials.gov/study/NCT07883590)
-- **The Myelin Disorders Biorepository Project and Global Leukodystrophy Initiative Clinical Trials Network** — RECRUITING · [NCT03047369](https://clinicaltrials.gov/study/NCT03047369)
-- **Target ALS Biomarker Study; Longitudinal Biofluids, Clinical Measures, and At - Home Measures** — RECRUITING · [NCT05137665](https://clinicaltrials.gov/study/NCT05137665)
-- **Neurodegenerative Diseases Progression Markers (MARKERS-NDD): a Real-world Data Longitudinal Prospective Study** — RECRUITING · [NCT06596746](https://clinicaltrials.gov/study/NCT06596746)
-- **Palliative Care Needs of Children With Rare Diseases and Their Families** — ENROLLING_BY_INVITATION · [NCT06938542](https://clinicaltrials.gov/study/NCT06938542)
-- **ALS/MND Natural History Study Data Repository** — RECRUITING · [NCT05966038](https://clinicaltrials.gov/study/NCT05966038)
-- **Multicenter Longitudinal Imaging in ALS for Disease Biomarker Development** — RECRUITING · [NCT06735014](https://clinicaltrials.gov/study/NCT06735014)
+## Sources
 
-## Most active researchers (by core papers)
-
-- Susan J Hayflick — Oregon Health and Science University (10)
-- Kurian MA (9)
-- Muramatsu K (8)
-- Garavaglia B (8)
-- Zhao YG (8)
-- Wang Y (8)
-- Lee JH (7)
-- Wang H (7)
-- Li WC (7)
-- Schneider SA (7)
-- Penelope Hogarth — Oregon Health and Science University (7)
-- Bhatia KP (7)
-- Kim YS (6)
-- Gregory A (6)
-- Zhang Y (6)
-
+- europepmc: 335 found, 286 relevant, 3 new, 1 updated
+- openalex: error: HTTP 401 https://api.openalex.org/works?search=WDR45%20OR%20WIPI4%20OR%20BPAN%20OR%20%22beta-propeller%20protein-associated%20neurodegeneration%22%20OR%20SENDA%20OR%20NBIA5&filter=from_publication_date:2010-01-01&select=id,doi,ids,title,type,publication_date,primary_location,open_access,authorships,
+- clinicaltrials: 31 found, 13 relevant, 0 new, 0 updated
+- nihreporter: 2 found, 2 relevant, 0 new, 2 updated

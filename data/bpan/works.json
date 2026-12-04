@@ -189,7 +189,8 @@
    "iron",
    "autophagy"
   ],
-  "firstSeenAt": "2026-12-02"
+  "firstSeenAt": "2026-12-02",
+  "pmcid": "PMC13786212"
  },
  {
   "id": "3ce057c1-280e-5898-b374-deadfd2754ac",
@@ -14189,7 +14190,7 @@
    "autophagy",
    "movement"
   ],
-  "firstSeenAt": "2026-12-02"
+  "firstSeenAt": "2026-12-04"
  },
  {
   "id": "ebef6867-bbe7-5045-befe-d4e853fc99ea",
@@ -19962,6 +19963,40 @@
   "firstSeenAt": "2026-12-02"
  },
  {
+  "id": "13736a7b-942e-5f3b-969a-87e82e0ed666",
+  "kind": "review",
+  "title": "The Function of Autophagy in Neurodegenerative Diseases",
+  "abstract": "Macroautophagy, hereafter referred to as autophagy, is a bulk degradation process performed by lysosomes in which aggregated and altered proteins as well as dysfunctional organelles are decomposed. Autophagy is a basic cellular process that maintains homeostasis and is crucial for postmitotic neurons. Thus, impaired autophagic processes in neurons lead to improper homeostasis and neurodegeneration. Recent studies have suggested that impairments of the autophagic process are associated with several neurodegenerative diseases, such as Alzheimer's disease, Parkinson's disease, Huntington's disease, amyotrophic lateral sclerosis, and static encephalopathy of childhood with neurodegeneration in adulthood. In this review, we focus on the recent findings regarding the autophagic process and the involvement of autophagy in neurodegenerative diseases.",
+  "doi": "10.3390/ijms161125990",
+  "pmid": "26569220",
+  "pmcid": "PMC4661849",
+  "journal": "International journal of molecular sciences",
+  "publishedOn": "2015-11-09",
+  "url": "https://doi.org/10.3390/ijms161125990",
+  "openAccess": true,
+  "authors": [
+   {
+    "personId": "9242b392-b3a2-5f99-8e72-c774395bc879",
+    "position": 1,
+    "orgIds": []
+   },
+   {
+    "personId": "4135ccf3-93de-5c2b-ac8b-9ed305834e4c",
+    "position": 2,
+    "orgIds": []
+   }
+  ],
+  "sources": [
+   "europepmc"
+  ],
+  "relevance": "core",
+  "approaches": [],
+  "tags": [
+   "autophagy"
+  ],
+  "firstSeenAt": "2026-12-04"
+ },
+ {
   "id": "851a771a-6aee-53f6-9334-8af7e3f12240",
   "kind": "case_report",
   "title": "SCP2 mutations and neurodegeneration with brain iron accumulation",
@@ -21677,7 +21712,7 @@
   "tags": [
    "movement"
   ],
-  "firstSeenAt": "2026-12-02"
+  "firstSeenAt": "2026-12-04"
  },
  {
   "id": "e7977fc1-a235-5436-bb52-b514fea60490",

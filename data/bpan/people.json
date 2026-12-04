@@ -4162,6 +4162,14 @@
   ]
  },
  {
+  "id": "4135ccf3-93de-5c2b-ac8b-9ed305834e4c",
+  "fullName": "Nochi H",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "4179aac1-2747-5a4d-8600-f7110fb9980e",
   "fullName": "Donmez B",
   "orgIds": [],
@@ -9467,6 +9475,14 @@
  {
   "id": "923bbbe5-3fba-5fad-86ea-b28a7bfeeeda",
   "fullName": "Pulst SM",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
+  "id": "9242b392-b3a2-5f99-8e72-c774395bc879",
+  "fullName": "Kiriyama Y",
   "orgIds": [],
   "roles": [
    "researcher"
