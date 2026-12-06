@@ -2036,6 +2036,14 @@
   "orcid": "0000-0002-4869-502X"
  },
  {
+  "id": "2003ad88-074b-5d4c-831d-4bcdfb5199b9",
+  "fullName": "Tamagno S",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "2031a8ef-c8d9-56c8-bae9-589880b90b6a",
   "fullName": "Ferrera G",
   "orgIds": [],
@@ -5336,6 +5344,14 @@
   ]
  },
  {
+  "id": "5280cf22-eb7c-50c6-937a-1b63117afe7e",
+  "fullName": "Attridge E",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "52aebfa5-e972-5c4d-a224-6f4468e3cdc4",
   "fullName": "Millán JM",
   "orgIds": [],
@@ -6487,6 +6503,14 @@
   "orcid": "0000-0003-0129-8112"
  },
  {
+  "id": "672b184c-da88-596d-9195-6b952cd67c46",
+  "fullName": "Nasir J",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "67349134-b2a4-5fb1-8b22-27acfde24da6",
   "fullName": "Zhou T",
   "orgIds": [],
@@ -6943,6 +6967,14 @@
   ]
  },
  {
+  "id": "6d4b77fa-5df2-58ac-b730-0bb2a3708c48",
+  "fullName": "Healy L",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "6d53cd77-3af6-5fa4-8cad-fe7f42506e39",
   "fullName": "Wu P",
   "orgIds": [],
@@ -7316,6 +7348,14 @@
   ]
  },
  {
+  "id": "73059cf1-336a-534d-9166-d09625d87a08",
+  "fullName": "Meleckyte-Martinez R",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "7313bb7b-f1b3-57d2-9090-194b5fb2ae77",
   "fullName": "Hosnani P",
   "orgIds": [],
@@ -7611,6 +7651,14 @@
    "researcher"
   ],
   "orcid": "0000-0002-8690-4136"
+ },
+ {
+  "id": "7693e60e-f4f0-527f-a8e3-6a70a92ae75c",
+  "fullName": "Jelani M",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
  },
  {
   "id": "76a2c754-259b-508e-81cf-b4470684b345",
@@ -13340,6 +13388,14 @@
   "orcid": "0000-0003-1370-6195"
  },
  {
+  "id": "cd2cb490-ba98-507d-861e-e710994bcefb",
+  "fullName": "Miranda MLH",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "cd52e4ad-04de-532d-9722-7a96d2cb4e67",
   "fullName": "Fletcher N",
   "orgIds": [],
@@ -14561,6 +14617,14 @@
  {
   "id": "de7bc390-0d3e-5066-992b-e2ccb64dda79",
   "fullName": "Winkelmann J",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
+  "id": "de8b71c9-f931-56c7-ac57-fbce3a453ba0",
+  "fullName": "Paruzina D",
   "orgIds": [],
   "roles": [
    "researcher"

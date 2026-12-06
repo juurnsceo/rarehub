@@ -1,5 +1,75 @@
 [
  {
+  "id": "df96e648-392f-56b8-8949-fe9d57378a7c",
+  "kind": "article",
+  "title": "Generation of SIX human induced pluripotent stem cell (hiPSC) clones from three individuals, two each from a patient with a WIPI2-related neurodegenerative disease and their unaffected family member, and two from a patient with Beta-propeller Protein-Associated-Neurodegeneration (BPAN)",
+  "abstract": "WIPI2 and WDR45 genes encode for β-propeller scaffold proteins WIPI2 and WIPI4, regulating phagophore formation during autophagy. WIPI2 mutations are associated with global developmental abnormalities, and pathogenic variants in the WDR45 gene cause BPAN. Little is known about how WIPI mutations cause neurological disease, and currently there is no effective treatment. We generated six well characterised hiPSC clones by reprogramming fibroblasts from three individuals, the first harboring a WIPI2 mutation, the second being their unaffected family member, and the third harboring a WDR45 mutation. These lines can be used to study WIPI-related disease mechanisms, driving the development of future treatments.",
+  "doi": "10.1016/j.scr.2026.104144",
+  "pmid": "43142821",
+  "journal": "Stem cell research",
+  "publishedOn": "2026-12-02",
+  "url": "https://doi.org/10.1016/j.scr.2026.104144",
+  "openAccess": false,
+  "authors": [
+   {
+    "personId": "73059cf1-336a-534d-9166-d09625d87a08",
+    "position": 1,
+    "orgIds": []
+   },
+   {
+    "personId": "5280cf22-eb7c-50c6-937a-1b63117afe7e",
+    "position": 2,
+    "orgIds": []
+   },
+   {
+    "personId": "6d4b77fa-5df2-58ac-b730-0bb2a3708c48",
+    "position": 3,
+    "orgIds": []
+   },
+   {
+    "personId": "de8b71c9-f931-56c7-ac57-fbce3a453ba0",
+    "position": 4,
+    "orgIds": []
+   },
+   {
+    "personId": "cd2cb490-ba98-507d-861e-e710994bcefb",
+    "position": 5,
+    "orgIds": []
+   },
+   {
+    "personId": "7693e60e-f4f0-527f-a8e3-6a70a92ae75c",
+    "position": 6,
+    "orgIds": []
+   },
+   {
+    "personId": "672b184c-da88-596d-9195-6b952cd67c46",
+    "position": 7,
+    "orgIds": []
+   },
+   {
+    "personId": "e419496c-2e5d-58ca-9003-e152c0165674",
+    "position": 8,
+    "orgIds": []
+   },
+   {
+    "personId": "2003ad88-074b-5d4c-831d-4bcdfb5199b9",
+    "position": 9,
+    "orgIds": []
+   }
+  ],
+  "sources": [
+   "europepmc"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "model_system"
+  ],
+  "tags": [
+   "autophagy"
+  ],
+  "firstSeenAt": "2026-12-06"
+ },
+ {
   "id": "bcbfaecb-e9d1-50a7-9ef1-c6f782b91518",
   "kind": "case_report",
   "title": "The clinical, radiological, and genetic features of Pantothenate Kinase-Associated Neurodegeneration and Mitochondrial membrane Protein-Associated Neurodegeneration in Neurodegeneration with Brain Iron Accumulation: a case series",
@@ -14190,7 +14260,7 @@
    "autophagy",
    "movement"
   ],
-  "firstSeenAt": "2026-12-05"
+  "firstSeenAt": "2026-12-06"
  },
  {
   "id": "ebef6867-bbe7-5045-befe-d4e853fc99ea",
@@ -21712,7 +21782,7 @@
   "tags": [
    "movement"
   ],
-  "firstSeenAt": "2026-12-05"
+  "firstSeenAt": "2026-12-06"
  },
  {
   "id": "e7977fc1-a235-5436-bb52-b514fea60490",

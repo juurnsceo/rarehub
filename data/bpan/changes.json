@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-06",
+  "kind": "grant",
+  "id": "a90aa6c3-7547-5698-91df-90a5d502f45f",
+  "change": "updated",
+  "detail": [
+   "Funded through FY: 2025 → 2026"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "grant",
+  "id": "a90aa6c3-7547-5698-91df-90a5d502f45f",
+  "change": "updated",
+  "detail": [
+   "Funded through FY: 2026 → 2025"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "work",
+  "id": "df96e648-392f-56b8-8949-fe9d57378a7c",
+  "change": "new"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "work",
+  "id": "8dddee1f-6ad0-5db1-8bec-d6cf06e0a6c6",
+  "change": "new"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "work",
+  "id": "36c72b66-5126-5b0c-b896-e668a5aae200",
+  "change": "new"
+ },
+ {
   "date": "2026-12-05",
   "kind": "grant",
   "id": "a90aa6c3-7547-5698-91df-90a5d502f45f",
