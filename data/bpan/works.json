@@ -70,6 +70,60 @@
   "firstSeenAt": "2026-12-06"
  },
  {
+  "id": "0f9bf927-b559-5a92-b7f1-db44a7ca570e",
+  "kind": "article",
+  "title": "TRIM47 Overexpression Lowers FASN Abundance and Ameliorates Lipid Droplet Accumulation in WDR45-Deficient SN4741 Cells",
+  "pmcid": "PMC13857849",
+  "journal": "Cells",
+  "publishedOn": "2026-11-29",
+  "url": "https://europepmc.org/article/PMC/PMC13857849",
+  "openAccess": true,
+  "authors": [
+   {
+    "personId": "75e2b798-f7bc-5c0d-89c1-7f7b40216d7d",
+    "position": 1,
+    "orgIds": []
+   },
+   {
+    "personId": "3b96c3cf-d962-5344-8f05-a52f208924f5",
+    "position": 2,
+    "orgIds": []
+   },
+   {
+    "personId": "035f1d18-2fc7-57f4-b35a-38e14fd2dde9",
+    "position": 3,
+    "orgIds": []
+   },
+   {
+    "personId": "19d5f695-0f5a-59dc-82f9-52b95d51fb3c",
+    "position": 4,
+    "orgIds": []
+   },
+   {
+    "personId": "eb8af831-b96f-59b6-bd07-73d2bb555e9c",
+    "position": 5,
+    "orgIds": []
+   },
+   {
+    "personId": "af06ddfe-2847-527d-9214-e89f473d8e97",
+    "position": 6,
+    "orgIds": []
+   },
+   {
+    "personId": "7d5428d3-fcb3-5fd9-ba3a-0e932e42af9c",
+    "position": 7,
+    "orgIds": []
+   }
+  ],
+  "sources": [
+   "europepmc"
+  ],
+  "relevance": "core",
+  "approaches": [],
+  "tags": [],
+  "firstSeenAt": "2026-12-12"
+ },
+ {
   "id": "bcbfaecb-e9d1-50a7-9ef1-c6f782b91518",
   "kind": "case_report",
   "title": "The clinical, radiological, and genetic features of Pantothenate Kinase-Associated Neurodegeneration and Mitochondrial membrane Protein-Associated Neurodegeneration in Neurodegeneration with Brain Iron Accumulation: a case series",
@@ -14260,7 +14314,7 @@
    "autophagy",
    "movement"
   ],
-  "firstSeenAt": "2026-12-11"
+  "firstSeenAt": "2026-12-12"
  },
  {
   "id": "ebef6867-bbe7-5045-befe-d4e853fc99ea",
@@ -21782,7 +21836,7 @@
   "tags": [
    "movement"
   ],
-  "firstSeenAt": "2026-12-11"
+  "firstSeenAt": "2026-12-12"
  },
  {
   "id": "e7977fc1-a235-5436-bb52-b514fea60490",
