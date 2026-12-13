@@ -119,9 +119,16 @@
    "europepmc"
   ],
   "relevance": "core",
-  "approaches": [],
-  "tags": [],
-  "firstSeenAt": "2026-12-12"
+  "approaches": [
+   "model_system"
+  ],
+  "tags": [
+   "autophagy"
+  ],
+  "firstSeenAt": "2026-12-12",
+  "abstract": "β-Propeller protein-associated neurodegeneration (BPAN) is a neurodegenerative disease caused by mutations in the autophagy-related gene WDR45. Although autophagy crosstalks with the ubiquitin proteasome system (UPS), whether and how the UPS is affected in BPAN remains unknown. In the present study, DIA-based proteomics of Wdr45 knockout (KO) mouse dopaminergic SN4741 cells showed enrichment of proteasome components among up-regulated proteins, together with a decrease in total ubiquitinated proteins, an increase in Trim47 mRNA, and a marked reduction in TRIM47 protein on immunoblots, whereas the proteomic fold change in the canonical TRIM47 isoform did not pass the significance threshold. Proteasome inhibition and ubiquitination assays indicated that TRIM47 is turned over by the UPS, and re-expression of WDR45 restored TRIM47 abundance, indicating that WDR45 is required to maintain TRIM47 protein levels in this cell line. TRIM47 coimmunoprecipitated with FASN, and the RING domain was required for this association. In Wdr45 KO cells, overexpression of TRIM47 increased FASN-associated ubiquitination, reduced FASN abundance, lowered free fatty acid content, and decreased lipid droplet staining, whereas the CCK-8 signal was increased. These findings are correlative: the requirement for endogenous TRIM47, the FASN dependence of the lipid phenotype and the actual turnover rates of TRIM47 and FASN remain to be established, and all data were obtained in a single KO cell line. Collectively, the results suggest a potential UPS-linked TRIM47-FASN axis that may contribute to LD accumulation downstream of WDR45 loss in SN4741 cells.",
+  "doi": "10.3390/cells15232180",
+  "pmid": "43176610"
  },
  {
   "id": "bcbfaecb-e9d1-50a7-9ef1-c6f782b91518",
@@ -398,6 +405,60 @@
   ],
   "tags": [],
   "firstSeenAt": "2026-12-02"
+ },
+ {
+  "id": "25b864c1-c188-5721-9abd-44fac457a0a5",
+  "kind": "article",
+  "title": "A Case of Dental Treatment Under Intravenous Sedation for a Patient With SENDA/BPAN",
+  "abstract": "Static encephalopathy of childhood with neurodegeneration in adulthood/beta-propeller protein-associated neurodegeneration (SENDA/BPAN) is a rare congenital genetic disorder. The clinical course for this disorder is very specific over time as patients progress from childhood to adulthood. Dysphagia, epilepsy, and intellectual disability were the main complicating factors in this case; however, the patient was planned to undergo intravenous (IV) moderate sedation for her dental care. Midazolam was selected as the first choice to establish a baseline level of sedation due to her epilepsy and intellectual disability. For dysphagia and to minimize excessive movement perioperatively, small 10-mg boluses of propofol were administered to prevent loss of the swallowing reflex, and the depth of sedation was maintained at a Modified Observer's Assessment of Alertness/Sedation score of approximately 4, which was consistent with moderate sedation. Intraoral water use was kept to a minimum, and any injected water was rapidly suctioned away. We performed IV moderate sedation on a patient with SENDA/BPAN undergoing dental treatment and were able to complete the planned procedure safely using carefully titrated midazolam and propofol.",
+  "doi": "10.2344/25-0027",
+  "pmid": "43180182",
+  "journal": "Anesthesia progress",
+  "publishedOn": "2026-09-18",
+  "url": "https://doi.org/10.2344/25-0027",
+  "openAccess": false,
+  "authors": [
+   {
+    "personId": "bf385f58-0c1a-5715-8754-a582bddda467",
+    "position": 1,
+    "orgIds": []
+   },
+   {
+    "personId": "65218b01-4f9e-5911-82db-5122d74c9a36",
+    "position": 2,
+    "orgIds": []
+   },
+   {
+    "personId": "a1f65d33-06cc-597d-a51c-3c17a354904e",
+    "position": 3,
+    "orgIds": []
+   },
+   {
+    "personId": "adcffd9a-ad12-50a6-a109-3659461ea045",
+    "position": 4,
+    "orgIds": []
+   },
+   {
+    "personId": "aeb8e226-2a23-567c-8723-5aac1c8ba992",
+    "position": 5,
+    "orgIds": []
+   },
+   {
+    "personId": "50341d72-4979-5d9f-8370-31b25206dcbf",
+    "position": 6,
+    "orgIds": []
+   }
+  ],
+  "sources": [
+   "europepmc"
+  ],
+  "relevance": "core",
+  "approaches": [],
+  "tags": [
+   "seizures",
+   "development"
+  ],
+  "firstSeenAt": "2026-12-13"
  },
  {
   "id": "0fccfc2a-94bf-51a3-b75e-a62141ded65e",
@@ -14314,7 +14375,7 @@
    "autophagy",
    "movement"
   ],
-  "firstSeenAt": "2026-12-12"
+  "firstSeenAt": "2026-12-13"
  },
  {
   "id": "ebef6867-bbe7-5045-befe-d4e853fc99ea",
@@ -21836,7 +21897,7 @@
   "tags": [
    "movement"
   ],
-  "firstSeenAt": "2026-12-12"
+  "firstSeenAt": "2026-12-13"
  },
  {
   "id": "e7977fc1-a235-5436-bb52-b514fea60490",

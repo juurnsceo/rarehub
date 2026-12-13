@@ -5163,6 +5163,14 @@
   ]
  },
  {
+  "id": "50341d72-4979-5d9f-8370-31b25206dcbf",
+  "fullName": "Shibutani T",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "5034741d-af34-548e-88bf-569988ed973b",
   "fullName": "Metje-Sprink J",
   "orgIds": [],
@@ -6367,6 +6375,14 @@
  {
   "id": "650874fb-c89f-54ff-b2da-aade8a1a683c",
   "fullName": "So V",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
+  "id": "65218b01-4f9e-5911-82db-5122d74c9a36",
+  "fullName": "Taniyama K",
   "orgIds": [],
   "roles": [
    "researcher"
@@ -10631,6 +10647,14 @@
   ]
  },
  {
+  "id": "a1f65d33-06cc-597d-a51c-3c17a354904e",
+  "fullName": "Nishida Y",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "a23986be-e5b5-509f-a1a3-6b50defdbf01",
   "fullName": "Chen W",
   "orgIds": [],
@@ -11403,6 +11427,14 @@
   ]
  },
  {
+  "id": "adcffd9a-ad12-50a6-a109-3659461ea045",
+  "fullName": "Ueda K",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
+ },
+ {
   "id": "add6911c-a0cc-55e4-9c2d-fafefe29ae80",
   "fullName": "Toyoshima D",
   "orgIds": [],
@@ -11467,6 +11499,14 @@
    "researcher"
   ],
   "orcid": "0000-0003-4435-1809"
+ },
+ {
+  "id": "aeb8e226-2a23-567c-8723-5aac1c8ba992",
+  "fullName": "Hashimoto K",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
  },
  {
   "id": "aec0b926-69c0-52f5-94b5-91c8ca88e32a",
@@ -12539,6 +12579,14 @@
    "researcher"
   ],
   "orcid": "0000-0002-3029-8536"
+ },
+ {
+  "id": "bf385f58-0c1a-5715-8754-a582bddda467",
+  "fullName": "Tomomatsu K",
+  "orgIds": [],
+  "roles": [
+   "researcher"
+  ]
  },
  {
   "id": "bf3d0636-71b6-5747-9028-85ad1653e369",
