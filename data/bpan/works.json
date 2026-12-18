@@ -408,7 +408,7 @@
  },
  {
   "id": "25b864c1-c188-5721-9abd-44fac457a0a5",
-  "kind": "article",
+  "kind": "case_report",
   "title": "A Case of Dental Treatment Under Intravenous Sedation for a Patient With SENDA/BPAN",
   "abstract": "Static encephalopathy of childhood with neurodegeneration in adulthood/beta-propeller protein-associated neurodegeneration (SENDA/BPAN) is a rare congenital genetic disorder. The clinical course for this disorder is very specific over time as patients progress from childhood to adulthood. Dysphagia, epilepsy, and intellectual disability were the main complicating factors in this case; however, the patient was planned to undergo intravenous (IV) moderate sedation for her dental care. Midazolam was selected as the first choice to establish a baseline level of sedation due to her epilepsy and intellectual disability. For dysphagia and to minimize excessive movement perioperatively, small 10-mg boluses of propofol were administered to prevent loss of the swallowing reflex, and the depth of sedation was maintained at a Modified Observer's Assessment of Alertness/Sedation score of approximately 4, which was consistent with moderate sedation. Intraoral water use was kept to a minimum, and any injected water was rapidly suctioned away. We performed IV moderate sedation on a patient with SENDA/BPAN undergoing dental treatment and were able to complete the planned procedure safely using carefully titrated midazolam and propofol.",
   "doi": "10.2344/25-0027",
@@ -14375,7 +14375,7 @@
    "autophagy",
    "movement"
   ],
-  "firstSeenAt": "2026-12-17"
+  "firstSeenAt": "2026-12-18"
  },
  {
   "id": "ebef6867-bbe7-5045-befe-d4e853fc99ea",
@@ -21897,7 +21897,7 @@
   "tags": [
    "movement"
   ],
-  "firstSeenAt": "2026-12-17"
+  "firstSeenAt": "2026-12-18"
  },
  {
   "id": "e7977fc1-a235-5436-bb52-b514fea60490",
