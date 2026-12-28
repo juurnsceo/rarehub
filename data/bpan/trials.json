@@ -1,5 +1,57 @@
 [
  {
+  "id": "bbaf8544-b186-5b38-bc4e-aba1e59d96b8",
+  "nctId": "NCT07868120",
+  "title": "QUBIPAN: Quantifying Brain Iron in Beta-Propeller Protein Associated Neurodegeneration (BPAN)",
+  "summary": "This study aims to quantify intracerebral iron load in patients with Beta-Propeller Protein-Associated Neurodegeneration (BPAN) using Quantitative Susceptibility Mapping (QSM) technique. The primary objective is to evaluate the ability of Quantitative Susceptibility Mapping (QSM) to detect quantitative changes in iron deposition over an 18-month period in patients with BPAN. This pilot study also explores the relationship between iron accumulation and clinical severity. Ultimately, , this study aims to improve our understanding of the radiological natural history of BPAN by identifying a potential imaging biomarker, which will need to be further validated in larger cohorts of patients with BPAN.",
+  "status": "NOT_YET_RECRUITING",
+  "phases": [
+   "NA"
+  ],
+  "conditions": [
+   "Neurodegeneration With Brain Iron Accumulation (NBIA)",
+   "Iron Metabolism Disorders",
+   "Brain Disease"
+  ],
+  "interventions": [
+   {
+    "type": "OTHER",
+    "name": "Standardized brain MRI including specific sequences usable for Quantitative Susceptibility Mapping (QSM)"
+   }
+  ],
+  "locations": [
+   {
+    "facility": "CHU de Bordeaux",
+    "city": "Bordeaux",
+    "country": "France"
+   }
+  ],
+  "startDate": "2026-12-01",
+  "completionDate": "2028-12-01",
+  "lastUpdate": "2026-12-28",
+  "url": "https://clinicaltrials.gov/study/NCT07868120",
+  "sponsorOrgId": "76c56551-e553-5076-abe6-4c9d46fc4865",
+  "people": [
+   {
+    "personId": "728c9dda-c8e0-5818-b78f-d9ee128d373d",
+    "role": "principal_investigator"
+   }
+  ],
+  "sources": [
+   "clinicaltrials"
+  ],
+  "relevance": "core",
+  "approaches": [
+   "natural_history",
+   "biomarker"
+  ],
+  "tags": [
+   "iron",
+   "mri"
+  ],
+  "firstSeenAt": "2026-12-02"
+ },
+ {
   "id": "a50c43ee-6547-50a0-baad-dbf18d0aa408",
   "nctId": "NCT06596746",
   "title": "Neurodegenerative Diseases Progression Markers (MARKERS-NDD): a Real-world Data Longitudinal Prospective Study",
@@ -282,58 +334,6 @@
   ],
   "tags": [
    "development"
-  ],
-  "firstSeenAt": "2026-12-02"
- },
- {
-  "id": "bbaf8544-b186-5b38-bc4e-aba1e59d96b8",
-  "nctId": "NCT07868120",
-  "title": "QUBIPAN: Quantifying Brain Iron in Beta-Propeller Protein Associated Neurodegeneration (BPAN)",
-  "summary": "This study aims to quantify intracerebral iron load in patients with Beta-Propeller Protein-Associated Neurodegeneration (BPAN) using Quantitative Susceptibility Mapping (QSM) technique. The primary objective is to assess the longitudinal robustness of QSM measurements over an 18-month follow-up. This pilot study also explores the relationship between iron accumulation and clinical severity. Ultimately, it seeks to validate QSM as a non-invasive biomarker for disease monitoring and future therapeutic trials",
-  "status": "NOT_YET_RECRUITING",
-  "phases": [
-   "NA"
-  ],
-  "conditions": [
-   "Neurodegeneration With Brain Iron Accumulation (NBIA)",
-   "Iron Metabolism Disorders",
-   "Brain Disease"
-  ],
-  "interventions": [
-   {
-    "type": "OTHER",
-    "name": "Standardized brain MRI including specific sequences usable for Quantitative Susceptibility Mapping (QSM)"
-   }
-  ],
-  "locations": [
-   {
-    "facility": "CHU de Bordeaux",
-    "city": "Bordeaux",
-    "country": "France"
-   }
-  ],
-  "startDate": "2026-12-01",
-  "completionDate": "2028-12-01",
-  "lastUpdate": "2026-10-09",
-  "url": "https://clinicaltrials.gov/study/NCT07868120",
-  "sponsorOrgId": "76c56551-e553-5076-abe6-4c9d46fc4865",
-  "people": [
-   {
-    "personId": "728c9dda-c8e0-5818-b78f-d9ee128d373d",
-    "role": "principal_investigator"
-   }
-  ],
-  "sources": [
-   "clinicaltrials"
-  ],
-  "relevance": "core",
-  "approaches": [
-   "natural_history",
-   "biomarker"
-  ],
-  "tags": [
-   "iron",
-   "mri"
   ],
   "firstSeenAt": "2026-12-02"
  },

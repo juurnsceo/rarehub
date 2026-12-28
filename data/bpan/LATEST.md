@@ -1,4 +1,4 @@
-# BPAN · 2026-12-27
+# BPAN · 2026-12-28
 
 ## Updated (2)
 
@@ -14,5 +14,5 @@
 
 - europepmc: 338 found, 289 relevant, 2 new, 0 updated
 - openalex: error: HTTP 401 https://api.openalex.org/works?search=WDR45%20OR%20WIPI4%20OR%20BPAN%20OR%20%22beta-propeller%20protein-associated%20neurodegeneration%22%20OR%20SENDA%20OR%20NBIA5&filter=from_publication_date:2010-01-01&select=id,doi,ids,title,type,publication_date,primary_location,open_access,authorships,
-- clinicaltrials: 31 found, 13 relevant, 0 new, 0 updated
+- clinicaltrials: 31 found, 13 relevant, 0 new, 1 updated
 - nihreporter: 2 found, 2 relevant, 0 new, 2 updated
